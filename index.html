@@ -172,6 +172,7 @@
   .card.day h3{margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}
   .card.day h3 .d{font-size:12px;font-weight:600;color:var(--mute)}
   .slot{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+  .card.day>.slot:first-child{border-top:0;padding-top:2px}
   .slot .ic{width:34px;height:34px;border-radius:10px;background:var(--lagoon-l);color:var(--sea);display:grid;place-items:center;flex-shrink:0}
   .slot .ic svg.i{width:19px;height:19px}
   .slot .w{font-size:11.5px;font-weight:700;color:var(--mute);margin-bottom:1px}
@@ -188,6 +189,17 @@
   .chip .cb svg.i{width:12px;height:12px;stroke-width:3}
   .hrs.days{color:var(--ink)}
   .card.wish .meta svg.i{width:14px;height:14px;vertical-align:-2px}
+  .trip-head .big{font-family:var(--disp);font-size:24px;font-weight:700;color:var(--deep);line-height:1.15}
+  .trip-head .meta svg.i{width:14px;height:14px;vertical-align:-2px}
+  .trip-head .prog{margin:10px 0 0}
+  .prep{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;font-size:14px}
+  .prep:first-child{border-top:0;padding-top:2px}
+  .prep>span:nth-child(2){flex:1}
+  .prep .ic{width:32px;height:32px;border-radius:10px;background:var(--lagoon-l);color:var(--sea);display:grid;place-items:center;flex-shrink:0}
+  .prep .ic svg.i{width:18px;height:18px}
+  .prep>svg.i{width:16px;height:16px;color:var(--mute)}
+  .prep.done .ic{background:var(--sea);color:#fff}
+  .prep.done>span:nth-child(2){color:var(--mute);text-decoration:line-through}
   .empty{text-align:center;color:var(--mute);font-size:14px;padding:24px 8px}
   .past{opacity:.55}
   .tel{display:flex;align-items:center;gap:14px}.tel .nr{font-family:var(--disp);font-size:30px;font-weight:700;color:var(--bad);min-width:80px;text-decoration:none;letter-spacing:-.5px}
@@ -405,7 +417,8 @@ const IC={
  list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',
  mountain:'<path d="M2.5 20l7-12 4 6.5 2.5-3.5 5.5 9z"/><path d="M8 10.5l1.5 1.5 1.5-1.5"/>',
  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
- compass:'<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'
+ compass:'<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+ bag:'<rect x="3.5" y="7.5" width="17" height="12.5" rx="2.5"/><path d="M9 7.5V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5v2M3.5 12.5h17M10.5 12.5v1.5h3v-1.5"/>'
 };
 const I=(n,st='')=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"${st?` style="${st}"`:''}>${IC[n]||IC.star}</svg>`;
 const EMO={'🌬️':'weather','🛒':'cart','🍦':'ice','💊':'pharmacy','🏧':'atm','⛵':'boat','🆘':'sos','💬':'talk','✨':'plan','💧':'drop','🎟️':'ticket','💡':'tips','🅿️':'parking','👨‍👩‍👧':'share','🚗':'car','⛴️':'ferry','🚦':'traffic','🛂':'passport','🎶':'music','🛣️':'toll','🚴':'bike','🥾':'hike','📻':'radio','📷':'camera','🏖️':'beach','🏛️':'city','🍽️':'food','🌲':'hike','🚌':'ticket','🌅':'sunset'};
@@ -438,7 +451,7 @@ async function osmLive(q,deg){
 }
 
 /* ---------- Navigation ---------- */
-const TABS=[['home','home',['Start','Home','Početna','Home']],['essen','food',['Essen','Food','Hrana','Cibo']],['strand','beach',['Strände','Beaches','Plaže','Spiagge']],['boote','boat',['Boote','Boats','Brodovi','Barche']],['mehr','more',['Mehr','More','Više','Altro']]];
+const TABS=[['home','home',['Start','Home','Početna','Home']],['essen','food',['Essen','Food','Hrana','Cibo']],['strand','beach',['Strände','Beaches','Plaže','Spiagge']],['meins','bag',['Mein Urlaub','My trip','Moj odmor','Il mio viaggio']],['mehr','more',['Mehr','More','Više','Altro']]];
 const TITLES={home:['Croatia Compass','Croatia Compass','Croatia Compass','Croatia Compass'],essen:['Restaurants','Restaurants','Restorani','Ristoranti'],strand:['Strände','Beaches','Plaže','Spiagge'],boote:['Boote mieten','Boat rental','Najam brodova','Noleggio barche'],mehr:['Mehr','More','Više','Altro'],wetter:['Wetter & Meer','Weather & sea','Vrijeme i more','Meteo e mare'],notfall:['Notfall','Emergency','Hitni slučaj','Emergenza'],sprache:['Sprachhilfe','Phrasebook','Fraze','Frasario'],plan:['Mein Tagesplan','My day plan','Moj plan dana','Il mio programma'],ausflug:['Ausflüge','Excursions','Izleti','Escursioni'],tipps:['Tipps & Etikette','Tips & etiquette','Savjeti','Consigli e galateo'],unterwegs:['Parken & Taxi','Parking & taxi','Parking i taksi','Parcheggio e taxi'],wasser:['Wasserqualität','Water quality','Kakvoća mora','Qualità dell’acqua'],naehe:['In der Nähe','Nearby','U blizini','Nelle vicinanze']};
 let cur='home', from='home';
 const SUB=['wetter','naehe','notfall','sprache','plan','ausflug','tipps','unterwegs','wasser'];
@@ -574,8 +587,9 @@ const hrNow=()=>+new Date().toLocaleString('en-GB',{timeZone:'Europe/Zagreb',hou
 function greet(){const h=hrNow();return h<10?'Dobro jutro':h<18?'Dobar dan':'Dobra večer'}
 const LOC={de:'de-DE',en:'en-GB',hr:'hr-HR',it:'it-IT'};
 function fmtDate(r){if(!r.date)return dayLabel(r.day,true);const d=new Date(r.date+'T12:00');const today=new Date().toLocaleDateString('sv');if(r.date===today)return t('Heute','Today','Danas','Oggi');const tm=new Date();tm.setDate(tm.getDate()+1);if(r.date===tm.toLocaleDateString('sv'))return t('Morgen','Tomorrow','Sutra','Domani');return d.toLocaleDateString(LOC[lang],{weekday:'short',day:'numeric',month:'numeric'})}
-function cancelRes(id){const res=store.get('res',[]).filter(r=>r.id!==id);store.set('res',res);home()}
+function cancelRes(id){const res=store.get('res',[]).filter(r=>r.id!==id);store.set('res',res);go(cur)}
 function suggest(w){
+  if(tripPhase().p==='pre')return preSuggest();
   const h=hrNow(), mo=new Date().getMonth(), summer=mo>=4&&mo<=9;
   const set=w&&w.daily.sunset?w.daily.sunset[0].slice(11,16):'';
   const S={
@@ -596,13 +610,11 @@ function home(){
     ['boat',t('Boote','Boats','Brodovi','Barche'),"go('boote')"],['parking',t('Parken','Parking','Parking','Parcheggio'),"go('unterwegs')"],lang==='hr'?['atm','Bankomat',"openNear('atm')"]:['talk',t('Sprache','Phrases','Fraze','Frasi'),"go('sprache')"],['sos',t('Notfall','Emergency','Hitno','Emergenza'),"go('notfall')"]];
   view.innerHTML=`
     <div id="wxBox"><div class="hz loading"></div></div>
+    ${tripBanner()}
     <p class="sub">${t('Alles auf Deutsch, den Rest auf Kroatisch erledigen wir für dich.','Everything in English, we handle the Croatian for you.','Restorani, plaže, vrijeme i sve ostalo u blizini.','Tutto in italiano, al croato pensiamo noi.')}</p>
     <div class="now" id="now">${suggest(WX)}</div>
     <h3>${t('Alles für deinen Tag','Everything for your day','Sve za tvoj dan','Tutto per la tua giornata')}</h3>
     <div class="grid">${G.map(([ic,l,a])=>`<div class="gi" role="button" tabindex="0" onclick="${a}"><span class="ic">${I(ic)}</span>${l}</div>`).join('')}</div>
-    <h3>${t('Meine Reservierungen','My bookings','Moje rezervacije','Le mie prenotazioni')}</h3>
-    ${res.length?res.slice().reverse().map(r=>`<div class="card ${r.date&&r.date<new Date().toLocaleDateString('sv')?'past':''}"><div class="row2"><div><b>${esc(r.name)}</b><div class="meta">${fmtDate(r)}, ${r.time}${t(' Uhr','',' h','')}<i class="sep"></i>${persons(r.n)}<i class="sep"></i>${r.via==='call'?t('KI-Anruf','AI call','AI poziv','Chiamata IA'):'WhatsApp'}</div></div><span class="light"><span class="dot" style="background:var(--ok)"></span>${t('bestätigt','confirmed','potvrđeno','confermata')}</span></div>${r.id?`<button class="lnk" onclick="cancelRes(${r.id})">${t('Stornieren (Demo)','Cancel (demo)','Otkaži (demo)','Annulla (demo)')}</button>`:''}</div>`).join(''):`<div class="card empty">${t('Noch keine Reservierung. Such dir unter „Essen“ ein Restaurant aus.','No bookings yet. Pick a restaurant under “Food”.','Još nema rezervacija. Odaberi restoran pod „Hrana“.','Ancora nessuna prenotazione. Scegli un ristorante in „Cibo“.')}</div>`}
-    <button class="btn sec" onclick="share()">${I('share')}${t('Mit Reisegruppe teilen','Share with travel group','Podijeli s grupom','Condividi con il gruppo')}</button>
   `;
   loadWx().then(w=>{if(cur!=='home')return;const b=$('#wxBox');if(b){b.innerHTML=wxCard(w)+(windInfo(w).c!=='g'?windBox(w):'');riseSun()}const n=$('#now');if(n)n.innerHTML=suggest(w)}).catch(()=>{const b=$('#wxBox');if(b)b.innerHTML=wxFail()});
 }
@@ -1525,7 +1537,7 @@ function urlaubForm(tr){
   const today=new Date().toLocaleDateString('sv');
   view.innerHTML=`<p class="sub">${t('Sag uns, wann ihr da seid und was ihr mögt. Die App stellt den ganzen Urlaub zusammen, passend zu Saison, Wochentagen und Wetter.','Tell us when you are here and what you like. The app puts together your whole holiday, matched to season, weekdays and weather.','Recite nam kada dolazite i što volite. Aplikacija slaže cijeli odmor prema sezoni, danima i vremenu.','Dicci quando siete qui e cosa vi piace. L’app compone tutta la vacanza in base a stagione, giorni e meteo.')}</p>
    <div class="card keep">
-    <div class="two"><div><label class="q">${t('Anreise','Arrival','Dolazak','Arrivo')}</label><input type="date" id="tr_von" value="${tr.von}" min="${today}"></div><div><label class="q">${t('Abreise','Departure','Odlazak','Partenza')}</label><input type="date" id="tr_bis" value="${tr.bis}" min="${today}"></div></div>
+    <div class="two"><div><label class="q">${t('Anreise','Arrival','Dolazak','Arrivo')}</label><input type="date" id="tr_von" value="${tr.von}"></div><div><label class="q">${t('Abreise','Departure','Odlazak','Partenza')}</label><input type="date" id="tr_bis" value="${tr.bis}" min="${today}"></div></div>
     <label class="q">${t('Wer reist?','Who is travelling?','Tko putuje?','Chi viaggia?')}</label>${ch('wer',[['paar',t('Paar','Couple','Par','Coppia')],['familie',t('Familie mit Kindern','Family with kids','Obitelj s djecom','Famiglia con bambini')],['freunde',t('Freunde','Friends','Prijatelji','Amici')],['allein',t('Allein','Solo','Sam/sama','Da solo')]])}
     <label class="q">${t('Was mögt ihr?','What do you like?','Što volite?','Cosa vi piace?')}</label>${ch('int',INTS.map(([k,ic,l])=>[k,tt(l)]),1)}
     <label class="q">${t('Wie viel Programm?','How much activity?','Koliko aktivnosti?','Quanto programma?')}</label>${ch('tempo',[['ruhig',t('Entspannt','Relaxed','Opušteno','Rilassato')],['mittel',t('Ausgewogen','Balanced','Uravnoteženo','Equilibrato')],['viel',t('Viel erleben','Lots to do','Puno aktivnosti','Tante attività')]])}
@@ -1541,7 +1553,7 @@ async function tripMake(){
   const tr=trSync(),today=new Date().toLocaleDateString('sv');
   if(!tr.von||!tr.bis){toast(t('Bitte An- und Abreise wählen.','Please choose arrival and departure.','Odaberi dolazak i odlazak.','Scegli arrivo e partenza.'));return}
   if(tr.bis<tr.von){toast(t('Die Abreise liegt vor der Anreise.','Departure is before arrival.','Odlazak je prije dolaska.','La partenza è prima dell’arrivo.'));return}
-  if(tr.von<today){toast(t('Die Anreise liegt in der Vergangenheit.','Arrival is in the past.','Dolazak je u prošlosti.','L’arrivo è nel passato.'));return}
+  if(tr.bis<today){toast(t('Dieser Urlaub ist schon vorbei.','This holiday is already over.','Ovaj odmor je već završio.','Questa vacanza è già finita.'));return}
   view.innerHTML=`<div class="card"><span class="spin"></span>${t('Dein Urlaub wird zusammengestellt …','Building your holiday …','Slažem odmor …','Sto componendo la vacanza …')}</div>`;
   const w=await loadWx().catch(()=>null);
   tr.plan=buildTrip(tr,w);tr.edit=false;store.set('trip',tr);
@@ -1636,13 +1648,61 @@ function erleben(){
    ${orderList()}`;
 }
 
+function resCards(){const res=store.get('res',[]);return `<h3>${t('Meine Reservierungen','My bookings','Moje rezervacije','Le mie prenotazioni')}</h3>
+    ${res.length?res.slice().reverse().map(r=>`<div class="card ${r.date&&r.date<new Date().toLocaleDateString('sv')?'past':''}"><div class="row2"><div><b>${esc(r.name)}</b><div class="meta">${fmtDate(r)}, ${r.time}${t(' Uhr','',' h','')}<i class="sep"></i>${persons(r.n)}<i class="sep"></i>${r.via==='call'?t('KI-Anruf','AI call','AI poziv','Chiamata IA'):'WhatsApp'}</div></div><span class="light"><span class="dot" style="background:var(--ok)"></span>${t('bestätigt','confirmed','potvrđeno','confermata')}</span></div>${r.id?`<button class="lnk" onclick="cancelRes(${r.id})">${t('Stornieren (Demo)','Cancel (demo)','Otkaži (demo)','Annulla (demo)')}</button>`:''}</div>`).join(''):`<div class="card empty">${t('Noch keine Reservierung. Such dir unter „Essen“ ein Restaurant aus.','No bookings yet. Pick a restaurant under “Food”.','Još nema rezervacija. Odaberi restoran pod „Hrana“.','Ancora nessuna prenotazione. Scegli un ristorante in „Cibo“.')}</div>`}`}
+
+const dDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
+function tripPhase(){const tr=store.get('trip',null),td=new Date().toLocaleDateString('sv');
+  if(!tr||!tr.von)return {p:'none'};const bis=tr.bis||tr.von;
+  if(bis<td)return {p:'none',past:true};
+  if(tr.von>td)return {p:'pre',n:dDiff(td,tr.von),N:dDiff(tr.von,bis)+1,tr};
+  return {p:'on',day:dDiff(tr.von,td)+1,N:dDiff(tr.von,bis)+1,tr,idx:dDiff(tr.von,td)};}
+const fRange=tr=>{const f=d=>new Date(d+'T12:00').toLocaleDateString(LOC[lang],{day:'numeric',month:'long'});return f(tr.von)+(tr.bis&&tr.bis!==tr.von?' – '+f(tr.bis):'')};
+function tripBanner(){const ph=tripPhase();
+  const card=(ic,b,sm,fn,hot)=>`<div class="now"><div class="it ${hot?'hot':''}" role="button" tabindex="0" onclick="${fn}"><span class="ic">${I(ic)}</span><div><b>${b}</b><small>${sm}</small></div><span class="go">${I('chev')}</span></div></div>`;
+  if(ph.p==='pre')return card('bag',ph.n===1?t('Morgen geht’s los!','Tomorrow you’re off!','Sutra krećete!','Domani si parte!'):t(`Noch ${ph.n} Tage bis Split`,`${ph.n} days to go until Split`,`Još ${ph.n} dana do Splita`,`Mancano ${ph.n} giorni a Spalato`),fRange(ph.tr)+'. '+t('Jetzt in Ruhe planen und vorab reservieren.','Plan at leisure and book ahead now.','Planirajte i rezervirajte unaprijed.','Pianifica con calma e prenota in anticipo.'),"go('meins')",1);
+  if(ph.p==='on'){const tr=ph.tr,d=tr.plan&&tr.plan[ph.idx];const nx=d?d.slots.map(([s,id])=>tt(SLOTL[s])+': '+slotText(id,ph.idx).split('.')[0]).slice(0,2).join('. '):t('Schau dir an, was heute passt.','See what fits today.','Pogledaj što danas odgovara.','Guarda cosa fa per te oggi.');
+    return card('bag',t(`Tag ${ph.day} von ${ph.N}`,`Day ${ph.day} of ${ph.N}`,`Dan ${ph.day} od ${ph.N}`,`Giorno ${ph.day} di ${ph.N}`),nx,"go('meins')",1)}
+  return card('cal',t('Wann bist du in Kroatien?','When are you in Croatia?','Kada si u Hrvatskoj?','Quando sei in Croazia?'),t('Reisedaten eintragen, dann plant die App mit.','Enter your travel dates and the app plans along.','Upiši datume putovanja i aplikacija planira s tobom.','Inserisci le date e l’app pianifica con te.'),"go('urlaub')",0);
+}
+function preSuggest(){const L=[['cal',t('Urlaub planen','Plan your holiday','Planiraj odmor','Pianifica la vacanza'),t('Alle Aktivitäten nach euren Reisedaten.','All activities by your travel dates.','Sve aktivnosti prema datumima.','Tutte le attività in base alle date.'),"go('urlaub')"],['food',t('Tisch vorab reservieren','Book a table ahead','Rezerviraj stol unaprijed','Prenota un tavolo in anticipo'),t('Beliebte Konobas sind im Sommer schnell voll.','Popular konobas fill up fast in summer.','Popularne konobe ljeti se brzo popune.','Le konobe più amate d’estate si riempiono presto.'),"go('essen')"]];
+  return L.map(([ic,b,sm,fn],i)=>`<div class="it ${i?'':'hot'}" role="button" tabindex="0" onclick="${fn}"><span class="ic">${I(ic)}</span><div><b>${b}</b><small>${sm}</small></div><span class="go">${I('chev')}</span></div>`).join('')}
+function meins(){
+  const ph=tripPhase(),tr=tripState(),sel=store.get('sights',[]).length,seen=store.get('seen',[]).length;
+  let head;
+  if(ph.p==='none')head=`<div class="card keep"><h3 style="margin:0 0 4px">${t('Noch keine Reisedaten','No travel dates yet','Još nema datuma','Ancora nessuna data')}</h3><p class="sub" style="margin:0 0 10px">${t('Trag ein, wann ihr in Kroatien seid. Dann zeigt die App hier euren Plan, Countdown und alles, was ihr gebucht habt.','Enter when you are in Croatia. Then the app shows your plan, countdown and everything you booked here.','Upišite kada ste u Hrvatskoj. Tada ovdje vidite plan, odbrojavanje i sve rezervacije.','Inserisci quando sarete in Croazia. Qui vedrai programma, conto alla rovescia e tutte le prenotazioni.')}</p><button class="btn" onclick="go('urlaub')">${I('cal')}${t('Reisedaten eintragen','Enter travel dates','Upiši datume','Inserisci le date')}</button></div>`;
+  else{const big=ph.p==='pre'?(ph.n===1?t('Morgen geht’s los!','Tomorrow you’re off!','Sutra krećete!','Domani si parte!'):t(`Noch ${ph.n} Tage`,`${ph.n} days to go`,`Još ${ph.n} dana`,`Mancano ${ph.n} giorni`)):t(`Tag ${ph.day} von ${ph.N}`,`Day ${ph.day} of ${ph.N}`,`Dan ${ph.day} od ${ph.N}`,`Giorno ${ph.day} di ${ph.N}`);
+    const pct=ph.p==='on'?Math.round(ph.day/ph.N*100):0;
+    head=`<div class="card keep trip-head"><div class="row2"><div><div class="big">${big}</div><div class="meta">${I('cal')} ${fRange(ph.tr)}, ${ph.N} ${t(ph.N===1?'Tag':'Tage',ph.N===1?'day':'days','dana','giorni')}</div></div><button class="btn small sec" onclick="tripEdit();go('urlaub')">${t('Ändern','Edit','Uredi','Modifica')}</button></div>${ph.p==='on'?`<div class="prog"><i style="width:${pct}%"></i></div>`:''}</div>`}
+  let plan='';
+  if(ph.p!=='none'){
+    if(tr.plan&&tr.plan.length){const i=ph.p==='on'?Math.min(ph.idx,tr.plan.length-1):0,d=tr.plan[i];
+      plan=`<h3>${ph.p==='on'?t('Heute','Today','Danas','Oggi'):t('Euer erster Tag','Your first day','Vaš prvi dan','Il vostro primo giorno')}</h3><div class="card day">${d.slots.map(([s,id])=>`<div class="slot"><span class="ic">${I(TAI[id].ic)}</span><div style="flex:1"><div class="w">${tt(SLOTL[s])}</div><div style="font-size:14px;line-height:1.4">${slotText(id,i)}</div><button class="lnk" onclick="${TAI[id].go}">${t('Ansehen','View','Pogledaj','Vedi')}</button></div></div>`).join('')}</div>
+        <button class="btn sec" onclick="tripView();go('urlaub')">${I('cal')}${t('Ganzen Plan ansehen','See the whole plan','Pogledaj cijeli plan','Vedi tutto il programma')} (${tr.plan.length} ${t('Tage','days','dana','giorni')})</button>`}
+    else plan=`<div class="now"><div class="it hot" role="button" tabindex="0" onclick="go('urlaub')"><span class="ic">${I('cal')}</span><div><b>${t('Plan erstellen lassen','Have a plan made','Napravi plan','Crea il programma')}</b><small>${t('Die App stellt alle Tage nach euren Wünschen zusammen.','The app puts all days together to your wishes.','Aplikacija slaže sve dane po vašim željama.','L’app compone tutti i giorni secondo i vostri desideri.')}</small></div><span class="go">${I('chev')}</span></div></div>`}
+  const prep=ph.p==='pre'?`<h3>${t('Vor der Reise','Before you travel','Prije puta','Prima del viaggio')}</h3><div class="card">${[
+     ['passport',t('Einreise & Botschaften prüfen','Check entry rules & embassies','Provjeri uvjete ulaska','Controlla ingresso e ambasciate'),"go('einreise')",false],
+     ['list',t('Sehenswürdigkeiten auswählen','Pick sights','Odaberi znamenitosti','Scegli le attrazioni'),"go('sights')",sel>0],
+     ['food',t('Tische vorab reservieren','Book tables ahead','Rezerviraj stolove unaprijed','Prenota i tavoli in anticipo'),"go('essen')",store.get('res',[]).length>0],
+     ['compass',t('Konzerte, Museen & Events aussuchen','Choose concerts, museums & events','Odaberi koncerte, muzeje i događanja','Scegli concerti, musei ed eventi'),"go('erleben')",false],
+     ['boat',t('Boot oder Ausflug anfragen','Request a boat or excursion','Zatraži brod ili izlet','Richiedi barca o escursione'),"go('boote')",false]
+   ].map(([ic,l,fn,done])=>`<div class="prep ${done?'done':''}" role="button" tabindex="0" onclick="${fn}"><span class="ic">${done?I('check'):I(ic)}</span><span>${l}</span>${I('chev')}</div>`).join('')}</div>`:'';
+  view.innerHTML=`${head}${plan}${prep}
+    ${resCards()}
+    ${orderList()}
+    <h3>${t('Sightseeing','Sightseeing','Znamenitosti','Attrazioni')}</h3>
+    <div class="card" role="button" tabindex="0" onclick="go('sights')"><div class="row2" style="font-size:14px"><b>${seen} ${t('von','of','od','di')} ${SIGHTS.length} ${t('gesehen','seen','viđeno','visti')}</b><span class="meta">${sel} ${t('ausgewählt','selected','odabrano','selezionati')}</span></div><div class="prog" style="margin-bottom:2px"><i style="width:${Math.round(seen/SIGHTS.length*100)}%"></i></div></div>
+    <button class="btn sec" onclick="share()">${I('share')}${t('Mit Reisegruppe teilen','Share with travel group','Podijeli s grupom','Condividi con il gruppo')}</button>`;
+}
+
 /* ---------- Registrierung ---------- */
 Object.assign(TITLES,{erleben:['Freizeit','Leisure','Slobodno vrijeme','Tempo libero'],sights:['Sightseeing','Sightseeing','Znamenitosti','Attrazioni'],geburtstag:['Feiern','Celebrations','Proslave','Feste'],einreise:['Einreise','Entry rules','Ulazak u zemlju','Ingresso'],urlaub:['Urlaubsplaner','Holiday planner','Planer odmora','Pianificatore']});
 Object.entries(CATS).forEach(([k,c])=>{TITLES[k]=c.title});
 const PAGES={erleben,sights:sightsPage,geburtstag,einreise,urlaub};
 Object.keys(CATS).forEach(k=>{PAGES[k]=()=>catPage(k)});
 const PARENT={sights:'erleben',geburtstag:'erleben',einreise:'erleben'};Object.keys(CATS).forEach(k=>{PARENT[k]='erleben'});
-SUB.push(...Object.keys(PAGES));
+SUB.push(...Object.keys(PAGES),'boote');
+PAGES.meins=meins;TITLES.meins=['Mein Urlaub','My trip','Moj odmor','Il mio viaggio'];
 
 /* für onclick-Attribute global machen */
 Object.assign(window,{go,goBack,toBeach,pick,reserve,toggleWish,syncRes,written,sendWritten,call,closeSheet,report,openNear,bpick,boatReq,resetAll,useGeo,cancelRes,say,share,copyShare,toggleNotif,demoToast,bookTrip,qpick,qsync,qquick,hubSync,hubQuick,hubPick,catGo,catEdit,catReq,sightToggle,sightSeen,bdSet,bdOrder,orderCancel,trSet,tripMake,tripView,tripEdit,tripShuffle,tripShare,tripText,
