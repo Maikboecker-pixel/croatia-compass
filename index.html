@@ -592,13 +592,10 @@ function suggest(w){
 function home(){
   const res=store.get('res',[]);
   const G=[['food',t('Restaurant','Restaurant','Restoran','Ristorante'),"go('essen')"],['beach',t('Strände','Beaches','Plaže','Spiagge'),"go('strand')"],['weather',t('Wetter','Weather','Vrijeme','Meteo'),"go('wetter')"],['ticket',t('Ausflüge','Trips','Izleti','Escursioni'),"go('ausflug')"],
-    ['ice',t('Eis','Ice cream','Sladoled','Gelato'),"openNear('ice_cream')"],['parking',t('Parken','Parking','Parking','Parcheggio'),"go('unterwegs')"],['cart',t('Supermarkt','Supermarket','Supermarket','Supermercato'),"openNear('supermarket')"],['pharmacy',t('Apotheke','Pharmacy','Ljekarna','Farmacia'),"openNear('pharmacy')"],
-    ['boat',t('Boote','Boats','Brodovi','Barche'),"go('boote')"],['drop',t('Wasser','Water','More','Acqua'),"go('wasser')"],lang==='hr'?['atm','Bankomat',"openNear('atm')"]:['talk',t('Sprache','Phrases','Fraze','Frasi'),"go('sprache')"],['sos',t('Notfall','Emergency','Hitno','Emergenza'),"go('notfall')"]];
+    ['compass',t('Freizeit & Aktivitäten','Leisure & activities','Slobodno vrijeme','Tempo libero'),"go('erleben')"],['cal',t('Urlaubsplaner','Holiday planner','Planer','Pianificatore'),"go('urlaub')"],['cart',t('Supermarkt','Supermarket','Supermarket','Supermercato'),"openNear('supermarket')"],['pharmacy',t('Apotheke','Pharmacy','Ljekarna','Farmacia'),"openNear('pharmacy')"],
+    ['boat',t('Boote','Boats','Brodovi','Barche'),"go('boote')"],['parking',t('Parken','Parking','Parking','Parcheggio'),"go('unterwegs')"],lang==='hr'?['atm','Bankomat',"openNear('atm')"]:['talk',t('Sprache','Phrases','Fraze','Frasi'),"go('sprache')"],['sos',t('Notfall','Emergency','Hitno','Emergenza'),"go('notfall')"]];
   view.innerHTML=`
     <div id="wxBox"><div class="hz loading"></div></div>
-    <h3>${t('Was interessiert dich?','What are you interested in?','Što te zanima?','Cosa ti interessa?')}</h3>
-    <p class="sub" style="margin-top:-4px">${t('Tippe an, was dich interessiert. Dann fragen wir kurz, was genau du suchst und an welchem Tag.','Tap what interests you. Then we briefly ask what exactly you are looking for and on which day.','Dodirni što te zanima. Zatim kratko pitamo što točno tražiš i kojeg dana.','Tocca cosa ti interessa. Poi ti chiediamo cosa cerchi esattamente e in quale giorno.')}</p>
-    <div class="grid">${(typeof CATS==='undefined'?[]:INTEREST_TILES()).map(([k,ic,l])=>`<div class="gi" role="button" tabindex="0" onclick="go('${k}')"><span class="ic">${I(ic)}</span>${l}</div>`).join('')}</div>
     <p class="sub">${t('Alles auf Deutsch, den Rest auf Kroatisch erledigen wir für dich.','Everything in English, we handle the Croatian for you.','Restorani, plaže, vrijeme i sve ostalo u blizini.','Tutto in italiano, al croato pensiamo noi.')}</p>
     <div class="now" id="now">${suggest(WX)}</div>
     <h3>${t('Alles für deinen Tag','Everything for your day','Sve za tvoj dan','Tutto per la tua giornata')}</h3>
