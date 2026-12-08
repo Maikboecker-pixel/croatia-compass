@@ -178,7 +178,8 @@
   .slot .lnk{color:var(--sea);padding-top:3px}
   .card .list a svg.i{width:16px;height:16px}
   .two>div{min-width:0}
-  .two input{min-width:0;max-width:100%;-webkit-appearance:none;appearance:none}
+  .two input{min-width:0;max-width:100%}
+  input[type=date],input[type=time]{min-height:46px;display:block}
   .stepn{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--deep);color:#fff;font-size:11.5px;font-weight:700;margin-right:7px;vertical-align:1px}
   label.q small{font-weight:500;color:var(--mute);font-size:12px}
   small.dl{display:block;font-size:12px;color:var(--mute);margin-top:4px}
@@ -1256,16 +1257,17 @@ const CATS={
 };
 const iname=it=>Array.isArray(it.n)?tt(it.n):it.n;
 const iplace=it=>Array.isArray(it.p)?tt(it.p):it.p;
-function qa(k){const a=store.get('q_'+k,{});if(!a.von){const tr=store.get('trip',null);if(tr&&tr.von){a.von=tr.von;a.bis=tr.bis}}return a}
+function qa(k){const a=store.get('q_'+k,{}),td=new Date().toLocaleDateString('sv');if(a.von&&(a.bis||a.von)<td){a.von='';a.bis='';a.done=false}else if(a.von&&a.von<td)a.von=td;if(!a.von){const tr=store.get('trip',null);if(tr&&tr.von&&(tr.bis||tr.von)>=td){a.von=tr.von<td?td:tr.von;a.bis=capBis(a.von,tr.bis)}}return a}
+function capBis(von,bis){if(!bis||bis<=von)return '';const m=new Date(von+'T12:00');m.setDate(m.getDate()+30);const c=m.toLocaleDateString('sv');return bis>c?c:bis}
 function qsave(k,a){store.set('q_'+k,a)}
 function qpick(k,q,v,multi){const a=qsync(k);if(multi){const x=a[q]||[];const i=x.indexOf(v);i>=0?x.splice(i,1):x.push(v);a[q]=x}else a[q]=a[q]===v?null:v;qsave(k,a);const y=view.scrollTop;catPage(k);view.scrollTop=y}
-function qsync(k){const a=qa(k);const v=$('#cq_von'),b=$('#cq_bis');if(v){a.von=v.value;a.bis=b.value&&b.value>=v.value?b.value:''}qsave(k,a);return a}
+function qsync(k){const a=qa(k);const v=$('#cq_von'),b=$('#cq_bis');if(v){a.von=v.value;a.bis=b.value&&b.value>v.value?b.value:'';b.min=v.value||v.min;if(!a.bis)b.value=''}qsave(k,a);return a}
 const isoD=d=>d.toLocaleDateString('sv');
 function qquick(k,w){const a=qsync(k),d=new Date();d.setHours(12);
   if(w==='heute'){a.von=isoD(d);a.bis=''}
   else if(w==='morgen'){d.setDate(d.getDate()+1);a.von=isoD(d);a.bis=''}
   else if(w==='we'){const wd=(d.getDay()+6)%7;const sa=new Date(d);sa.setDate(d.getDate()+(wd>=5?0:5-wd));const so=new Date(sa);so.setDate(sa.getDate()+(wd===6?0:1));if(wd===6){a.von=isoD(d);a.bis=''}else{a.von=isoD(sa);a.bis=isoD(so)}}
-  else if(w==='trip'){const tr=store.get('trip',null);if(tr){a.von=tr.von;a.bis=tr.bis}}
+  else if(w==='trip'){const tr=store.get('trip',null);if(tr){const td=isoD(new Date());a.von=tr.von<td?td:tr.von;a.bis=capBis(a.von,tr.bis)}}
   qsave(k,a);const y=view.scrollTop;catPage(k);view.scrollTop=y}
 function catDays(a){if(!a.von)return null;const out=[];const d=new Date(a.von+'T12:00'),e=new Date((a.bis||a.von)+'T12:00');while(d<=e&&out.length<31){out.push(new Date(d));d.setDate(d.getDate()+1)}return out}
 function itemDays(it,days){return days.filter(d=>{const mo=d.getMonth()+1,wd=(d.getDay()+6)%7+1,md=isoD(d).slice(5);
@@ -1290,7 +1292,8 @@ const FIT=[['passt sehr gut','great match','odlično odgovara','ottima scelta'],
 function itemCard(k,x){
   const C=CATS[k],it=x.it,f=x.answered?Math.min(x.miss.length,2):-1;
   const meta=[iplace(it),x.d!=null?fmtDist(x.d):'',it.at?t('Beginn ','starts ','početak ','inizio ')+it.at:'',it.pr?t('ab','from','od','da')+' '+it.pr+' €':(C.act==='req'&&it.a.preis&&it.a.preis.includes('frei')?t('kostenlos','free','besplatno','gratis'):'')].filter(Boolean).join('<i class="sep"></i>');
-  const btn=C.act==='req'?`<button class="btn small" onclick="catReq('${k}',${x.i})">${tt(C.actL)}</button>`:`<a class="btn small sec" href="${gmaps(it.q||iname(it))}" target="_blank">${I('clock')}${tt(C.actL)}</a>`;
+  const free=it.a.preis&&it.a.preis.includes('frei')&&!it.pr;
+  const btn=free?`<span class="tag">${t('kostenlos, ohne Anmeldung','free, no booking needed','besplatno, bez prijave','gratis, senza prenotazione')}</span>`:C.act==='req'?`<button class="btn small" onclick="catReq('${k}',${x.i})">${tt(C.actL)}</button>`:`<a class="btn small sec" href="${gmaps(it.q||iname(it))}" target="_blank">${I('clock')}${tt(C.actL)}</a>`;
   const fd=x.fd||[],more=fd.length>4?` ${t('und','and','i','e')} ${fd.length-4} ${t('weitere','more','više','altri')}`:'';
   return `<div class="card">${f>=0?`<span class="score" style="color:${['var(--ok)','var(--sea)','var(--mute)'][f]}">${t(...FIT[f])}</span>`:''}
     <h3>${esc(iname(it))}</h3><div class="meta">${meta}</div>
@@ -1304,6 +1307,7 @@ function itemCard(k,x){
 function catGo(k){const a=qsync(k),q0=CATS[k].qs[0];
   if(!a.von){toast(t('Bitte zuerst ein Datum wählen.','Please choose a date first.','Najprije odaberi datum.','Scegli prima una data.'));$('#cq_von').focus();return}
   if(a.von<isoD(new Date())){toast(t('Das Datum liegt in der Vergangenheit.','That date is in the past.','Datum je u prošlosti.','La data è nel passato.'));return}
+  if(a.bis&&(new Date(a.bis)-new Date(a.von))/864e5>30){toast(t('Bitte höchstens 31 Tage wählen.','Please choose at most 31 days.','Odaberi najviše 31 dan.','Scegli al massimo 31 giorni.'));return}
   const v=a[q0.k];if(q0.multi?!(v&&v.length):!v){toast(t('Bitte bei der ersten Frage etwas auswählen.','Please pick something in the first question.','Odaberi nešto u prvom pitanju.','Scegli qualcosa nella prima domanda.'));return}
   a.done=true;qsave(k,a);view.scrollTop=0;catPage(k)}
 function catEdit(k){const a=qa(k);a.done=false;qsave(k,a);view.scrollTop=0;catPage(k)}
@@ -1317,7 +1321,7 @@ function catPage(k){
      <div class="card keep">
       ${step(1,t('Wann möchtet ihr das machen?','When would you like to go?','Kada želite ići?','Quando volete andarci?'))}
       <div class="two"><div><small class="dl">${t('Am / ab','On / from','Dana / od','Il / dal')}</small><input type="date" id="cq_von" value="${a.von||''}" min="${today}" onchange="qsync('${k}')"></div><div><small class="dl">${t('bis (optional)','until (optional)','do (neobavezno)','al (facoltativo)')}</small><input type="date" id="cq_bis" value="${a.bis||''}" min="${a.von||today}" onchange="qsync('${k}')"></div></div>
-      <div class="chips" style="margin-top:8px">${qk('heute',t('Heute','Today','Danas','Oggi'))}${qk('morgen',t('Morgen','Tomorrow','Sutra','Domani'))}${qk('we',t('Wochenende','Weekend','Vikend','Weekend'))}${tr&&tr.von?qk('trip',t('Ganzer Urlaub','Whole holiday','Cijeli odmor','Tutta la vacanza')):''}</div>
+      <div class="chips" style="margin-top:8px">${qk('heute',t('Heute','Today','Danas','Oggi'))}${qk('morgen',t('Morgen','Tomorrow','Sutra','Domani'))}${qk('we',t('Wochenende','Weekend','Vikend','Weekend'))}${tr&&tr.von&&(tr.bis||tr.von)>=today?qk('trip',t('Ganzer Urlaub','Whole holiday','Cijeli odmor','Tutta la vacanza')):''}</div>
       ${qs}
      </div>
      ${C.info?C.info(a):''}
@@ -1363,7 +1367,7 @@ function sightsPage(){
     <div class="prog"><i style="width:${Math.round(ns/total*100)}%"></i></div>
     ${SIGHTS.map(([k,nm,min,free,lat,lon,x])=>{const on=sel.includes(k),sn=seen.includes(k),d=km(POS.lat,POS.lon,lat,lon);return `<div class="card chk-row ${sn?'done':''}">
       <button class="tick ${on?'on':''}" role="checkbox" aria-checked="${on}" aria-label="${esc(tt(nm))}" onclick="sightToggle('${k}')">${I('check')}</button>
-      <div style="flex:1"><b>${tt(nm)}</b><div class="meta" style="margin:2px 0 4px">${min<60?min+' Min.':(min/60)+' '+t('Std.','h','h','h')}<i class="sep"></i>${free?t('kostenlos','free','besplatno','gratis'):t('Eintritt','paid entry','ulaznica','a pagamento')}<i class="sep"></i>${fmtDist(d)}</div>
+      <div style="flex:1"><b>${tt(nm)}</b><div class="meta" style="margin:2px 0 4px">${min<60?min+' '+t('Min.','min','min','min'):(min/60).toLocaleString(LOC[lang])+' '+t('Std.','h','h','h')}<i class="sep"></i>${free?t('kostenlos','free','besplatno','gratis'):t('Eintritt','paid entry','ulaznica','a pagamento')}<i class="sep"></i>${fmtDist(d)}</div>
       <div style="font-size:13px;line-height:1.4">${tt(x)}</div>
       <button class="lnk" onclick="sightSeen('${k}')">${sn?'✓ '+t('gesehen','seen','viđeno','visto'):t('Als gesehen markieren','Mark as seen','Označi kao viđeno','Segna come visto')}</button></div></div>`}).join('')}
     <button class="btn" onclick="go('urlaub')">${I('cal')}${t('Im Urlaubsplaner einplanen','Add to the holiday planner','Dodaj u planer odmora','Inserisci nel pianificatore')}</button>`;
@@ -1426,6 +1430,8 @@ const PRICE={torte:{4:35,8:55,12:75,20:110},blumen:40,deko:30};
 function bdOrder(){
   const b=bdSync();
   if(!b.datum){toast(t('Bitte ein Datum wählen.','Please pick a date.','Odaberi datum.','Scegli una data.'));return}
+  if(b.datum<new Date().toLocaleDateString('sv')){toast(t('Das Datum liegt in der Vergangenheit.','That date is in the past.','Datum je u prošlosti.','La data è nel passato.'));return}
+  if(!b.zeit)b.zeit='18:00';
   if(!b.adr){toast(t('Bitte die Lieferadresse eintragen.','Please enter the delivery address.','Upiši adresu dostave.','Inserisci l’indirizzo di consegna.'));$('#bd_adr').focus();return}
   const items=b.was.filter(x=>x!=='tisch');
   if(!items.length){toast(t('Bitte Torte, Blumen oder Deko wählen.','Please choose cake, flowers or decorations.','Odaberi tortu, cvijeće ili dekoraciju.','Scegli torta, fiori o decorazioni.'));return}
@@ -1531,7 +1537,7 @@ function buildTrip(tr,w){
   while(d<=end&&days.length<21){days.push(d.toLocaleDateString('sv'));d.setDate(d.getDate()+1)}
   const ints=tr.int.length?tr.int:['strand','kultur'];
   const sel=store.get('sights',[]);const pref=new Set(['klis','salona','trogir','marjan'].filter(k=>sel.includes(k)));
-  const used=new Set(),N=days.length;
+  const used=new Set(),N=days.length,full=days[N-1]===tr.bis;
   const rainy=date=>{if(!w||!w.daily||!w.daily.time)return false;const i=w.daily.time.indexOf(date);return i>=0&&w.daily.weather_code[i]>=61};
   const ok=(a,date,slot,idx)=>{const dt=new Date(date+'T12:00'),mo=dt.getMonth()+1,wd=(dt.getDay()+6)%7+1;
     if(a.s!==slot)return false;if(a.m&&!a.m.includes(mo))return false;if(a.range&&!inRange(date,a.range))return false;
@@ -1544,7 +1550,7 @@ function buildTrip(tr,w){
   const every=tr.tempo==='viel'?2:tr.tempo==='ruhig'?4:3;
   return days.map((date,idx)=>{const rain=rainy(date);let slots=[];
     if(idx===0&&N>1){slots=[['arrive','arrive'],['eve',pick(date,'eve',idx,rain)||'dinner']]}
-    else if(idx===N-1&&N>1){slots=[['depart','depart']]}
+    else if(idx===N-1&&N>1&&full){slots=[['depart','depart']]}
     else{
       const dayTrip=!rain&&idx%every===1?pick(date,'day',idx,rain):null;
       if(dayTrip)slots.push(['day',dayTrip]);
