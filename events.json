@@ -1,0 +1,58 @@
+{
+  "stand": "2026-12-08T23:00",
+  "events": [
+    {
+      "id": "silvester", "cat": "events",
+      "n": ["Silvester auf der Riva: Jelena Rozga & Jakov Jozinović", "New Year’s Eve on the Riva: Jelena Rozga & Jakov Jozinović", "Doček na Rivi: Jelena Rozga i Jakov Jozinović", "Capodanno sulla Riva: Jelena Rozga e Jakov Jozinović", "Sylwester na Rivie: Jelena Rozga i Jakov Jozinović", "Silvestr na Rivě: Jelena Rozga a Jakov Jozinović"],
+      "p": "Split, Riva", "q": "Riva Split", "lat": 43.5078, "lon": 16.4392,
+      "dd": [["2026-12-31", "2026-12-31"]],
+      "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
+      "a": {"art": ["advent", "musik"], "kids": ["ja", "nein"], "preis": ["frei"]},
+      "x": ["Open-Air-Konzert zum Jahreswechsel mit Jelena Rozga und Jakov Jozinović, um Mitternacht Feuerwerk über dem Hafen. Früh kommen, die Riva wird sehr voll.", "Open-air New Year’s concert with Jelena Rozga and Jakov Jozinović, fireworks over the harbour at midnight. Come early, the Riva gets very full.", "Koncert na otvorenom za doček s Jelenom Rozgom i Jakovom Jozinovićem, u ponoć vatromet iznad luke. Dođite ranije, Riva bude prepuna.", "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.", "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.", "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."]
+    },
+    {
+      "id": "dino-merlin-riva-2026", "cat": "events",
+      "n": ["Dino Merlin live auf der Riva", "Dino Merlin live on the Riva", "Dino Merlin na Rivi", "Dino Merlin dal vivo sulla Riva", "Dino Merlin na żywo na Rivie", "Dino Merlin živě na Rivě"],
+      "p": "Split, Riva", "q": "Riva Split", "lat": 43.5078, "lon": 16.4392,
+      "dd": [["2026-12-30", "2026-12-30"]],
+      "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
+      "a": {"art": ["advent", "musik"], "kids": ["ja", "nein"], "preis": ["frei"]},
+      "x": ["Am Abend vor Silvester spielt der bosnische Star Dino Merlin unter freiem Himmel an der Uferpromenade.", "On the evening before New Year’s Eve, Bosnian star Dino Merlin plays an open-air show on the waterfront.", "Večer uoči Nove godine bosanska zvijezda Dino Merlin pjeva na otvorenom na Rivi.", "La sera prima di Capodanno la star bosniaca Dino Merlin suona all’aperto sul lungomare.", "Wieczorem przed sylwestrem bośniacka gwiazda Dino Merlin zagra plenerowy koncert na nabrzeżu.", "Večer před Silvestrem zahraje bosenská hvězda Dino Merlin pod širým nebem na nábřeží."]
+    },
+    {
+      "id": "hnk-orasar-2026", "cat": "theater",
+      "n": ["Ballett: Der Nussknacker (Orašar)", "Ballet: The Nutcracker (Orašar)", "Balet: Orašar", "Balletto: Lo schiaccianoci (Orašar)", "Balet: Dziadek do orzechów (Orašar)", "Balet: Louskáček (Orašar)"],
+      "p": "HNK Split", "lat": 43.5104, "lon": 16.4369,
+      "dd": [["2026-12-19", "2026-12-19"]],
+      "web": "https://www.hnk-split.hr/raspored",
+      "a": {"sparte": ["ballett", "kinder"]},
+      "x": ["Tschaikowskys Weihnachtsballett im Nationaltheater, Premiere am 19. Dezember. Weitere Vorstellungen stehen im Spielplan des Theaters.", "Tchaikovsky’s Christmas ballet at the National Theatre, opening on 19 December. Further performances are in the theatre’s schedule.", "Čajkovskijev božićni balet u HNK, prva izvedba 19. prosinca. Ostale izvedbe su u rasporedu kazališta.", "Il balletto natalizio di Čajkovskij al Teatro nazionale, prima il 19 dicembre. Altre repliche nel calendario del teatro.", "Świąteczny balet Czajkowskiego w Teatrze Narodowym, premiera 19 grudnia. Kolejne spektakle w repertuarze teatru.", "Čajkovského vánoční balet v Národním divadle, premiéra 19. prosince. Další představení najdeš v programu divadla."]
+    },
+    {
+      "id": "hnk-bozicni-koncert-2026", "cat": "theater",
+      "n": ["Weihnachtskonzert im HNK", "Christmas concert at the HNK", "Božićni koncert u HNK", "Concerto di Natale all’HNK", "Koncert bożonarodzeniowy w HNK", "Vánoční koncert v HNK"],
+      "p": "HNK Split", "lat": 43.5104, "lon": 16.4369,
+      "dd": [["2026-12-23", "2026-12-23"]],
+      "web": "https://www.hnk-split.hr/raspored",
+      "a": {"sparte": ["konzert"]},
+      "x": ["Festliches Konzert des Theaters kurz vor Weihnachten. Uhrzeit und Programm im Spielplan.", "The theatre’s festive concert just before Christmas. Time and programme in the schedule.", "Svečani koncert kazališta uoči Božića. Satnica i program u rasporedu.", "Concerto festivo del teatro poco prima di Natale. Orario e programma nel calendario.", "Uroczysty koncert teatru tuż przed świętami. Godzina i program w repertuarze.", "Slavnostní koncert divadla těsně před Vánoci. Čas a program v programu divadla."]
+    }
+  ],
+  "news": [
+    {
+      "id": "advent-split-2026", "d": "2026-12-08", "bis": "2027-01-06", "src": "Visit Split",
+      "url": "https://visitsplit.com/en/6430/advent-in-split-2026",
+      "x": ["Advent in Split läuft vom 27. November bis 6. Januar. Stände und Bühnen gibt es an der Riva, auf den Prokurative, auf der Pjaca und in der Marmontova.", "Advent in Split runs from 27 November to 6 January. Stalls and stages are on the Riva, Prokurative, Pjaca and Marmontova street.", "Advent u Splitu traje od 27. studenoga do 6. siječnja. Štandovi i pozornice su na Rivi, Prokurativama, Pjaci i u Marmontovoj.", "L’Avvento a Spalato dura dal 27 novembre al 6 gennaio. Bancarelle e palchi sulla Riva, alle Prokurative, sulla Pjaca e in via Marmontova.", "Adwent w Splicie trwa od 27 listopada do 6 stycznia. Stoiska i sceny są na Rivie, Prokurative, Pjacy i ulicy Marmontova.", "Advent ve Splitu trvá od 27. listopadu do 6. ledna. Stánky a pódia jsou na Rivě, Prokurative, Pjace a v ulici Marmontova."]
+    },
+    {
+      "id": "riva-silvester-2026", "d": "2026-12-08", "bis": "2026-12-31", "src": "karlobag.eu",
+      "url": "https://karlobag.eu/en/music/split-s-new-year-2027-concerts-jelena-rozga-and-jakov-jozinovic-on-the-riva-dino-58ena/",
+      "x": ["Silvester auf der Riva: Am 30.12. spielt Dino Merlin, am 31.12. feiern Jelena Rozga und Jakov Jozinović mit dem Publikum ins neue Jahr.", "New Year on the Riva: Dino Merlin plays on 30 December, and Jelena Rozga and Jakov Jozinović see in the new year on 31 December.", "Doček na Rivi: 30. prosinca nastupa Dino Merlin, a 31. prosinca Novu godinu dočekuju Jelena Rozga i Jakov Jozinović.", "Capodanno sulla Riva: il 30 dicembre suona Dino Merlin, il 31 dicembre Jelena Rozga e Jakov Jozinović accolgono il nuovo anno.", "Sylwester na Rivie: 30 grudnia gra Dino Merlin, a 31 grudnia nowy rok witają Jelena Rozga i Jakov Jozinović.", "Silvestr na Rivě: 30. prosince hraje Dino Merlin, 31. prosince vítají nový rok Jelena Rozga a Jakov Jozinović."]
+    },
+    {
+      "id": "peljesac-sanacija", "d": "2026-12-08", "bis": "2026-12-22", "src": "Dalmacija Danas",
+      "url": "https://www.dalmacijadanas.hr/peljeski-most-ide-u-veliku-sanaciju-zbog-pukotina-radovi-bi-mogli-trajati-sve-do-2028-godine/",
+      "x": ["Die Pelješac-Brücke wird wegen Rissen umfassend saniert. Die Arbeiten könnten bis 2028 dauern. Wer Richtung Dubrovnik fährt, sollte vorher die Verkehrslage prüfen.", "The Pelješac Bridge is getting a major repair because of cracks. The work could last until 2028. If you drive towards Dubrovnik, check the traffic first.", "Pelješki most ide u veliku sanaciju zbog pukotina. Radovi bi mogli trajati do 2028. Ako putujete prema Dubrovniku, provjerite stanje u prometu.", "Il ponte di Sabbioncello sarà ristrutturato a fondo per delle crepe. I lavori potrebbero durare fino al 2028. Se andate verso Dubrovnik, controllate prima il traffico.", "Most na Pelješac przejdzie gruntowny remont z powodu pęknięć. Prace mogą potrwać do 2028 roku. Jadąc w stronę Dubrownika, sprawdź wcześniej sytuację na drodze.", "Most na Pelješac čeká kvůli prasklinám velká oprava. Práce mohou trvat až do roku 2028. Pokud jedeš směrem na Dubrovník, ověř si předem dopravní situaci."]
+    }
+  ]
+}
