@@ -1,58 +1,526 @@
 {
-  "stand": "2026-12-08T23:00",
-  "events": [
-    {
-      "id": "silvester", "cat": "events",
-      "n": ["Silvester auf der Riva: Jelena Rozga & Jakov Jozinović", "New Year’s Eve on the Riva: Jelena Rozga & Jakov Jozinović", "Doček na Rivi: Jelena Rozga i Jakov Jozinović", "Capodanno sulla Riva: Jelena Rozga e Jakov Jozinović", "Sylwester na Rivie: Jelena Rozga i Jakov Jozinović", "Silvestr na Rivě: Jelena Rozga a Jakov Jozinović"],
-      "p": "Split, Riva", "q": "Riva Split", "lat": 43.5078, "lon": 16.4392,
-      "dd": [["2026-12-31", "2026-12-31"]],
-      "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
-      "a": {"art": ["advent", "musik"], "kids": ["ja", "nein"], "preis": ["frei"]},
-      "x": ["Open-Air-Konzert zum Jahreswechsel mit Jelena Rozga und Jakov Jozinović, um Mitternacht Feuerwerk über dem Hafen. Früh kommen, die Riva wird sehr voll.", "Open-air New Year’s concert with Jelena Rozga and Jakov Jozinović, fireworks over the harbour at midnight. Come early, the Riva gets very full.", "Koncert na otvorenom za doček s Jelenom Rozgom i Jakovom Jozinovićem, u ponoć vatromet iznad luke. Dođite ranije, Riva bude prepuna.", "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.", "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.", "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."]
-    },
-    {
-      "id": "dino-merlin-riva-2026", "cat": "events",
-      "n": ["Dino Merlin live auf der Riva", "Dino Merlin live on the Riva", "Dino Merlin na Rivi", "Dino Merlin dal vivo sulla Riva", "Dino Merlin na żywo na Rivie", "Dino Merlin živě na Rivě"],
-      "p": "Split, Riva", "q": "Riva Split", "lat": 43.5078, "lon": 16.4392,
-      "dd": [["2026-12-30", "2026-12-30"]],
-      "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
-      "a": {"art": ["advent", "musik"], "kids": ["ja", "nein"], "preis": ["frei"]},
-      "x": ["Am Abend vor Silvester spielt der bosnische Star Dino Merlin unter freiem Himmel an der Uferpromenade.", "On the evening before New Year’s Eve, Bosnian star Dino Merlin plays an open-air show on the waterfront.", "Večer uoči Nove godine bosanska zvijezda Dino Merlin pjeva na otvorenom na Rivi.", "La sera prima di Capodanno la star bosniaca Dino Merlin suona all’aperto sul lungomare.", "Wieczorem przed sylwestrem bośniacka gwiazda Dino Merlin zagra plenerowy koncert na nabrzeżu.", "Večer před Silvestrem zahraje bosenská hvězda Dino Merlin pod širým nebem na nábřeží."]
-    },
-    {
-      "id": "hnk-orasar-2026", "cat": "theater",
-      "n": ["Ballett: Der Nussknacker (Orašar)", "Ballet: The Nutcracker (Orašar)", "Balet: Orašar", "Balletto: Lo schiaccianoci (Orašar)", "Balet: Dziadek do orzechów (Orašar)", "Balet: Louskáček (Orašar)"],
-      "p": "HNK Split", "lat": 43.5104, "lon": 16.4369,
-      "dd": [["2026-12-19", "2026-12-19"]],
-      "web": "https://www.hnk-split.hr/raspored",
-      "a": {"sparte": ["ballett", "kinder"]},
-      "x": ["Tschaikowskys Weihnachtsballett im Nationaltheater, Premiere am 19. Dezember. Weitere Vorstellungen stehen im Spielplan des Theaters.", "Tchaikovsky’s Christmas ballet at the National Theatre, opening on 19 December. Further performances are in the theatre’s schedule.", "Čajkovskijev božićni balet u HNK, prva izvedba 19. prosinca. Ostale izvedbe su u rasporedu kazališta.", "Il balletto natalizio di Čajkovskij al Teatro nazionale, prima il 19 dicembre. Altre repliche nel calendario del teatro.", "Świąteczny balet Czajkowskiego w Teatrze Narodowym, premiera 19 grudnia. Kolejne spektakle w repertuarze teatru.", "Čajkovského vánoční balet v Národním divadle, premiéra 19. prosince. Další představení najdeš v programu divadla."]
-    },
-    {
-      "id": "hnk-bozicni-koncert-2026", "cat": "theater",
-      "n": ["Weihnachtskonzert im HNK", "Christmas concert at the HNK", "Božićni koncert u HNK", "Concerto di Natale all’HNK", "Koncert bożonarodzeniowy w HNK", "Vánoční koncert v HNK"],
-      "p": "HNK Split", "lat": 43.5104, "lon": 16.4369,
-      "dd": [["2026-12-23", "2026-12-23"]],
-      "web": "https://www.hnk-split.hr/raspored",
-      "a": {"sparte": ["konzert"]},
-      "x": ["Festliches Konzert des Theaters kurz vor Weihnachten. Uhrzeit und Programm im Spielplan.", "The theatre’s festive concert just before Christmas. Time and programme in the schedule.", "Svečani koncert kazališta uoči Božića. Satnica i program u rasporedu.", "Concerto festivo del teatro poco prima di Natale. Orario e programma nel calendario.", "Uroczysty koncert teatru tuż przed świętami. Godzina i program w repertuarze.", "Slavnostní koncert divadla těsně před Vánoci. Čas a program v programu divadla."]
-    }
-  ],
-  "news": [
-    {
-      "id": "advent-split-2026", "d": "2026-12-08", "bis": "2027-01-06", "src": "Visit Split",
-      "url": "https://visitsplit.com/en/6430/advent-in-split-2026",
-      "x": ["Advent in Split läuft vom 27. November bis 6. Januar. Stände und Bühnen gibt es an der Riva, auf den Prokurative, auf der Pjaca und in der Marmontova.", "Advent in Split runs from 27 November to 6 January. Stalls and stages are on the Riva, Prokurative, Pjaca and Marmontova street.", "Advent u Splitu traje od 27. studenoga do 6. siječnja. Štandovi i pozornice su na Rivi, Prokurativama, Pjaci i u Marmontovoj.", "L’Avvento a Spalato dura dal 27 novembre al 6 gennaio. Bancarelle e palchi sulla Riva, alle Prokurative, sulla Pjaca e in via Marmontova.", "Adwent w Splicie trwa od 27 listopada do 6 stycznia. Stoiska i sceny są na Rivie, Prokurative, Pjacy i ulicy Marmontova.", "Advent ve Splitu trvá od 27. listopadu do 6. ledna. Stánky a pódia jsou na Rivě, Prokurative, Pjace a v ulici Marmontova."]
-    },
-    {
-      "id": "riva-silvester-2026", "d": "2026-12-08", "bis": "2026-12-31", "src": "karlobag.eu",
-      "url": "https://karlobag.eu/en/music/split-s-new-year-2027-concerts-jelena-rozga-and-jakov-jozinovic-on-the-riva-dino-58ena/",
-      "x": ["Silvester auf der Riva: Am 30.12. spielt Dino Merlin, am 31.12. feiern Jelena Rozga und Jakov Jozinović mit dem Publikum ins neue Jahr.", "New Year on the Riva: Dino Merlin plays on 30 December, and Jelena Rozga and Jakov Jozinović see in the new year on 31 December.", "Doček na Rivi: 30. prosinca nastupa Dino Merlin, a 31. prosinca Novu godinu dočekuju Jelena Rozga i Jakov Jozinović.", "Capodanno sulla Riva: il 30 dicembre suona Dino Merlin, il 31 dicembre Jelena Rozga e Jakov Jozinović accolgono il nuovo anno.", "Sylwester na Rivie: 30 grudnia gra Dino Merlin, a 31 grudnia nowy rok witają Jelena Rozga i Jakov Jozinović.", "Silvestr na Rivě: 30. prosince hraje Dino Merlin, 31. prosince vítají nový rok Jelena Rozga a Jakov Jozinović."]
-    },
-    {
-      "id": "peljesac-sanacija", "d": "2026-12-08", "bis": "2026-12-22", "src": "Dalmacija Danas",
-      "url": "https://www.dalmacijadanas.hr/peljeski-most-ide-u-veliku-sanaciju-zbog-pukotina-radovi-bi-mogli-trajati-sve-do-2028-godine/",
-      "x": ["Die Pelješac-Brücke wird wegen Rissen umfassend saniert. Die Arbeiten könnten bis 2028 dauern. Wer Richtung Dubrovnik fährt, sollte vorher die Verkehrslage prüfen.", "The Pelješac Bridge is getting a major repair because of cracks. The work could last until 2028. If you drive towards Dubrovnik, check the traffic first.", "Pelješki most ide u veliku sanaciju zbog pukotina. Radovi bi mogli trajati do 2028. Ako putujete prema Dubrovniku, provjerite stanje u prometu.", "Il ponte di Sabbioncello sarà ristrutturato a fondo per delle crepe. I lavori potrebbero durare fino al 2028. Se andate verso Dubrovnik, controllate prima il traffico.", "Most na Pelješac przejdzie gruntowny remont z powodu pęknięć. Prace mogą potrwać do 2028 roku. Jadąc w stronę Dubrownika, sprawdź wcześniej sytuację na drodze.", "Most na Pelješac čeká kvůli prasklinám velká oprava. Práce mohou trvat až do roku 2028. Pokud jedeš směrem na Dubrovník, ověř si předem dopravní situaci."]
-    }
-  ]
+ "stand": "2026-12-11T06:33",
+ "events": [
+  {
+   "id": "candlelight-split-2026-12",
+   "cat": "events",
+   "n": [
+    "Candlelight-Konzerte im Hrvatski dom",
+    "Candlelight concerts at Hrvatski dom",
+    "Candlelight koncerti u Hrvatskom domu",
+    "Concerti Candlelight all’Hrvatski dom",
+    "Koncerty Candlelight w Hrvatskim domu",
+    "Koncerty Candlelight v Hrvatském domě"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2026-12-12",
+     "2026-12-12"
+    ],
+    [
+     "2026-12-19",
+     "2026-12-19"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8293/candelight-concerts-in-split-december",
+   "a": {
+    "art": [
+     "musik",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Konzerte bei Kerzenlicht im Saal Ivo Tijardović. Am 12.12. um 19 Uhr Hans Zimmer, um 21 Uhr Queen vs. ABBA. Am 19.12. um 19 und 21 Uhr Weihnachtsklassiker.",
+    "Candlelit concerts in the Ivo Tijardović hall. On 12 Dec Hans Zimmer at 7 pm and Queen vs ABBA at 9 pm. On 19 Dec Christmas classics at 7 pm and 9 pm.",
+    "Koncerti uz svijeće u dvorani Ivo Tijardović. 12. prosinca u 19 sati Hans Zimmer, u 21 sat Queen vs. ABBA. 19. prosinca u 19 i 21 sat božićni klasici.",
+    "Concerti a lume di candela nella sala Ivo Tijardović. Il 12 dicembre alle 19 Hans Zimmer, alle 21 Queen vs ABBA. Il 19 dicembre alle 19 e alle 21 classici di Natale.",
+    "Koncerty przy świecach w sali Ivo Tijardović. 12 grudnia o 19:00 Hans Zimmer, o 21:00 Queen vs ABBA. 19 grudnia o 19:00 i 21:00 świąteczne klasyki.",
+    "Koncerty při svíčkách v sále Ivo Tijardović. 12. prosince v 19 hodin Hans Zimmer, ve 21 hodin Queen vs. ABBA. 19. prosince v 19 a 21 hodin vánoční klasika."
+   ]
+  },
+  {
+   "id": "hnk-oluja-2026",
+   "cat": "theater",
+   "n": [
+    "Schauspiel: Der Sturm (Oluja)",
+    "Drama: The Tempest (Oluja)",
+    "Drama: Oluja",
+    "Prosa: La tempesta (Oluja)",
+    "Dramat: Burza (Oluja)",
+    "Činohra: Bouře (Oluja)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-12",
+     "2026-12-15"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/predstave/detalj?ArtMID=906&ArticleID=16108",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Neue Inszenierung von Shakespeares „Der Sturm“, Premiere am 12. Dezember um 20 Uhr. Weitere Vorstellungen bis 15. Dezember.",
+    "New production of Shakespeare’s The Tempest, opening on 12 December at 8 pm. Further performances until 15 December.",
+    "Nova postava Shakespeareove Oluje, premijera 12. prosinca u 20 sati. Repriza do 15. prosinca.",
+    "Nuovo allestimento de La tempesta di Shakespeare, prima il 12 dicembre alle 20. Repliche fino al 15 dicembre.",
+    "Nowa inscenizacja Burzy Szekspira, premiera 12 grudnia o 20:00. Kolejne spektakle do 15 grudnia.",
+    "Nové nastudování Shakespearovy Bouře, premiéra 12. prosince ve 20 hodin. Další představení do 15. prosince."
+   ]
+  },
+  {
+   "id": "sv-lucija-katedrala-2026",
+   "cat": "events",
+   "n": [
+    "Fest der hl. Lucia in der Kathedrale",
+    "Feast of St Lucy at the Cathedral",
+    "Blagdan sv. Lucije u katedrali",
+    "Festa di Santa Lucia in cattedrale",
+    "Święto św. Łucji w katedrze",
+    "Svátek sv. Lucie v katedrále"
+   ],
+   "p": "Split, Kathedrale St. Domnius",
+   "q": "Cathedral of Saint Domnius Split",
+   "lat": 43.5081,
+   "lon": 16.4402,
+   "dd": [
+    [
+     "2026-12-12",
+     "2026-12-13"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8380/blagdan-sv-lucije-u-splitskoj-katedrali",
+   "a": {
+    "art": [
+     "tradition",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Samstag 18 Uhr Messe mit Wassersegnung. Am Sonntag mehrere Messen, um 17 Uhr wird auf dem Peristyl das Friedenslicht aus Bethlehem empfangen. Die Krypta der hl. Lucia ist von 7 bis 19 Uhr offen.",
+    "Saturday 6 pm Mass with blessing of water. On Sunday several Masses, and at 5 pm the Light of Bethlehem is welcomed on the Peristyle. St Lucy’s crypt is open from 7 am to 7 pm.",
+    "U subotu u 18 sati misa i blagoslov vode. U nedjelju više misa, a u 17 sati na Peristilu se dočekuje Betlehemsko svjetlo. Kripta sv. Lucije otvorena je od 7 do 19 sati.",
+    "Sabato alle 18 messa con benedizione dell’acqua. Domenica diverse messe e alle 17 si accoglie la Luce di Betlemme sul Peristilio. La cripta di Santa Lucia è aperta dalle 7 alle 19.",
+    "W sobotę o 18:00 msza z poświęceniem wody. W niedzielę kilka mszy, a o 17:00 na Perystylu powitanie Betlejemskiego Światła. Krypta św. Łucji otwarta od 7:00 do 19:00.",
+    "V sobotu v 18 hodin mše se svěcením vody. V neděli několik mší a v 17 hodin se na Peristylu vítá Betlémské světlo. Krypta sv. Lucie je otevřená od 7 do 19 hodin."
+   ]
+  },
+  {
+   "id": "zoo-bozic-2026",
+   "cat": "events",
+   "n": [
+    "Weihnachtszauber im Zoo Split",
+    "Christmas magic at Split Zoo",
+    "Božićna čarolija u ZOO vrtu Split",
+    "Magia di Natale allo Zoo di Spalato",
+    "Świąteczna magia w zoo w Splicie",
+    "Vánoční kouzlo v zoo Split"
+   ],
+   "p": "Split, Zoo auf dem Marjan",
+   "q": "Zoološki vrt Split",
+   "lat": 43.5103,
+   "lon": 16.4206,
+   "dd": [
+    [
+     "2026-12-12",
+     "2026-12-12"
+    ],
+    [
+     "2026-12-20",
+     "2026-12-20"
+    ]
+   ],
+   "at": "10:00",
+   "web": "https://visitsplit.com/en/8357/christmas-magic-at-split-zoo",
+   "a": {
+    "art": [
+     "advent"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "Am 12.12. basteln Kinder Christbaumschmuck, am 20.12. kommt der Weihnachtsmann mit Musik, Spielen und Tombola. Workshops ab 3 Jahren, 5 € pro Kind, Anmeldung per Mail an den Zoo.",
+    "On 12 Dec children make Christmas ornaments, on 20 Dec Santa comes with music, games and a raffle. Workshops for ages 3+, €5 per child, register by email with the zoo.",
+    "12. prosinca djeca izrađuju božićne ukrase, a 20. prosinca dolazi Djed Božićnjak uz glazbu, igre i tombolu. Radionice za djecu od 3 godine, 5 € po djetetu, prijava e-mailom zoološkom vrtu.",
+    "Il 12 dicembre i bambini creano decorazioni natalizie, il 20 arriva Babbo Natale con musica, giochi e lotteria. Laboratori dai 3 anni, 5 € a bambino, iscrizione via e-mail allo zoo.",
+    "12 grudnia dzieci robią ozdoby choinkowe, 20 grudnia przychodzi Mikołaj z muzyką, zabawami i loterią. Warsztaty od 3 lat, 5 € za dziecko, zapisy mailowo w zoo.",
+    "12. prosince děti vyrábějí vánoční ozdoby, 20. prosince přijde Santa s hudbou, hrami a tombolou. Dílny od 3 let, 5 € za dítě, přihláška e-mailem v zoo."
+   ]
+  },
+  {
+   "id": "hajduk-rijeka-2026-12-13",
+   "cat": "events",
+   "n": [
+    "Fußball: Hajduk Split – Rijeka",
+    "Football: Hajduk Split vs Rijeka",
+    "Nogomet: Hajduk – Rijeka",
+    "Calcio: Hajduk Spalato – Rijeka",
+    "Piłka nożna: Hajduk Split – Rijeka",
+    "Fotbal: Hajduk Split – Rijeka"
+   ],
+   "p": "Split, Stadion Poljud",
+   "q": "Stadion Poljud Split",
+   "lat": 43.5197,
+   "lon": 16.4317,
+   "dd": [
+    [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   ],
+   "at": "15:00",
+   "web": "https://hajduk.hr/vijest/u-prodaji-ulaznice-za-utakmicu-hajduk--rijeka/18757",
+   "tix": "https://hajduk.ulaznice.hr",
+   "a": {
+    "art": [
+     "sport"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Heimspiel in der kroatischen Liga gegen Rijeka. Tickets bis zum Spieltag nur für Klubmitglieder, Restkarten gibt es am Spieltag im freien Verkauf.",
+    "Home match in the Croatian league against Rijeka. Until match day only club members can buy tickets, any remaining tickets go on general sale on the day.",
+    "Domaća utakmica 17. kola SuperSport HNL-a protiv Rijeke. Do dana utakmice ulaznice mogu kupiti samo članovi kluba, a preostale idu u slobodnu prodaju na dan utakmice.",
+    "Partita casalinga del campionato croato contro il Rijeka. Fino al giorno della gara i biglietti sono solo per i soci, quelli rimasti vanno in vendita libera il giorno stesso.",
+    "Mecz domowy ligi chorwackiej z Rijeką. Do dnia meczu bilety mogą kupić tylko członkowie klubu, pozostałe trafią do wolnej sprzedaży w dniu meczu.",
+    "Domácí zápas chorvatské ligy proti Rijece. Do dne zápasu kupují vstupenky jen členové klubu, zbylé lístky jdou v den zápasu do volného prodeje."
+   ]
+  },
+  {
+   "id": "hnk-figarov-pir-2026",
+   "cat": "theater",
+   "n": [
+    "Pocket Opera: Figaros Hochzeit",
+    "Pocket opera: The Marriage of Figaro",
+    "Pocket opera: Figarov pir",
+    "Pocket opera: Le nozze di Figaro",
+    "Pocket opera: Wesele Figara",
+    "Pocket opera: Figarova svatba"
+   ],
+   "p": "HNK Split, Foyer",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-15",
+     "2026-12-15"
+    ],
+    [
+     "2026-12-17",
+     "2026-12-17"
+    ]
+   ],
+   "at": "17:00",
+   "web": "https://www.hnk-split.hr/predstave/detalj?ArtMID=906&ArticleID=16119",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "oper"
+    ]
+   },
+   "x": [
+    "Mozarts Oper als kompakte Pocket-Opera im Foyer des Theaters. Premiere am 15. Dezember, zweite Vorstellung am 17. Dezember.",
+    "Mozart’s opera as a compact pocket opera in the theatre foyer. Opening on 15 December, second performance on 17 December.",
+    "Mozartova opera kao pocket opera u foyeru kazališta. Premijera 15. prosinca, druga izvedba 17. prosinca.",
+    "L’opera di Mozart in formato pocket opera nel foyer del teatro. Prima il 15 dicembre, replica il 17 dicembre.",
+    "Opera Mozarta w kameralnej wersji pocket opera w foyer teatru. Premiera 15 grudnia, drugi spektakl 17 grudnia.",
+    "Mozartova opera jako komorní pocket opera ve foyer divadla. Premiéra 15. prosince, druhé představení 17. prosince."
+   ]
+  },
+  {
+   "id": "hnk-orasar-2026",
+   "cat": "theater",
+   "n": [
+    "Ballett: Der Nussknacker (Orašar)",
+    "Ballet: The Nutcracker (Orašar)",
+    "Balet: Orašar",
+    "Balletto: Lo schiaccianoci (Orašar)",
+    "Balet: Dziadek do orzechów (Orašar)",
+    "Balet: Louskáček (Orašar)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-19",
+     "2026-12-19"
+    ],
+    [
+     "2026-12-21",
+     "2026-12-23"
+    ],
+    [
+     "2027-01-05",
+     "2027-01-05"
+    ],
+    [
+     "2027-01-07",
+     "2027-01-09"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/raspored",
+   "a": {
+    "sparte": [
+     "ballett",
+     "kinder"
+    ]
+   },
+   "x": [
+    "Tschaikowskys Weihnachtsballett im Nationaltheater. Vorstellungen im Dezember und Anfang Januar, einige Termine sind schon ausverkauft. Uhrzeiten im Spielplan.",
+    "Tchaikovsky’s Christmas ballet at the National Theatre. Performances in December and early January, some dates are already sold out. Times in the schedule.",
+    "Čajkovskijev božićni balet u HNK Split. Izvedbe su u prosincu i početkom siječnja, neki termini već su rasprodani. Satnica je u rasporedu.",
+    "Il balletto natalizio di Čajkovskij al Teatro nazionale. Repliche a dicembre e inizio gennaio, alcune date sono già esaurite. Orari nel calendario.",
+    "Świąteczny balet Czajkowskiego w Teatrze Narodowym. Spektakle w grudniu i na początku stycznia, część terminów jest już wyprzedana. Godziny w repertuarze.",
+    "Čajkovského vánoční balet v Národním divadle. Představení v prosinci a na začátku ledna, některé termíny jsou už vyprodané. Časy najdeš v programu."
+   ],
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
+  },
+  {
+   "id": "hnk-bozicni-koncert-2026",
+   "cat": "theater",
+   "n": [
+    "Weihnachtskonzert im HNK",
+    "Christmas concert at the HNK",
+    "Božićni koncert u HNK",
+    "Concerto di Natale all’HNK",
+    "Koncert bożonarodzeniowy w HNK",
+    "Vánoční koncert v HNK"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-23",
+     "2026-12-23"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/raspored",
+   "a": {
+    "sparte": [
+     "konzert"
+    ]
+   },
+   "x": [
+    "Weihnachtskonzert des Opernchors des HNK Split mit dem Chor des HNK Mostar und dem Orchester der Kunstakademie UMAS. Laut Theater ausverkauft.",
+    "Christmas concert by the HNK Split Opera Chorus with the HNK Mostar Chorus and the UMAS Arts Academy Orchestra. Sold out according to the theatre.",
+    "Božićni koncert Zbora Opere HNK Split, Zbora HNK Mostar i Orkestra UMAS-a. Prema kazalištu, ulaznice su rasprodane.",
+    "Concerto di Natale del Coro dell’Opera dell’HNK Split con il Coro dell’HNK Mostar e l’Orchestra dell’Accademia UMAS. Secondo il teatro è esaurito.",
+    "Koncert bożonarodzeniowy Chóru Opery HNK Split z Chórem HNK Mostar i Orkiestrą Akademii Sztuk UMAS. Według teatru bilety są wyprzedane.",
+    "Vánoční koncert sboru opery HNK Split se sborem HNK Mostar a orchestrem umělecké akademie UMAS. Podle divadla je vyprodáno."
+   ],
+   "at": "20:00"
+  },
+  {
+   "id": "hnk-novogodisnji-koncert-2026",
+   "cat": "theater",
+   "n": [
+    "Neujahrskonzert im HNK",
+    "New Year’s concert at the HNK",
+    "Novogodišnji koncert u HNK",
+    "Concerto di Capodanno all’HNK",
+    "Koncert noworoczny w HNK",
+    "Novoroční koncert v HNK"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-29",
+     "2026-12-30"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://www.hnk-split.hr/predstave/detalj?ArtMID=906&ArticleID=15530",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "konzert"
+    ]
+   },
+   "x": [
+    "Das Neujahrskonzert des Theaters an zwei Abenden, jeweils um 20 Uhr.",
+    "The theatre’s New Year’s concert on two evenings, both at 8 pm.",
+    "Novogodišnji koncert kazališta u dvije večeri, oba puta u 20 sati.",
+    "Il concerto di Capodanno del teatro in due serate, alle 20.",
+    "Koncert noworoczny teatru w dwa wieczory, za każdym razem o 20:00.",
+    "Novoroční koncert divadla ve dvou večerech, vždy ve 20 hodin."
+   ]
+  },
+  {
+   "id": "dino-merlin-riva-2026",
+   "cat": "events",
+   "n": [
+    "Dino Merlin live auf der Riva",
+    "Dino Merlin live on the Riva",
+    "Dino Merlin na Rivi",
+    "Dino Merlin dal vivo sulla Riva",
+    "Dino Merlin na żywo na Rivie",
+    "Dino Merlin živě na Rivě"
+   ],
+   "p": "Split, Riva",
+   "q": "Riva Split",
+   "lat": 43.5078,
+   "lon": 16.4392,
+   "dd": [
+    [
+     "2026-12-30",
+     "2026-12-30"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
+   "a": {
+    "art": [
+     "advent",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "Am Abend vor Silvester spielt der bosnische Star Dino Merlin unter freiem Himmel an der Uferpromenade.",
+    "On the evening before New Year’s Eve, Bosnian star Dino Merlin plays an open-air show on the waterfront.",
+    "Večer uoči Nove godine bosanska zvijezda Dino Merlin pjeva na otvorenom na Rivi.",
+    "La sera prima di Capodanno la star bosniaca Dino Merlin suona all’aperto sul lungomare.",
+    "Wieczorem przed sylwestrem bośniacka gwiazda Dino Merlin zagra plenerowy koncert na nabrzeżu.",
+    "Večer před Silvestrem zahraje bosenská hvězda Dino Merlin pod širým nebem na nábřeží."
+   ]
+  },
+  {
+   "id": "silvester",
+   "cat": "events",
+   "n": [
+    "Silvester auf der Riva: Jelena Rozga & Jakov Jozinović",
+    "New Year’s Eve on the Riva: Jelena Rozga & Jakov Jozinović",
+    "Doček na Rivi: Jelena Rozga i Jakov Jozinović",
+    "Capodanno sulla Riva: Jelena Rozga e Jakov Jozinović",
+    "Sylwester na Rivie: Jelena Rozga i Jakov Jozinović",
+    "Silvestr na Rivě: Jelena Rozga a Jakov Jozinović"
+   ],
+   "p": "Split, Riva",
+   "q": "Riva Split",
+   "lat": 43.5078,
+   "lon": 16.4392,
+   "dd": [
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
+   "a": {
+    "art": [
+     "advent",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "Open-Air-Konzert zum Jahreswechsel mit Jelena Rozga und Jakov Jozinović, um Mitternacht Feuerwerk über dem Hafen. Früh kommen, die Riva wird sehr voll.",
+    "Open-air New Year’s concert with Jelena Rozga and Jakov Jozinović, fireworks over the harbour at midnight. Come early, the Riva gets very full.",
+    "Koncert na otvorenom za doček s Jelenom Rozgom i Jakovom Jozinovićem, u ponoć vatromet iznad luke. Dođite ranije, Riva bude prepuna.",
+    "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.",
+    "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.",
+    "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "struja-split-2026-12-11",
+   "d": "2026-12-11",
+   "bis": "2026-12-11",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/pripremite-se-na-vrijeme-u-petak-bez-struje-dijelovi-splita-kastela-solina-i-dalmatinske-zagore/",
+   "x": [
+    "Heute, 11. Dezember, wird in Teilen von Split, Kaštela, Solin, im Hinterland und an der Makarska-Riviera wegen Netzarbeiten zeitweise der Strom abgeschaltet, etwa zwischen 8 und 13 Uhr. Betroffene Straßen stehen im Artikel.",
+    "Today, 11 December, parts of Split, Kaštela, Solin, the hinterland and the Makarska Riviera will have temporary power cuts for grid work, roughly between 8 am and 1 pm. Affected streets are listed in the article.",
+    "Danas, 11. prosinca, dijelovi Splita, Kaštela, Solina, Dalmatinske zagore i Makarskog primorja privremeno će biti bez struje zbog radova na mreži, otprilike od 8 do 13 sati. Popis ulica je u članku.",
+    "Oggi, 11 dicembre, in parti di Spalato, Kaštela, Solin, dell’entroterra e della Riviera di Makarska ci saranno interruzioni di corrente per lavori sulla rete, circa dalle 8 alle 13. Le vie interessate sono nell’articolo.",
+    "Dziś, 11 grudnia, w części Splitu, Kaštela, Solina, w głębi lądu i na Riwierze Makarskiej z powodu prac na sieci będą przerwy w dostawie prądu, mniej więcej od 8:00 do 13:00. Lista ulic jest w artykule.",
+    "Dnes, 11. prosince, bude v částech Splitu, Kaštel, Solinu, ve vnitrozemí a na Makarské riviéře kvůli pracím na síti dočasně vypnutý proud, zhruba od 8 do 13 hodin. Dotčené ulice jsou v článku."
+   ]
+  },
+  {
+   "id": "advent-split-2026",
+   "d": "2026-12-08",
+   "bis": "2027-01-06",
+   "src": "Visit Split",
+   "url": "https://visitsplit.com/en/6430/advent-in-split-2026",
+   "x": [
+    "Advent in Split läuft vom 27. November bis 6. Januar. Stände und Bühnen gibt es an der Riva, auf den Prokurative, auf der Pjaca und in der Marmontova.",
+    "Advent in Split runs from 27 November to 6 January. Stalls and stages are on the Riva, Prokurative, Pjaca and Marmontova street.",
+    "Advent u Splitu traje od 27. studenoga do 6. siječnja. Štandovi i pozornice su na Rivi, Prokurativama, Pjaci i u Marmontovoj.",
+    "L’Avvento a Spalato dura dal 27 novembre al 6 gennaio. Bancarelle e palchi sulla Riva, alle Prokurative, sulla Pjaca e in via Marmontova.",
+    "Adwent w Splicie trwa od 27 listopada do 6 stycznia. Stoiska i sceny są na Rivie, Prokurative, Pjacy i ulicy Marmontova.",
+    "Advent ve Splitu trvá od 27. listopadu do 6. ledna. Stánky a pódia jsou na Rivě, Prokurative, Pjace a v ulici Marmontova."
+   ]
+  },
+  {
+   "id": "riva-silvester-2026",
+   "d": "2026-12-08",
+   "bis": "2026-12-31",
+   "src": "karlobag.eu",
+   "url": "https://karlobag.eu/en/music/split-s-new-year-2027-concerts-jelena-rozga-and-jakov-jozinovic-on-the-riva-dino-58ena/",
+   "x": [
+    "Silvester auf der Riva: Am 30.12. spielt Dino Merlin, am 31.12. feiern Jelena Rozga und Jakov Jozinović mit dem Publikum ins neue Jahr.",
+    "New Year on the Riva: Dino Merlin plays on 30 December, and Jelena Rozga and Jakov Jozinović see in the new year on 31 December.",
+    "Doček na Rivi: 30. prosinca nastupa Dino Merlin, a 31. prosinca Novu godinu dočekuju Jelena Rozga i Jakov Jozinović.",
+    "Capodanno sulla Riva: il 30 dicembre suona Dino Merlin, il 31 dicembre Jelena Rozga e Jakov Jozinović accolgono il nuovo anno.",
+    "Sylwester na Rivie: 30 grudnia gra Dino Merlin, a 31 grudnia nowy rok witają Jelena Rozga i Jakov Jozinović.",
+    "Silvestr na Rivě: 30. prosince hraje Dino Merlin, 31. prosince vítají nový rok Jelena Rozga a Jakov Jozinović."
+   ]
+  },
+  {
+   "id": "peljesac-sanacija",
+   "d": "2026-12-08",
+   "bis": "2026-12-22",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/peljeski-most-ide-u-veliku-sanaciju-zbog-pukotina-radovi-bi-mogli-trajati-sve-do-2028-godine/",
+   "x": [
+    "Die Pelješac-Brücke wird wegen Rissen umfassend saniert. Die Arbeiten könnten bis 2028 dauern. Wer Richtung Dubrovnik fährt, sollte vorher die Verkehrslage prüfen.",
+    "The Pelješac Bridge is getting a major repair because of cracks. The work could last until 2028. If you drive towards Dubrovnik, check the traffic first.",
+    "Pelješki most ide u veliku sanaciju zbog pukotina. Radovi bi mogli trajati do 2028. Ako putujete prema Dubrovniku, provjerite stanje u prometu.",
+    "Il ponte di Sabbioncello sarà ristrutturato a fondo per delle crepe. I lavori potrebbero durare fino al 2028. Se andate verso Dubrovnik, controllate prima il traffico.",
+    "Most na Pelješac przejdzie gruntowny remont z powodu pęknięć. Prace mogą potrwać do 2028 roku. Jadąc w stronę Dubrownika, sprawdź wcześniej sytuację na drodze.",
+    "Most na Pelješac čeká kvůli prasklinám velká oprava. Práce mohou trvat až do roku 2028. Pokud jedeš směrem na Dubrovník, ověř si předem dopravní situaci."
+   ]
+  }
+ ]
 }
