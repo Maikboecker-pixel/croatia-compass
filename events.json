@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T06:33",
+ "stand": "2026-12-12T06:33",
  "events": [
   {
    "id": "candlelight-split-2026-12",
@@ -168,6 +168,50 @@
    ]
   },
   {
+   "id": "advent-obrov-2026-12-12",
+   "cat": "events",
+   "n": [
+    "Advent auf dem Obrov: Wochenende mit Edo Maajka",
+    "Advent on Obrov: weekend with Edo Maajka",
+    "Advent na Obrovu: vikend s Edom Maajkom",
+    "Avvento a Obrov: weekend con Edo Maajka",
+    "Adwent na Obrovie: weekend z Edo Maajką",
+    "Advent na Obrovu: víkend s Edem Maajkou"
+   ],
+   "p": "Split, Obrov",
+   "q": "Obrov Split",
+   "lat": 43.5096,
+   "lon": 16.4379,
+   "dd": [
+    [
+     "2026-12-12",
+     "2026-12-13"
+    ]
+   ],
+   "web": "https://www.dalmacijadanas.hr/bakalar-u-bublici-pickin-dim-i-edo-maajka-na-splitskom-obrovu-sprema-se-vikend-kakav-se-ne-propusta/",
+   "a": {
+    "art": [
+     "advent",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "Samstag ab 10 Uhr DJ-Set, um 15 Uhr spielt der Rapper Edo Maajka, abends DJ Sensa. Sonntag ab 10 Uhr Programm des Blindenverbands mit Blind-Darts, abends Teo Aničić. Eintritt frei.",
+    "Saturday from 10 am a DJ set, at 3 pm rapper Edo Maajka plays, DJ Sensa in the evening. Sunday from 10 am a programme by the association of the blind with blind darts, Teo Aničić in the evening. Free entry.",
+    "U subotu od 10 sati DJ set, u 15 sati nastupa Edo Maajka, a navečer DJ Sensa. U nedjelju od 10 sati druženje Županijske udruge slijepih uz slijepi pikado, a navečer Teo Aničić. Ulaz je besplatan.",
+    "Sabato dalle 10 DJ set, alle 15 suona il rapper Edo Maajka, la sera DJ Sensa. Domenica dalle 10 programma dell’associazione dei ciechi con freccette alla cieca, la sera Teo Aničić. Ingresso libero.",
+    "W sobotę od 10:00 DJ set, o 15:00 gra raper Edo Maajka, wieczorem DJ Sensa. W niedzielę od 10:00 program związku niewidomych z rzutkami na ślepo, wieczorem Teo Aničić. Wstęp wolny.",
+    "V sobotu od 10 hodin DJ set, v 15 hodin vystoupí rapper Edo Maajka, večer DJ Sensa. V neděli od 10 hodin program svazu nevidomých se šipkami naslepo, večer Teo Aničić. Vstup zdarma."
+   ]
+  },
+  {
    "id": "hajduk-rijeka-2026-12-13",
    "cat": "events",
    "n": [
@@ -248,6 +292,48 @@
     "L’opera di Mozart in formato pocket opera nel foyer del teatro. Prima il 15 dicembre, replica il 17 dicembre.",
     "Opera Mozarta w kameralnej wersji pocket opera w foyer teatru. Premiera 15 grudnia, drugi spektakl 17 grudnia.",
     "Mozartova opera jako komorní pocket opera ve foyer divadla. Premiéra 15. prosince, druhé představení 17. prosince."
+   ]
+  },
+  {
+   "id": "hd-gospel-christmas-2026",
+   "cat": "events",
+   "n": [
+    "Gospel Christmas im Hrvatski dom",
+    "Gospel Christmas at Hrvatski dom",
+    "Gospel Christmas u Hrvatskom domu",
+    "Gospel Christmas all’Hrvatski dom",
+    "Gospel Christmas w Hrvatskim domu",
+    "Gospel Christmas v Hrvatském domě"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2026-12-18",
+     "2026-12-18"
+    ]
+   ],
+   "at": "18:00",
+   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december",
+   "a": {
+    "art": [
+     "musik",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Weihnachtlicher Gospel mit John Lakin & Friends (The Gospel Sound) im Saal Ivo Tijardović. Zwei Konzerte, um 18 und um 20 Uhr.",
+    "Christmas gospel with John Lakin & Friends (The Gospel Sound) in the Ivo Tijardović hall. Two concerts, at 6 pm and 8 pm.",
+    "Božićni gospel s Johnom Lakinom i prijateljima (The Gospel Sound) u dvorani Ivo Tijardović. Dva koncerta, u 18 i u 20 sati.",
+    "Gospel natalizio con John Lakin & Friends (The Gospel Sound) nella sala Ivo Tijardović. Due concerti, alle 18 e alle 20.",
+    "Świąteczny gospel z Johnem Lakinem i przyjaciółmi (The Gospel Sound) w sali Ivo Tijardović. Dwa koncerty, o 18:00 i 20:00.",
+    "Vánoční gospel s Johnem Lakinem a přáteli (The Gospel Sound) v sále Ivo Tijardović. Dva koncerty, v 18 a ve 20 hodin."
    ]
   },
   {
@@ -463,18 +549,18 @@
  ],
  "news": [
   {
-   "id": "struja-split-2026-12-11",
+   "id": "seget-cesta-2026-12",
    "d": "2026-12-11",
-   "bis": "2026-12-11",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/pripremite-se-na-vrijeme-u-petak-bez-struje-dijelovi-splita-kastela-solina-i-dalmatinske-zagore/",
+   "bis": "2026-12-16",
+   "src": "Dalmatinski portal",
+   "url": "https://dalmatinskiportal.hr/radovi-u-segetu-cesta-se-privremeno-zatvara-za-sav-promet",
    "x": [
-    "Heute, 11. Dezember, wird in Teilen von Split, Kaštela, Solin, im Hinterland und an der Makarska-Riviera wegen Netzarbeiten zeitweise der Strom abgeschaltet, etwa zwischen 8 und 13 Uhr. Betroffene Straßen stehen im Artikel.",
-    "Today, 11 December, parts of Split, Kaštela, Solin, the hinterland and the Makarska Riviera will have temporary power cuts for grid work, roughly between 8 am and 1 pm. Affected streets are listed in the article.",
-    "Danas, 11. prosinca, dijelovi Splita, Kaštela, Solina, Dalmatinske zagore i Makarskog primorja privremeno će biti bez struje zbog radova na mreži, otprilike od 8 do 13 sati. Popis ulica je u članku.",
-    "Oggi, 11 dicembre, in parti di Spalato, Kaštela, Solin, dell’entroterra e della Riviera di Makarska ci saranno interruzioni di corrente per lavori sulla rete, circa dalle 8 alle 13. Le vie interessate sono nell’articolo.",
-    "Dziś, 11 grudnia, w części Splitu, Kaštela, Solina, w głębi lądu i na Riwierze Makarskiej z powodu prac na sieci będą przerwy w dostawie prądu, mniej więcej od 8:00 do 13:00. Lista ulic jest w artykule.",
-    "Dnes, 11. prosince, bude v částech Splitu, Kaštel, Solinu, ve vnitrozemí a na Makarské riviéře kvůli pracím na síti dočasně vypnutý proud, zhruba od 8 do 13 hodin. Dotčené ulice jsou v článku."
+    "In Seget bei Trogir ist die Kreisstraße ŽC6132 von der Kreuzung mit der D8 bis zur ŽC6133 wegen Asphaltarbeiten komplett gesperrt, vom 14. Dezember 8 Uhr bis 16. Dezember 16 Uhr. Nur Einsatzfahrzeuge dürfen durch.",
+    "In Seget near Trogir, county road ŽC6132 from the D8 junction to the ŽC6133 is fully closed for resurfacing, from 14 December at 8 am to 16 December at 4 pm. Only emergency vehicles can pass.",
+    "U Segetu je zbog asfaltiranja zatvorena županijska cesta ŽC6132 od raskrižja s DC8 do raskrižja sa ŽC6133, od 14. prosinca u 8 sati do 16. prosinca u 16 sati. Propuštaju se samo interventna vozila.",
+    "A Seget, vicino a Traù, la strada provinciale ŽC6132 è chiusa dall’incrocio con la D8 fino alla ŽC6133 per lavori di asfaltatura, dal 14 dicembre alle 8 al 16 dicembre alle 16. Passano solo i mezzi di soccorso.",
+    "W Segecie koło Trogiru droga powiatowa ŽC6132 od skrzyżowania z D8 do ŽC6133 jest całkowicie zamknięta z powodu asfaltowania, od 14 grudnia od 8:00 do 16 grudnia do 16:00. Przejadą tylko pojazdy służb ratunkowych.",
+    "V Segetu u Trogiru je krajská silnice ŽC6132 od křižovatky s D8 po ŽC6133 kvůli asfaltování zcela uzavřená, od 14. prosince od 8 hodin do 16. prosince do 16 hodin. Projedou jen záchranná vozidla."
    ]
   },
   {
