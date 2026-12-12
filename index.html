@@ -699,7 +699,7 @@ function essen(){
   view.innerHTML=`
     <p class="sub">${t('Füll die kurze Checkliste aus. Wir suchen dir passende Restaurants und erklären, warum sie passen.','Fill in the short checklist. We find matching restaurants and explain why they fit.','Ispuni kratku listu. Pronaći ćemo odgovarajuće restorane i objasniti zašto ti odgovaraju.','Compila la breve lista. Troviamo i ristoranti adatti e ti spieghiamo perché.',"Wypełnij krótką listę. Znajdziemy pasujące restauracje i wyjaśnimy, dlaczego pasują.","Vyplň krátký seznam. Najdeme vhodné restaurace a vysvětlíme, proč se hodí.")}</p>
     <div class="card">
-      <label class="q">${t('Worauf habt ihr Lust?','What do you feel like?','Na što imate apetit?','Cosa vi va di mangiare?',"Na co macie ochotę?","Na co máte chuť?")}</label>
+      <label class="q">${t('Worauf habt ihr Lust?','What do you feel like?','Što biste jeli?','Cosa vi va di mangiare?',"Na co macie ochotę?","Na co máte chuť?")}</label>
       ${chipGroup('kueche',[['fisch','🐟 '+kl('fisch')],['dalmatinisch','🫒 '+kl('dalmatinisch')],['grill','🔥 '+kl('grill')],['pizza','🍕 '+kl('pizza')],['mediterran','🍋 '+kl('mediterran')],['vegetarisch','🥗 '+kl('vegetarisch')]],true)}
       <label class="q">${t('Budget pro Person','Budget per person','Budžet po osobi','Budget a persona',"Budżet na osobę","Rozpočet na osobu")}</label>
       ${chipGroup('preis',[['1',t('€ bis 15 €','€ up to €15','€ do 15 €','€ fino a 15 €',"€ do 15 €","€ do 15 €")],['2',t('€€ 15–30 €','€€ €15–30','€€ 15–30 €','€€ 15–30 €',"€€ 15–30 €","€€ 15–30 €")],['3',t('€€€ ab 30 €','€€€ from €30','€€€ od 30 €','€€€ da 30 €',"€€€ od 30 €","€€€ od 30 €")]],false)}
