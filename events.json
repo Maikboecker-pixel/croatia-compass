@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T06:33",
+ "stand": "2026-12-13T06:45",
  "events": [
   {
    "id": "candlelight-split-2026-12",
@@ -17,10 +17,6 @@
    "lat": 43.5097,
    "lon": 16.4374,
    "dd": [
-    [
-     "2026-12-12",
-     "2026-12-12"
-    ],
     [
      "2026-12-19",
      "2026-12-19"
@@ -139,10 +135,6 @@
    "lat": 43.5103,
    "lon": 16.4206,
    "dd": [
-    [
-     "2026-12-12",
-     "2026-12-12"
-    ],
     [
      "2026-12-20",
      "2026-12-20"
@@ -548,6 +540,21 @@
   }
  ],
  "news": [
+  {
+   "id": "split-struja-2026-12-14",
+   "d": "2026-12-12",
+   "bis": "2026-12-14",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/bez-struje-ostaju-brojne-splitske-ulice-evo-tko-ce-sve-biti-pogoden-i-koliko-ce-trajati-radovi/",
+   "x": [
+    "Am Montag, 14. Dezember, wird in mehreren Straßen von Split wegen Netzarbeiten der Strom abgeschaltet, je nach Ort zwischen 8:30 und 15 Uhr. Betroffen sind unter anderem Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica und Manđerova.",
+    "On Monday 14 December, power will be cut in several streets in Split for grid works, between 8:30 and 15:00 depending on the location. Affected areas include Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica and Manđerova.",
+    "U ponedjeljak, 14. prosinca, zbog radova na mreži bez struje će biti nekoliko ulica u Splitu, ovisno o lokaciji od 8:30 do 15 sati. Među ostalima pogođeni su Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica i Manđerova.",
+    "Lunedì 14 dicembre in diverse vie di Spalato mancherà la corrente per lavori sulla rete, a seconda della zona tra le 8:30 e le 15:00. Tra le aree interessate: Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica e Manđerova.",
+    "W poniedziałek 14 grudnia w kilku ulicach Splitu nie będzie prądu z powodu prac przy sieci, w zależności od miejsca od 8:30 do 15:00. Dotyczy to m.in. Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica i Manđerova.",
+    "V pondělí 14. prosince bude v několika ulicích Splitu kvůli pracím na síti vypnutý proud, podle místa od 8:30 do 15:00. Týká se to mimo jiné ulic Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica a Manđerova."
+   ]
+  },
   {
    "id": "seget-cesta-2026-12",
    "d": "2026-12-11",
