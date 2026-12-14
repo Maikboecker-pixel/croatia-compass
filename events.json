@@ -1,47 +1,6 @@
 {
- "stand": "2026-12-13T06:45",
+ "stand": "2026-12-14T10:55",
  "events": [
-  {
-   "id": "candlelight-split-2026-12",
-   "cat": "events",
-   "n": [
-    "Candlelight-Konzerte im Hrvatski dom",
-    "Candlelight concerts at Hrvatski dom",
-    "Candlelight koncerti u Hrvatskom domu",
-    "Concerti Candlelight all’Hrvatski dom",
-    "Koncerty Candlelight w Hrvatskim domu",
-    "Koncerty Candlelight v Hrvatském domě"
-   ],
-   "p": "Split, Hrvatski dom",
-   "q": "Hrvatski dom Split Tončićeva 1",
-   "lat": 43.5097,
-   "lon": 16.4374,
-   "dd": [
-    [
-     "2026-12-19",
-     "2026-12-19"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/8293/candelight-concerts-in-split-december",
-   "a": {
-    "art": [
-     "musik",
-     "advent"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Konzerte bei Kerzenlicht im Saal Ivo Tijardović. Am 12.12. um 19 Uhr Hans Zimmer, um 21 Uhr Queen vs. ABBA. Am 19.12. um 19 und 21 Uhr Weihnachtsklassiker.",
-    "Candlelit concerts in the Ivo Tijardović hall. On 12 Dec Hans Zimmer at 7 pm and Queen vs ABBA at 9 pm. On 19 Dec Christmas classics at 7 pm and 9 pm.",
-    "Koncerti uz svijeće u dvorani Ivo Tijardović. 12. prosinca u 19 sati Hans Zimmer, u 21 sat Queen vs. ABBA. 19. prosinca u 19 i 21 sat božićni klasici.",
-    "Concerti a lume di candela nella sala Ivo Tijardović. Il 12 dicembre alle 19 Hans Zimmer, alle 21 Queen vs ABBA. Il 19 dicembre alle 19 e alle 21 classici di Natale.",
-    "Koncerty przy świecach w sali Ivo Tijardović. 12 grudnia o 19:00 Hans Zimmer, o 21:00 Queen vs ABBA. 19 grudnia o 19:00 i 21:00 świąteczne klasyki.",
-    "Koncerty při svíčkách v sále Ivo Tijardović. 12. prosince v 19 hodin Hans Zimmer, ve 21 hodin Queen vs. ABBA. 19. prosince v 19 a 21 hodin vánoční klasika."
-   ]
-  },
   {
    "id": "hnk-oluja-2026",
    "cat": "theater",
@@ -79,154 +38,69 @@
    ]
   },
   {
-   "id": "sv-lucija-katedrala-2026",
+   "id": "bach-trio-evocacion-2026-12-14",
    "cat": "events",
    "n": [
-    "Fest der hl. Lucia in der Kathedrale",
-    "Feast of St Lucy at the Cathedral",
-    "Blagdan sv. Lucije u katedrali",
-    "Festa di Santa Lucia in cattedrale",
-    "Święto św. Łucji w katedrze",
-    "Svátek sv. Lucie v katedrále"
+    "Bach: Goldberg-Variationen für drei Gitarren",
+    "Bach: Goldberg Variations for three guitars",
+    "Bach: Goldberg varijacije za tri gitare",
+    "Bach: Variazioni Goldberg per tre chitarre",
+    "Bach: Wariacje Goldbergowskie na trzy gitary",
+    "Bach: Goldbergovské variace pro tři kytary"
    ],
-   "p": "Split, Kathedrale St. Domnius",
-   "q": "Cathedral of Saint Domnius Split",
-   "lat": 43.5081,
-   "lon": 16.4402,
+   "p": "Split, Kirche Sv. Križ (Veli Varoš)",
+   "q": "Crkva Svetog Križa Veli Varoš Split",
+   "lat": 43.5094,
+   "lon": 16.4334,
    "dd": [
     [
-     "2026-12-12",
-     "2026-12-13"
+     "2026-12-14",
+     "2026-12-14"
     ]
    ],
-   "web": "https://visitsplit.com/en/8380/blagdan-sv-lucije-u-splitskoj-katedrali",
+   "at": "19:45",
+   "web": "https://www.dalmacijadanas.hr/bachovo-remek-djelo-veceras-u-srcu-splita-goldberg-varijacije-u-izvedbi-triju-gitara/",
    "a": {
     "art": [
-     "tradition",
-     "advent"
+     "musik",
+     "kultur"
     ],
     "kids": [
-     "ja",
      "nein"
     ]
    },
    "x": [
-    "Samstag 18 Uhr Messe mit Wassersegnung. Am Sonntag mehrere Messen, um 17 Uhr wird auf dem Peristyl das Friedenslicht aus Bethlehem empfangen. Die Krypta der hl. Lucia ist von 7 bis 19 Uhr offen.",
-    "Saturday 6 pm Mass with blessing of water. On Sunday several Masses, and at 5 pm the Light of Bethlehem is welcomed on the Peristyle. St Lucy’s crypt is open from 7 am to 7 pm.",
-    "U subotu u 18 sati misa i blagoslov vode. U nedjelju više misa, a u 17 sati na Peristilu se dočekuje Betlehemsko svjetlo. Kripta sv. Lucije otvorena je od 7 do 19 sati.",
-    "Sabato alle 18 messa con benedizione dell’acqua. Domenica diverse messe e alle 17 si accoglie la Luce di Betlemme sul Peristilio. La cripta di Santa Lucia è aperta dalle 7 alle 19.",
-    "W sobotę o 18:00 msza z poświęceniem wody. W niedzielę kilka mszy, a o 17:00 na Perystylu powitanie Betlejemskiego Światła. Krypta św. Łucji otwarta od 7:00 do 19:00.",
-    "V sobotu v 18 hodin mše se svěcením vody. V neděli několik mší a v 17 hodin se na Peristylu vítá Betlémské světlo. Krypta sv. Lucie je otevřená od 7 do 19 hodin."
+    "Das Gitarrentrio Evocación spielt Bachs Goldberg-Variationen in einer eigenen Fassung für drei Gitarren. Teil der 14. Bach-Tage in Split.",
+    "Guitar trio Evocación plays Bach’s Goldberg Variations in its own arrangement for three guitars. Part of the 14th Bach Days in Split.",
+    "Gitarski Trio Evocación izvodi Bachove Goldberg varijacije u vlastitoj obradi za tri gitare. U sklopu 14. Dana J. S. Bacha.",
+    "Il trio di chitarre Evocación suona le Variazioni Goldberg di Bach in un proprio arrangiamento per tre chitarre. Fa parte dei 14° Giorni di Bach a Spalato.",
+    "Trio gitarowe Evocación gra Wariacje Goldbergowskie Bacha we własnej aranżacji na trzy gitary. W ramach 14. Dni Bacha w Splicie.",
+    "Kytarové trio Evocación hraje Bachovy Goldbergovské variace ve vlastní úpravě pro tři kytary. Součást 14. Bachových dnů ve Splitu."
    ]
   },
   {
-   "id": "zoo-bozic-2026",
+   "id": "taekwondo-em-u21-2026",
    "cat": "events",
    "n": [
-    "Weihnachtszauber im Zoo Split",
-    "Christmas magic at Split Zoo",
-    "Božićna čarolija u ZOO vrtu Split",
-    "Magia di Natale allo Zoo di Spalato",
-    "Świąteczna magia w zoo w Splicie",
-    "Vánoční kouzlo v zoo Split"
+    "Taekwondo-EM U21 im Sportzentrum Gripe",
+    "European U21 Taekwondo Championships at Gripe",
+    "Europsko prvenstvo u taekwondou U21 na Gripama",
+    "Europei U21 di taekwondo al centro Gripe",
+    "Mistrzostwa Europy U21 w taekwondo w hali Gripe",
+    "Mistrovství Evropy U21 v taekwondu v hale Gripe"
    ],
-   "p": "Split, Zoo auf dem Marjan",
-   "q": "Zoološki vrt Split",
-   "lat": 43.5103,
-   "lon": 16.4206,
+   "p": "Split, ŠC Gripe",
+   "q": "Sportski centar Gripe Split",
+   "lat": 43.5113,
+   "lon": 16.4521,
    "dd": [
     [
-     "2026-12-20",
-     "2026-12-20"
+     "2026-12-14",
+     "2026-12-18"
     ]
    ],
-   "at": "10:00",
-   "web": "https://visitsplit.com/en/8357/christmas-magic-at-split-zoo",
-   "a": {
-    "art": [
-     "advent"
-    ],
-    "kids": [
-     "ja"
-    ]
-   },
-   "x": [
-    "Am 12.12. basteln Kinder Christbaumschmuck, am 20.12. kommt der Weihnachtsmann mit Musik, Spielen und Tombola. Workshops ab 3 Jahren, 5 € pro Kind, Anmeldung per Mail an den Zoo.",
-    "On 12 Dec children make Christmas ornaments, on 20 Dec Santa comes with music, games and a raffle. Workshops for ages 3+, €5 per child, register by email with the zoo.",
-    "12. prosinca djeca izrađuju božićne ukrase, a 20. prosinca dolazi Djed Božićnjak uz glazbu, igre i tombolu. Radionice za djecu od 3 godine, 5 € po djetetu, prijava e-mailom zoološkom vrtu.",
-    "Il 12 dicembre i bambini creano decorazioni natalizie, il 20 arriva Babbo Natale con musica, giochi e lotteria. Laboratori dai 3 anni, 5 € a bambino, iscrizione via e-mail allo zoo.",
-    "12 grudnia dzieci robią ozdoby choinkowe, 20 grudnia przychodzi Mikołaj z muzyką, zabawami i loterią. Warsztaty od 3 lat, 5 € za dziecko, zapisy mailowo w zoo.",
-    "12. prosince děti vyrábějí vánoční ozdoby, 20. prosince přijde Santa s hudbou, hrami a tombolou. Dílny od 3 let, 5 € za dítě, přihláška e-mailem v zoo."
-   ]
-  },
-  {
-   "id": "advent-obrov-2026-12-12",
-   "cat": "events",
-   "n": [
-    "Advent auf dem Obrov: Wochenende mit Edo Maajka",
-    "Advent on Obrov: weekend with Edo Maajka",
-    "Advent na Obrovu: vikend s Edom Maajkom",
-    "Avvento a Obrov: weekend con Edo Maajka",
-    "Adwent na Obrovie: weekend z Edo Maajką",
-    "Advent na Obrovu: víkend s Edem Maajkou"
-   ],
-   "p": "Split, Obrov",
-   "q": "Obrov Split",
-   "lat": 43.5096,
-   "lon": 16.4379,
-   "dd": [
-    [
-     "2026-12-12",
-     "2026-12-13"
-    ]
-   ],
-   "web": "https://www.dalmacijadanas.hr/bakalar-u-bublici-pickin-dim-i-edo-maajka-na-splitskom-obrovu-sprema-se-vikend-kakav-se-ne-propusta/",
-   "a": {
-    "art": [
-     "advent",
-     "musik"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ],
-    "preis": [
-     "frei"
-    ]
-   },
-   "x": [
-    "Samstag ab 10 Uhr DJ-Set, um 15 Uhr spielt der Rapper Edo Maajka, abends DJ Sensa. Sonntag ab 10 Uhr Programm des Blindenverbands mit Blind-Darts, abends Teo Aničić. Eintritt frei.",
-    "Saturday from 10 am a DJ set, at 3 pm rapper Edo Maajka plays, DJ Sensa in the evening. Sunday from 10 am a programme by the association of the blind with blind darts, Teo Aničić in the evening. Free entry.",
-    "U subotu od 10 sati DJ set, u 15 sati nastupa Edo Maajka, a navečer DJ Sensa. U nedjelju od 10 sati druženje Županijske udruge slijepih uz slijepi pikado, a navečer Teo Aničić. Ulaz je besplatan.",
-    "Sabato dalle 10 DJ set, alle 15 suona il rapper Edo Maajka, la sera DJ Sensa. Domenica dalle 10 programma dell’associazione dei ciechi con freccette alla cieca, la sera Teo Aničić. Ingresso libero.",
-    "W sobotę od 10:00 DJ set, o 15:00 gra raper Edo Maajka, wieczorem DJ Sensa. W niedzielę od 10:00 program związku niewidomych z rzutkami na ślepo, wieczorem Teo Aničić. Wstęp wolny.",
-    "V sobotu od 10 hodin DJ set, v 15 hodin vystoupí rapper Edo Maajka, večer DJ Sensa. V neděli od 10 hodin program svazu nevidomých se šipkami naslepo, večer Teo Aničić. Vstup zdarma."
-   ]
-  },
-  {
-   "id": "hajduk-rijeka-2026-12-13",
-   "cat": "events",
-   "n": [
-    "Fußball: Hajduk Split – Rijeka",
-    "Football: Hajduk Split vs Rijeka",
-    "Nogomet: Hajduk – Rijeka",
-    "Calcio: Hajduk Spalato – Rijeka",
-    "Piłka nożna: Hajduk Split – Rijeka",
-    "Fotbal: Hajduk Split – Rijeka"
-   ],
-   "p": "Split, Stadion Poljud",
-   "q": "Stadion Poljud Split",
-   "lat": 43.5197,
-   "lon": 16.4317,
-   "dd": [
-    [
-     "2026-12-13",
-     "2026-12-13"
-    ]
-   ],
-   "at": "15:00",
-   "web": "https://hajduk.hr/vijest/u-prodaji-ulaznice-za-utakmicu-hajduk--rijeka/18757",
-   "tix": "https://hajduk.ulaznice.hr",
+   "at": "18:00",
+   "web": "https://visitsplit.com/en/8349/european-u21-taekwondo-championships",
    "a": {
     "art": [
      "sport"
@@ -237,13 +111,55 @@
     ]
    },
    "x": [
-    "Heimspiel in der kroatischen Liga gegen Rijeka. Tickets bis zum Spieltag nur für Klubmitglieder, Restkarten gibt es am Spieltag im freien Verkauf.",
-    "Home match in the Croatian league against Rijeka. Until match day only club members can buy tickets, any remaining tickets go on general sale on the day.",
-    "Domaća utakmica 17. kola SuperSport HNL-a protiv Rijeke. Do dana utakmice ulaznice mogu kupiti samo članovi kluba, a preostale idu u slobodnu prodaju na dan utakmice.",
-    "Partita casalinga del campionato croato contro il Rijeka. Fino al giorno della gara i biglietti sono solo per i soci, quelli rimasti vanno in vendita libera il giorno stesso.",
-    "Mecz domowy ligi chorwackiej z Rijeką. Do dnia meczu bilety mogą kupić tylko członkowie klubu, pozostałe trafią do wolnej sprzedaży w dniu meczu.",
-    "Domácí zápas chorvatské ligy proti Rijece. Do dne zápasu kupují vstupenky jen členové klubu, zbylé lístky jdou v den zápasu do volného prodeje."
+    "Eröffnung am 14. Dezember um 18 Uhr mit einer Show des italienischen Ciao Team. Die Wettkämpfe laufen vom 15. bis 18. Dezember, Sportler aus ganz Europa kämpfen in 16 Gewichtsklassen.",
+    "Opening on 14 December at 6 pm with a show by Italy’s Ciao Team. Competitions run from 15 to 18 December, with athletes from all over Europe in 16 weight classes.",
+    "Otvorenje 14. prosinca u 18 sati uz nastup talijanskog Ciao Teama. Natjecanje traje od 15. do 18. prosinca, a sportaši iz cijele Europe bore se u 16 težinskih kategorija.",
+    "Apertura il 14 dicembre alle 18 con lo spettacolo del Ciao Team italiano. Le gare si svolgono dal 15 al 18 dicembre, con atleti da tutta Europa in 16 categorie di peso.",
+    "Otwarcie 14 grudnia o 18:00 z pokazem włoskiego Ciao Team. Zawody od 15 do 18 grudnia, zawodnicy z całej Europy w 16 kategoriach wagowych.",
+    "Zahájení 14. prosince v 18 hodin s vystoupením italského Ciao Teamu. Soutěže probíhají od 15. do 18. prosince, sportovci z celé Evropy v 16 váhových kategoriích."
    ]
+  },
+  {
+   "id": "hd-kud-filip-devic-2026",
+   "cat": "events",
+   "n": [
+    "Volksmusik: KUD Filip Dević im Hrvatski dom",
+    "Folk music: KUD Filip Dević at Hrvatski dom",
+    "Tradicijska glazba: KUD Filip Dević u Hrvatskom domu",
+    "Musica tradizionale: KUD Filip Dević all’Hrvatski dom",
+    "Muzyka ludowa: KUD Filip Dević w Hrvatskim domu",
+    "Lidová hudba: KUD Filip Dević v Hrvatském domě"
+   ],
+   "dd": [
+    [
+     "2026-12-15",
+     "2026-12-15"
+    ]
+   ],
+   "at": "20:00",
+   "a": {
+    "art": [
+     "musik",
+     "tradition"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Abend der Reihe für traditionelle Musik mit dem Folkloreverein Filip Dević im Saal Ivo Tijardović.",
+    "An evening of the traditional music series with the folklore society Filip Dević in the Ivo Tijardović hall.",
+    "Večer ciklusa tradicijske glazbe s KUD-om Filip Dević u dvorani Ivo Tijardović.",
+    "Serata della rassegna di musica tradizionale con il gruppo folcloristico Filip Dević nella sala Ivo Tijardović.",
+    "Wieczór cyklu muzyki tradycyjnej z zespołem folklorystycznym Filip Dević w sali Ivo Tijardović.",
+    "Večer cyklu tradiční hudby s folklorním souborem Filip Dević v sále Ivo Tijardović."
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december"
   },
   {
    "id": "hnk-figarov-pir-2026",
@@ -287,6 +203,92 @@
    ]
   },
   {
+   "id": "hd-irena-parlov-2026",
+   "cat": "events",
+   "n": [
+    "Liederabend: Irena Parlov im Hrvatski dom",
+    "Recital: Irena Parlov at Hrvatski dom",
+    "Recital: Irena Parlov u Hrvatskom domu",
+    "Recital: Irena Parlov all’Hrvatski dom",
+    "Recital: Irena Parlov w Hrvatskim domu",
+    "Recitál: Irena Parlov v Hrvatském domě"
+   ],
+   "dd": [
+    [
+     "2026-12-17",
+     "2026-12-17"
+    ]
+   ],
+   "at": "20:00",
+   "a": {
+    "art": [
+     "musik",
+     "kultur"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "Die Mezzosopranistin Irena Parlov singt Werke von Tschaikowsky, de Falla, Bizet und anderen. Am Klavier begleitet sie der US-Pianist Stephen Hopkins.",
+    "Mezzo-soprano Irena Parlov sings works by Tchaikovsky, de Falla, Bizet and others. US pianist Stephen Hopkins accompanies her.",
+    "Mezzosopranistica Irena Parlov izvodi djela Čajkovskog, de Falle, Bizeta i drugih. Na klaviru je prati američki pijanist Stephen Hopkins.",
+    "Il mezzosoprano Irena Parlov canta brani di Čajkovskij, de Falla, Bizet e altri. Al pianoforte la accompagna il pianista statunitense Stephen Hopkins.",
+    "Mezzosopranistka Irena Parlov śpiewa utwory Czajkowskiego, de Falli, Bizeta i innych. Akompaniuje jej amerykański pianista Stephen Hopkins.",
+    "Mezzosopranistka Irena Parlov zpívá díla Čajkovského, de Fally, Bizeta a dalších. Na klavír ji doprovází americký pianista Stephen Hopkins."
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december"
+  },
+  {
+   "id": "zbor-bombardelli-bozic-2026",
+   "cat": "events",
+   "n": [
+    "Weihnachtskonzerte des Unichors „Silvije Bombardelli“",
+    "Christmas concerts by the University Choir “Silvije Bombardelli”",
+    "Božićni koncerti Sveučilišnog pjevačkog zbora „Silvije Bombardelli“",
+    "Concerti di Natale del Coro universitario “Silvije Bombardelli”",
+    "Koncerty świąteczne chóru uniwersyteckiego „Silvije Bombardelli”",
+    "Vánoční koncerty univerzitního sboru „Silvije Bombardelli“"
+   ],
+   "p": "Split, Filozofski fakultet / Kirche Sv. Dominik",
+   "q": "Crkva svetog Dominika Split",
+   "lat": 43.5085,
+   "lon": 16.4412,
+   "dd": [
+    [
+     "2026-12-17",
+     "2026-12-17"
+    ],
+    [
+     "2026-12-20",
+     "2026-12-20"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8386/ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bombardelli-mir-se-svitu-navista",
+   "a": {
+    "art": [
+     "musik",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Weihnachtslieder unter dem Titel „Mir se svitu navišta“. Am 17.12. um 19 Uhr in der Philosophischen Fakultät (Poljička cesta 35), am 20.12. um 19:30 Uhr in der Kirche Sv. Dominik.",
+    "Christmas carols under the title “Mir se svitu navišta”. On 17 Dec at 7 pm at the Faculty of Humanities (Poljička cesta 35), on 20 Dec at 7:30 pm in St Dominic’s Church.",
+    "Božićne pjesme pod nazivom „Mir se svitu navišta“. 17. prosinca u 19 sati na Filozofskom fakultetu (Poljička cesta 35), 20. prosinca u 19:30 u crkvi sv. Dominika.",
+    "Canti di Natale con il titolo “Mir se svitu navišta”. Il 17 dicembre alle 19 alla Facoltà di Lettere (Poljička cesta 35), il 20 dicembre alle 19:30 nella chiesa di San Domenico.",
+    "Kolędy pod hasłem „Mir se svitu navišta”. 17 grudnia o 19:00 na Wydziale Filozoficznym (Poljička cesta 35), 20 grudnia o 19:30 w kościele św. Dominika.",
+    "Vánoční koledy pod názvem „Mir se svitu navišta“. 17. prosince v 19 hodin na Filozofické fakultě (Poljička cesta 35), 20. prosince v 19:30 v kostele sv. Dominika."
+   ]
+  },
+  {
    "id": "hd-gospel-christmas-2026",
    "cat": "events",
    "n": [
@@ -326,6 +328,47 @@
     "Gospel natalizio con John Lakin & Friends (The Gospel Sound) nella sala Ivo Tijardović. Due concerti, alle 18 e alle 20.",
     "Świąteczny gospel z Johnem Lakinem i przyjaciółmi (The Gospel Sound) w sali Ivo Tijardović. Dwa koncerty, o 18:00 i 20:00.",
     "Vánoční gospel s Johnem Lakinem a přáteli (The Gospel Sound) v sále Ivo Tijardović. Dva koncerty, v 18 a ve 20 hodin."
+   ]
+  },
+  {
+   "id": "candlelight-split-2026-12",
+   "cat": "events",
+   "n": [
+    "Candlelight-Konzerte im Hrvatski dom",
+    "Candlelight concerts at Hrvatski dom",
+    "Candlelight koncerti u Hrvatskom domu",
+    "Concerti Candlelight all’Hrvatski dom",
+    "Koncerty Candlelight w Hrvatskim domu",
+    "Koncerty Candlelight v Hrvatském domě"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2026-12-19",
+     "2026-12-19"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8293/candelight-concerts-in-split-december",
+   "a": {
+    "art": [
+     "musik",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Konzert bei Kerzenlicht im Saal Ivo Tijardović mit Weihnachtsklassikern, um 19 und um 21 Uhr.",
+    "Candlelit concert in the Ivo Tijardović hall with Christmas classics, at 7 pm and 9 pm.",
+    "Koncert uz svijeće u dvorani Ivo Tijardović s božićnim klasicima, u 19 i u 21 sat.",
+    "Concerto a lume di candela nella sala Ivo Tijardović con classici di Natale, alle 19 e alle 21.",
+    "Koncert przy świecach w sali Ivo Tijardović ze świątecznymi klasykami, o 19:00 i 21:00.",
+    "Koncert při svíčkách v sále Ivo Tijardović s vánoční klasikou, v 19 a ve 21 hodin."
    ]
   },
   {
@@ -378,6 +421,46 @@
    "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
   },
   {
+   "id": "zoo-bozic-2026",
+   "cat": "events",
+   "n": [
+    "Weihnachtszauber im Zoo Split",
+    "Christmas magic at Split Zoo",
+    "Božićna čarolija u ZOO vrtu Split",
+    "Magia di Natale allo Zoo di Spalato",
+    "Świąteczna magia w zoo w Splicie",
+    "Vánoční kouzlo v zoo Split"
+   ],
+   "p": "Split, Zoo auf dem Marjan",
+   "q": "Zoološki vrt Split",
+   "lat": 43.5103,
+   "lon": 16.4206,
+   "dd": [
+    [
+     "2026-12-20",
+     "2026-12-20"
+    ]
+   ],
+   "at": "10:00",
+   "web": "https://visitsplit.com/en/8357/christmas-magic-at-split-zoo",
+   "a": {
+    "art": [
+     "advent"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "Der Weihnachtsmann kommt in den Zoo, dazu Musik, Spiele und Tombola. Für Kinder ab 3 Jahren, 5 € pro Kind, Anmeldung per Mail an den Zoo.",
+    "Santa visits the zoo, with music, games and a raffle. For children aged 3+, €5 per child, register by email with the zoo.",
+    "Djed Božićnjak dolazi u ZOO vrt uz glazbu, igre i tombolu. Za djecu od 3 godine, 5 € po djetetu, prijava e-mailom zoološkom vrtu.",
+    "Babbo Natale arriva allo zoo con musica, giochi e lotteria. Per bambini dai 3 anni, 5 € a bambino, iscrizione via e-mail allo zoo.",
+    "Mikołaj odwiedza zoo, do tego muzyka, zabawy i loteria. Dla dzieci od 3 lat, 5 € za dziecko, zapisy mailowo w zoo.",
+    "Santa přijde do zoo, k tomu hudba, hry a tombola. Pro děti od 3 let, 5 € za dítě, přihláška e-mailem v zoo."
+   ]
+  },
+  {
    "id": "hnk-bozicni-koncert-2026",
    "cat": "theater",
    "n": [
@@ -412,6 +495,51 @@
     "Vánoční koncert sboru opery HNK Split se sborem HNK Mostar a orchestrem umělecké akademie UMAS. Podle divadla je vyprodáno."
    ],
    "at": "20:00"
+  },
+  {
+   "id": "masokaric-kastel-sucurac-2026",
+   "cat": "events",
+   "n": [
+    "Mašokarić: Seifenkistenrennen in Kaštel Sućurac",
+    "Mašokarić: soapbox race in Kaštel Sućurac",
+    "Mašokarić: utrka karića u Kaštel Sućurcu",
+    "Mašokarić: corsa di carretti a Kaštel Sućurac",
+    "Mašokarić: wyścig wózków w Kaštel Sućurac",
+    "Mašokarić: závod káry v Kaštel Sućurac"
+   ],
+   "p": "Kaštel Sućurac, Glavica",
+   "q": "Kaštel Sućurac",
+   "lat": 43.5466,
+   "lon": 16.4277,
+   "dd": [
+    [
+     "2026-12-26",
+     "2026-12-26"
+    ]
+   ],
+   "at": "15:00",
+   "web": "https://www.dalmacijadanas.hr/u-kastelima-se-sprema-prava-blagdanska-ludnica-najbrzeg-na-karicu-ceka-cak-14-000-centi/",
+   "a": {
+    "art": [
+     "tradition",
+     "stadtfest"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "Traditionelles Rennen mit selbstgebauten Holzkarren am Stephanstag. Ab 11 Uhr Vorbereitung mit Wein und Klapa-Gesang, Start um 15 Uhr. Eintritt frei.",
+    "Traditional race with home-made wooden carts on St Stephen’s Day. Warm-up from 11 am with wine and klapa singing, start at 3 pm. Free entry.",
+    "Tradicionalna utrka karića na blagdan sv. Stjepana. Pripreme od 11 sati uz vino i pismu, start u 15 sati. Ulaz je slobodan.",
+    "Corsa tradizionale con carretti di legno fatti in casa il giorno di Santo Stefano. Dalle 11 preparativi con vino e canto klapa, partenza alle 15. Ingresso libero.",
+    "Tradycyjny wyścig domowych drewnianych wózków w dzień św. Szczepana. Od 11:00 przygotowania z winem i śpiewem klapa, start o 15:00. Wstęp wolny.",
+    "Tradiční závod podomácku vyrobených dřevěných kár na svatého Štěpána. Od 11 hodin příprava s vínem a zpěvem klapa, start v 15 hodin. Vstup zdarma."
+   ]
   },
   {
    "id": "hnk-novogodisnji-koncert-2026",
@@ -536,6 +664,47 @@
     "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.",
     "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.",
     "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."
+   ]
+  },
+  {
+   "id": "hajduk-istra-2027-01-30",
+   "cat": "events",
+   "n": [
+    "Fußball: Hajduk Split – Istra 1961",
+    "Football: Hajduk Split vs Istra 1961",
+    "Nogomet: Hajduk – Istra 1961",
+    "Calcio: Hajduk Spalato – Istra 1961",
+    "Piłka nożna: Hajduk Split – Istra 1961",
+    "Fotbal: Hajduk Split – Istra 1961"
+   ],
+   "p": "Split, Stadion Poljud",
+   "q": "Stadion Poljud Split",
+   "lat": 43.5197,
+   "lon": 16.4317,
+   "dd": [
+    [
+     "2027-01-30",
+     "2027-01-30"
+    ]
+   ],
+   "web": "https://hajduk.hr/utakmice/raspored",
+   "tix": "https://hajduk.ulaznice.hr",
+   "a": {
+    "art": [
+     "sport"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Erstes Heimspiel nach der Winterpause gegen Istra 1961. Die Anstoßzeit steht noch nicht fest, auch das Datum kann sich laut Klub noch ändern.",
+    "First home match after the winter break, against Istra 1961. Kick-off time is not set yet, and the club says the date may still change.",
+    "Prva domaća utakmica nakon zimske stanke, protiv Istre 1961. Satnica još nije određena, a prema klubu moguće su i promjene datuma.",
+    "Prima partita in casa dopo la pausa invernale, contro l’Istra 1961. L’orario non è ancora fissato e secondo il club anche la data può cambiare.",
+    "Pierwszy mecz domowy po przerwie zimowej, z Istrą 1961. Godzina nie jest jeszcze ustalona, a według klubu data może się zmienić.",
+    "První domácí zápas po zimní přestávce, proti Istře 1961. Čas výkopu zatím není stanoven a podle klubu se může změnit i datum."
    ]
   }
  ],
