@@ -1,376 +1,6 @@
 {
- "stand": "2026-12-14T10:55",
+ "stand": "2026-12-21T12:55",
  "events": [
-  {
-   "id": "hnk-oluja-2026",
-   "cat": "theater",
-   "n": [
-    "Schauspiel: Der Sturm (Oluja)",
-    "Drama: The Tempest (Oluja)",
-    "Drama: Oluja",
-    "Prosa: La tempesta (Oluja)",
-    "Dramat: Burza (Oluja)",
-    "Činohra: Bouře (Oluja)"
-   ],
-   "p": "HNK Split",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-12",
-     "2026-12-15"
-    ]
-   ],
-   "web": "https://www.hnk-split.hr/predstave/detalj?ArtMID=906&ArticleID=16108",
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
-   "a": {
-    "sparte": [
-     "schauspiel"
-    ]
-   },
-   "x": [
-    "Neue Inszenierung von Shakespeares „Der Sturm“, Premiere am 12. Dezember um 20 Uhr. Weitere Vorstellungen bis 15. Dezember.",
-    "New production of Shakespeare’s The Tempest, opening on 12 December at 8 pm. Further performances until 15 December.",
-    "Nova postava Shakespeareove Oluje, premijera 12. prosinca u 20 sati. Repriza do 15. prosinca.",
-    "Nuovo allestimento de La tempesta di Shakespeare, prima il 12 dicembre alle 20. Repliche fino al 15 dicembre.",
-    "Nowa inscenizacja Burzy Szekspira, premiera 12 grudnia o 20:00. Kolejne spektakle do 15 grudnia.",
-    "Nové nastudování Shakespearovy Bouře, premiéra 12. prosince ve 20 hodin. Další představení do 15. prosince."
-   ]
-  },
-  {
-   "id": "bach-trio-evocacion-2026-12-14",
-   "cat": "events",
-   "n": [
-    "Bach: Goldberg-Variationen für drei Gitarren",
-    "Bach: Goldberg Variations for three guitars",
-    "Bach: Goldberg varijacije za tri gitare",
-    "Bach: Variazioni Goldberg per tre chitarre",
-    "Bach: Wariacje Goldbergowskie na trzy gitary",
-    "Bach: Goldbergovské variace pro tři kytary"
-   ],
-   "p": "Split, Kirche Sv. Križ (Veli Varoš)",
-   "q": "Crkva Svetog Križa Veli Varoš Split",
-   "lat": 43.5094,
-   "lon": 16.4334,
-   "dd": [
-    [
-     "2026-12-14",
-     "2026-12-14"
-    ]
-   ],
-   "at": "19:45",
-   "web": "https://www.dalmacijadanas.hr/bachovo-remek-djelo-veceras-u-srcu-splita-goldberg-varijacije-u-izvedbi-triju-gitara/",
-   "a": {
-    "art": [
-     "musik",
-     "kultur"
-    ],
-    "kids": [
-     "nein"
-    ]
-   },
-   "x": [
-    "Das Gitarrentrio Evocación spielt Bachs Goldberg-Variationen in einer eigenen Fassung für drei Gitarren. Teil der 14. Bach-Tage in Split.",
-    "Guitar trio Evocación plays Bach’s Goldberg Variations in its own arrangement for three guitars. Part of the 14th Bach Days in Split.",
-    "Gitarski Trio Evocación izvodi Bachove Goldberg varijacije u vlastitoj obradi za tri gitare. U sklopu 14. Dana J. S. Bacha.",
-    "Il trio di chitarre Evocación suona le Variazioni Goldberg di Bach in un proprio arrangiamento per tre chitarre. Fa parte dei 14° Giorni di Bach a Spalato.",
-    "Trio gitarowe Evocación gra Wariacje Goldbergowskie Bacha we własnej aranżacji na trzy gitary. W ramach 14. Dni Bacha w Splicie.",
-    "Kytarové trio Evocación hraje Bachovy Goldbergovské variace ve vlastní úpravě pro tři kytary. Součást 14. Bachových dnů ve Splitu."
-   ]
-  },
-  {
-   "id": "taekwondo-em-u21-2026",
-   "cat": "events",
-   "n": [
-    "Taekwondo-EM U21 im Sportzentrum Gripe",
-    "European U21 Taekwondo Championships at Gripe",
-    "Europsko prvenstvo u taekwondou U21 na Gripama",
-    "Europei U21 di taekwondo al centro Gripe",
-    "Mistrzostwa Europy U21 w taekwondo w hali Gripe",
-    "Mistrovství Evropy U21 v taekwondu v hale Gripe"
-   ],
-   "p": "Split, ŠC Gripe",
-   "q": "Sportski centar Gripe Split",
-   "lat": 43.5113,
-   "lon": 16.4521,
-   "dd": [
-    [
-     "2026-12-14",
-     "2026-12-18"
-    ]
-   ],
-   "at": "18:00",
-   "web": "https://visitsplit.com/en/8349/european-u21-taekwondo-championships",
-   "a": {
-    "art": [
-     "sport"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Eröffnung am 14. Dezember um 18 Uhr mit einer Show des italienischen Ciao Team. Die Wettkämpfe laufen vom 15. bis 18. Dezember, Sportler aus ganz Europa kämpfen in 16 Gewichtsklassen.",
-    "Opening on 14 December at 6 pm with a show by Italy’s Ciao Team. Competitions run from 15 to 18 December, with athletes from all over Europe in 16 weight classes.",
-    "Otvorenje 14. prosinca u 18 sati uz nastup talijanskog Ciao Teama. Natjecanje traje od 15. do 18. prosinca, a sportaši iz cijele Europe bore se u 16 težinskih kategorija.",
-    "Apertura il 14 dicembre alle 18 con lo spettacolo del Ciao Team italiano. Le gare si svolgono dal 15 al 18 dicembre, con atleti da tutta Europa in 16 categorie di peso.",
-    "Otwarcie 14 grudnia o 18:00 z pokazem włoskiego Ciao Team. Zawody od 15 do 18 grudnia, zawodnicy z całej Europy w 16 kategoriach wagowych.",
-    "Zahájení 14. prosince v 18 hodin s vystoupením italského Ciao Teamu. Soutěže probíhají od 15. do 18. prosince, sportovci z celé Evropy v 16 váhových kategoriích."
-   ]
-  },
-  {
-   "id": "hd-kud-filip-devic-2026",
-   "cat": "events",
-   "n": [
-    "Volksmusik: KUD Filip Dević im Hrvatski dom",
-    "Folk music: KUD Filip Dević at Hrvatski dom",
-    "Tradicijska glazba: KUD Filip Dević u Hrvatskom domu",
-    "Musica tradizionale: KUD Filip Dević all’Hrvatski dom",
-    "Muzyka ludowa: KUD Filip Dević w Hrvatskim domu",
-    "Lidová hudba: KUD Filip Dević v Hrvatském domě"
-   ],
-   "dd": [
-    [
-     "2026-12-15",
-     "2026-12-15"
-    ]
-   ],
-   "at": "20:00",
-   "a": {
-    "art": [
-     "musik",
-     "tradition"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Abend der Reihe für traditionelle Musik mit dem Folkloreverein Filip Dević im Saal Ivo Tijardović.",
-    "An evening of the traditional music series with the folklore society Filip Dević in the Ivo Tijardović hall.",
-    "Večer ciklusa tradicijske glazbe s KUD-om Filip Dević u dvorani Ivo Tijardović.",
-    "Serata della rassegna di musica tradizionale con il gruppo folcloristico Filip Dević nella sala Ivo Tijardović.",
-    "Wieczór cyklu muzyki tradycyjnej z zespołem folklorystycznym Filip Dević w sali Ivo Tijardović.",
-    "Večer cyklu tradiční hudby s folklorním souborem Filip Dević v sále Ivo Tijardović."
-   ],
-   "p": "Split, Hrvatski dom",
-   "q": "Hrvatski dom Split Tončićeva 1",
-   "lat": 43.5097,
-   "lon": 16.4374,
-   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december"
-  },
-  {
-   "id": "hnk-figarov-pir-2026",
-   "cat": "theater",
-   "n": [
-    "Pocket Opera: Figaros Hochzeit",
-    "Pocket opera: The Marriage of Figaro",
-    "Pocket opera: Figarov pir",
-    "Pocket opera: Le nozze di Figaro",
-    "Pocket opera: Wesele Figara",
-    "Pocket opera: Figarova svatba"
-   ],
-   "p": "HNK Split, Foyer",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-15",
-     "2026-12-15"
-    ],
-    [
-     "2026-12-17",
-     "2026-12-17"
-    ]
-   ],
-   "at": "17:00",
-   "web": "https://www.hnk-split.hr/predstave/detalj?ArtMID=906&ArticleID=16119",
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
-   "a": {
-    "sparte": [
-     "oper"
-    ]
-   },
-   "x": [
-    "Mozarts Oper als kompakte Pocket-Opera im Foyer des Theaters. Premiere am 15. Dezember, zweite Vorstellung am 17. Dezember.",
-    "Mozart’s opera as a compact pocket opera in the theatre foyer. Opening on 15 December, second performance on 17 December.",
-    "Mozartova opera kao pocket opera u foyeru kazališta. Premijera 15. prosinca, druga izvedba 17. prosinca.",
-    "L’opera di Mozart in formato pocket opera nel foyer del teatro. Prima il 15 dicembre, replica il 17 dicembre.",
-    "Opera Mozarta w kameralnej wersji pocket opera w foyer teatru. Premiera 15 grudnia, drugi spektakl 17 grudnia.",
-    "Mozartova opera jako komorní pocket opera ve foyer divadla. Premiéra 15. prosince, druhé představení 17. prosince."
-   ]
-  },
-  {
-   "id": "hd-irena-parlov-2026",
-   "cat": "events",
-   "n": [
-    "Liederabend: Irena Parlov im Hrvatski dom",
-    "Recital: Irena Parlov at Hrvatski dom",
-    "Recital: Irena Parlov u Hrvatskom domu",
-    "Recital: Irena Parlov all’Hrvatski dom",
-    "Recital: Irena Parlov w Hrvatskim domu",
-    "Recitál: Irena Parlov v Hrvatském domě"
-   ],
-   "dd": [
-    [
-     "2026-12-17",
-     "2026-12-17"
-    ]
-   ],
-   "at": "20:00",
-   "a": {
-    "art": [
-     "musik",
-     "kultur"
-    ],
-    "kids": [
-     "nein"
-    ]
-   },
-   "x": [
-    "Die Mezzosopranistin Irena Parlov singt Werke von Tschaikowsky, de Falla, Bizet und anderen. Am Klavier begleitet sie der US-Pianist Stephen Hopkins.",
-    "Mezzo-soprano Irena Parlov sings works by Tchaikovsky, de Falla, Bizet and others. US pianist Stephen Hopkins accompanies her.",
-    "Mezzosopranistica Irena Parlov izvodi djela Čajkovskog, de Falle, Bizeta i drugih. Na klaviru je prati američki pijanist Stephen Hopkins.",
-    "Il mezzosoprano Irena Parlov canta brani di Čajkovskij, de Falla, Bizet e altri. Al pianoforte la accompagna il pianista statunitense Stephen Hopkins.",
-    "Mezzosopranistka Irena Parlov śpiewa utwory Czajkowskiego, de Falli, Bizeta i innych. Akompaniuje jej amerykański pianista Stephen Hopkins.",
-    "Mezzosopranistka Irena Parlov zpívá díla Čajkovského, de Fally, Bizeta a dalších. Na klavír ji doprovází americký pianista Stephen Hopkins."
-   ],
-   "p": "Split, Hrvatski dom",
-   "q": "Hrvatski dom Split Tončićeva 1",
-   "lat": 43.5097,
-   "lon": 16.4374,
-   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december"
-  },
-  {
-   "id": "zbor-bombardelli-bozic-2026",
-   "cat": "events",
-   "n": [
-    "Weihnachtskonzerte des Unichors „Silvije Bombardelli“",
-    "Christmas concerts by the University Choir “Silvije Bombardelli”",
-    "Božićni koncerti Sveučilišnog pjevačkog zbora „Silvije Bombardelli“",
-    "Concerti di Natale del Coro universitario “Silvije Bombardelli”",
-    "Koncerty świąteczne chóru uniwersyteckiego „Silvije Bombardelli”",
-    "Vánoční koncerty univerzitního sboru „Silvije Bombardelli“"
-   ],
-   "p": "Split, Filozofski fakultet / Kirche Sv. Dominik",
-   "q": "Crkva svetog Dominika Split",
-   "lat": 43.5085,
-   "lon": 16.4412,
-   "dd": [
-    [
-     "2026-12-17",
-     "2026-12-17"
-    ],
-    [
-     "2026-12-20",
-     "2026-12-20"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/8386/ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bombardelli-mir-se-svitu-navista",
-   "a": {
-    "art": [
-     "musik",
-     "advent"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Weihnachtslieder unter dem Titel „Mir se svitu navišta“. Am 17.12. um 19 Uhr in der Philosophischen Fakultät (Poljička cesta 35), am 20.12. um 19:30 Uhr in der Kirche Sv. Dominik.",
-    "Christmas carols under the title “Mir se svitu navišta”. On 17 Dec at 7 pm at the Faculty of Humanities (Poljička cesta 35), on 20 Dec at 7:30 pm in St Dominic’s Church.",
-    "Božićne pjesme pod nazivom „Mir se svitu navišta“. 17. prosinca u 19 sati na Filozofskom fakultetu (Poljička cesta 35), 20. prosinca u 19:30 u crkvi sv. Dominika.",
-    "Canti di Natale con il titolo “Mir se svitu navišta”. Il 17 dicembre alle 19 alla Facoltà di Lettere (Poljička cesta 35), il 20 dicembre alle 19:30 nella chiesa di San Domenico.",
-    "Kolędy pod hasłem „Mir se svitu navišta”. 17 grudnia o 19:00 na Wydziale Filozoficznym (Poljička cesta 35), 20 grudnia o 19:30 w kościele św. Dominika.",
-    "Vánoční koledy pod názvem „Mir se svitu navišta“. 17. prosince v 19 hodin na Filozofické fakultě (Poljička cesta 35), 20. prosince v 19:30 v kostele sv. Dominika."
-   ]
-  },
-  {
-   "id": "hd-gospel-christmas-2026",
-   "cat": "events",
-   "n": [
-    "Gospel Christmas im Hrvatski dom",
-    "Gospel Christmas at Hrvatski dom",
-    "Gospel Christmas u Hrvatskom domu",
-    "Gospel Christmas all’Hrvatski dom",
-    "Gospel Christmas w Hrvatskim domu",
-    "Gospel Christmas v Hrvatském domě"
-   ],
-   "p": "Split, Hrvatski dom",
-   "q": "Hrvatski dom Split Tončićeva 1",
-   "lat": 43.5097,
-   "lon": 16.4374,
-   "dd": [
-    [
-     "2026-12-18",
-     "2026-12-18"
-    ]
-   ],
-   "at": "18:00",
-   "web": "https://visitsplit.com/en/8201/croatian-home-split-concert-program-for-december",
-   "a": {
-    "art": [
-     "musik",
-     "advent"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Weihnachtlicher Gospel mit John Lakin & Friends (The Gospel Sound) im Saal Ivo Tijardović. Zwei Konzerte, um 18 und um 20 Uhr.",
-    "Christmas gospel with John Lakin & Friends (The Gospel Sound) in the Ivo Tijardović hall. Two concerts, at 6 pm and 8 pm.",
-    "Božićni gospel s Johnom Lakinom i prijateljima (The Gospel Sound) u dvorani Ivo Tijardović. Dva koncerta, u 18 i u 20 sati.",
-    "Gospel natalizio con John Lakin & Friends (The Gospel Sound) nella sala Ivo Tijardović. Due concerti, alle 18 e alle 20.",
-    "Świąteczny gospel z Johnem Lakinem i przyjaciółmi (The Gospel Sound) w sali Ivo Tijardović. Dwa koncerty, o 18:00 i 20:00.",
-    "Vánoční gospel s Johnem Lakinem a přáteli (The Gospel Sound) v sále Ivo Tijardović. Dva koncerty, v 18 a ve 20 hodin."
-   ]
-  },
-  {
-   "id": "candlelight-split-2026-12",
-   "cat": "events",
-   "n": [
-    "Candlelight-Konzerte im Hrvatski dom",
-    "Candlelight concerts at Hrvatski dom",
-    "Candlelight koncerti u Hrvatskom domu",
-    "Concerti Candlelight all’Hrvatski dom",
-    "Koncerty Candlelight w Hrvatskim domu",
-    "Koncerty Candlelight v Hrvatském domě"
-   ],
-   "p": "Split, Hrvatski dom",
-   "q": "Hrvatski dom Split Tončićeva 1",
-   "lat": 43.5097,
-   "lon": 16.4374,
-   "dd": [
-    [
-     "2026-12-19",
-     "2026-12-19"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/8293/candelight-concerts-in-split-december",
-   "a": {
-    "art": [
-     "musik",
-     "advent"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Konzert bei Kerzenlicht im Saal Ivo Tijardović mit Weihnachtsklassikern, um 19 und um 21 Uhr.",
-    "Candlelit concert in the Ivo Tijardović hall with Christmas classics, at 7 pm and 9 pm.",
-    "Koncert uz svijeće u dvorani Ivo Tijardović s božićnim klasicima, u 19 i u 21 sat.",
-    "Concerto a lume di candela nella sala Ivo Tijardović con classici di Natale, alle 19 e alle 21.",
-    "Koncert przy świecach w sali Ivo Tijardović ze świątecznymi klasykami, o 19:00 i 21:00.",
-    "Koncert při svíčkách v sále Ivo Tijardović s vánoční klasikou, v 19 a ve 21 hodin."
-   ]
-  },
   {
    "id": "hnk-orasar-2026",
    "cat": "theater",
@@ -386,10 +16,6 @@
    "lat": 43.5104,
    "lon": 16.4369,
    "dd": [
-    [
-     "2026-12-19",
-     "2026-12-19"
-    ],
     [
      "2026-12-21",
      "2026-12-23"
@@ -421,43 +47,136 @@
    "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
   },
   {
-   "id": "zoo-bozic-2026",
-   "cat": "events",
+   "id": "hnk-pas-zena-muskarac-2026",
+   "cat": "theater",
    "n": [
-    "Weihnachtszauber im Zoo Split",
-    "Christmas magic at Split Zoo",
-    "Božićna čarolija u ZOO vrtu Split",
-    "Magia di Natale allo Zoo di Spalato",
-    "Świąteczna magia w zoo w Splicie",
-    "Vánoční kouzlo v zoo Split"
+    "Schauspiel: Hund, Frau, Mann (Pas, žena, muškarac)",
+    "Drama: Dog, Woman, Man (Pas, žena, muškarac)",
+    "Drama: Pas, žena, muškarac",
+    "Prosa: Cane, donna, uomo (Pas, žena, muškarac)",
+    "Dramat: Pies, kobieta, mężczyzna (Pas, žena, muškarac)",
+    "Činohra: Pes, žena, muž (Pas, žena, muškarac)"
    ],
-   "p": "Split, Zoo auf dem Marjan",
-   "q": "Zoološki vrt Split",
-   "lat": 43.5103,
-   "lon": 16.4206,
+   "p": "HNK Split, Scena 55",
+   "lat": 43.5104,
+   "lon": 16.4369,
    "dd": [
     [
-     "2026-12-20",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-22"
+    ],
+    [
+     "2027-01-12",
+     "2027-01-13"
+    ],
+    [
+     "2027-01-20",
+     "2027-01-21"
     ]
    ],
-   "at": "10:00",
-   "web": "https://visitsplit.com/en/8357/christmas-magic-at-split-zoo",
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/pas-zena-muskarac-6",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Stück von Sibylle Berg auf der kleinen Bühne Scena 55. Die Dezembertermine (18 Uhr) sind ausverkauft, im Januar beginnt es um 19 Uhr.",
+    "Play by Sibylle Berg on the small stage Scena 55. The December dates (6 pm) are sold out, in January it starts at 7 pm.",
+    "Predstava Sibylle Berg na Sceni 55. Prosinački termini (18 sati) su rasprodani, u siječnju je početak u 19 sati.",
+    "Testo di Sibylle Berg sul piccolo palco Scena 55. Le date di dicembre (ore 18) sono esaurite, a gennaio si inizia alle 19.",
+    "Sztuka Sibylle Berg na małej scenie Scena 55. Grudniowe terminy (18:00) są wyprzedane, w styczniu początek o 19:00.",
+    "Hra Sibylle Berg na malé scéně Scena 55. Prosincové termíny (18 hodin) jsou vyprodané, v lednu začíná v 19 hodin."
+   ]
+  },
+  {
+   "id": "mestrovic-bozic-2026",
+   "cat": "events",
+   "n": [
+    "Weihnachten in den Meštrović-Museen",
+    "Christmas at the Meštrović Museums",
+    "Božić u Muzejima Ivana Meštrovića",
+    "Natale ai Musei Meštrović",
+    "Boże Narodzenie w Muzeach Meštrovicia",
+    "Vánoce v Meštrovićových muzeích"
+   ],
+   "p": "Split, Galerija Meštrović",
+   "q": "Galerija Meštrović Split",
+   "lat": 43.5071,
+   "lon": 16.4253,
+   "dd": [
+    [
+     "2026-12-21",
+     "2026-12-31"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8369/christmas-at-the-mestrovic-museums",
    "a": {
     "art": [
+     "kultur",
      "advent"
     ],
     "kids": [
      "ja"
+    ],
+    "preis": [
+     "frei"
     ]
    },
    "x": [
-    "Der Weihnachtsmann kommt in den Zoo, dazu Musik, Spiele und Tombola. Für Kinder ab 3 Jahren, 5 € pro Kind, Anmeldung per Mail an den Zoo.",
-    "Santa visits the zoo, with music, games and a raffle. For children aged 3+, €5 per child, register by email with the zoo.",
-    "Djed Božićnjak dolazi u ZOO vrt uz glazbu, igre i tombolu. Za djecu od 3 godine, 5 € po djetetu, prijava e-mailom zoološkom vrtu.",
-    "Babbo Natale arriva allo zoo con musica, giochi e lotteria. Per bambini dai 3 anni, 5 € a bambino, iscrizione via e-mail allo zoo.",
-    "Mikołaj odwiedza zoo, do tego muzyka, zabawy i loteria. Dla dzieci od 3 lat, 5 € za dziecko, zapisy mailowo w zoo.",
-    "Santa přijde do zoo, k tomu hudba, hry a tombola. Pro děti od 3 let, 5 € za dítě, přihláška e-mailem v zoo."
+    "Weihnachtsprogramm in der Galerie Meštrović bis 31. Dezember. Alles ist kostenlos, für manche Angebote musst du dich vorher per E-Mail anmelden.",
+    "Christmas programme at the Meštrović Gallery until 31 December. Everything is free, some activities need registration by email in advance.",
+    "Božićni program u Galeriji Meštrović do 31. prosinca. Sve je besplatno, za neke aktivnosti potrebna je prethodna prijava e-poštom.",
+    "Programma natalizio alla Galleria Meštrović fino al 31 dicembre. Tutto gratuito, per alcune attività serve l’iscrizione via e-mail.",
+    "Świąteczny program w Galerii Meštrovicia do 31 grudnia. Wszystko za darmo, na niektóre zajęcia trzeba się wcześniej zapisać mailowo.",
+    "Vánoční program v Galerii Meštrović do 31. prosince. Vše je zdarma, na některé akce se musíš předem přihlásit e-mailem."
+   ]
+  },
+  {
+   "id": "prokurative-advent-koncerti-2026",
+   "cat": "events",
+   "n": [
+    "Advent-Konzerte auf den Prokurative",
+    "Advent concerts on Prokurative Square",
+    "Adventski koncerti na Prokurativama",
+    "Concerti dell’Avvento sulle Prokurative",
+    "Koncerty adwentowe na Prokurative",
+    "Adventní koncerty na Prokurative"
+   ],
+   "p": "Split, Prokurative",
+   "q": "Prokurative Split",
+   "lat": 43.5089,
+   "lon": 16.4366,
+   "dd": [
+    [
+     "2026-12-21",
+     "2026-12-29"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-02"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
+   "a": {
+    "art": [
+     "advent",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Jeden Abend um 20 Uhr ein Konzert, unter anderem Zorica Kondža (22.12.), Tony Cetinski (23.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 24.12. schon mittags.",
+    "A concert every evening at 8 pm, including Zorica Kondža (22 Dec), Tony Cetinski (23 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). On 24 Dec already at midday.",
+    "Svake večeri u 20 sati koncert, među ostalima Zorica Kondža (22. 12.), Tony Cetinski (23. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Na Badnjak već u podne.",
+    "Ogni sera alle 20 un concerto, tra cui Zorica Kondža (22/12), Tony Cetinski (23/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 24/12 già a mezzogiorno.",
+    "Codziennie o 20:00 koncert, m.in. Zorica Kondža (22.12), Tony Cetinski (23.12), Sergej Ćetković (28.12) i Vatra (29.12). 24.12 już w południe.",
+    "Každý večer ve 20 hodin koncert, mimo jiné Zorica Kondža (22. 12.), Tony Cetinski (23. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 24. 12. už v poledne."
    ]
   },
   {
@@ -539,6 +258,45 @@
     "Corsa tradizionale con carretti di legno fatti in casa il giorno di Santo Stefano. Dalle 11 preparativi con vino e canto klapa, partenza alle 15. Ingresso libero.",
     "Tradycyjny wyścig domowych drewnianych wózków w dzień św. Szczepana. Od 11:00 przygotowania z winem i śpiewem klapa, start o 15:00. Wstęp wolny.",
     "Tradiční závod podomácku vyrobených dřevěných kár na svatého Štěpána. Od 11 hodin příprava s vínem a zpěvem klapa, start v 15 hodin. Vstup zdarma."
+   ]
+  },
+  {
+   "id": "prirodoslovni-radionice-2026",
+   "cat": "events",
+   "n": [
+    "Weihnachtliche Bastelwerkstätten im Naturkundemuseum",
+    "Christmas craft workshops at the Natural History Museum",
+    "Božićne kreativne radionice u Prirodoslovnom muzeju",
+    "Laboratori creativi di Natale al Museo di storia naturale",
+    "Świąteczne warsztaty w Muzeum Przyrodniczym",
+    "Vánoční tvořivé dílny v Přírodovědném muzeu"
+   ],
+   "p": "Split, Prirodoslovni muzej",
+   "q": "Prirodoslovni muzej Split",
+   "lat": 43.5083,
+   "lon": 16.43,
+   "dd": [
+    [
+     "2026-12-28",
+     "2027-01-05"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8366/bozicne-kreative-radionice-u-prirodoslovnom-muzeju-split",
+   "a": {
+    "art": [
+     "advent"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "Weihnachtliche Bastelwerkstätten im Naturkundemuseum Split zwischen 28. Dezember und 5. Januar. Uhrzeiten und Preise nennt der Veranstalter noch nicht.",
+    "Christmas craft workshops at Split’s Natural History Museum between 28 December and 5 January. Times and prices are not published yet.",
+    "Božićne kreativne radionice u Prirodoslovnom muzeju Split od 28. prosinca do 5. siječnja. Satnica i cijene još nisu objavljene.",
+    "Laboratori creativi di Natale al Museo di storia naturale di Spalato dal 28 dicembre al 5 gennaio. Orari e prezzi non ancora pubblicati.",
+    "Świąteczne warsztaty plastyczne w Muzeum Przyrodniczym w Splicie od 28 grudnia do 5 stycznia. Godziny i ceny nie są jeszcze podane.",
+    "Vánoční tvořivé dílny v Přírodovědném muzeu ve Splitu od 28. prosince do 5. ledna. Časy a ceny zatím nejsou zveřejněné."
    ]
   },
   {
@@ -667,6 +425,418 @@
    ]
   },
   {
+   "id": "hd-koncerti-sijecanj-2027",
+   "cat": "events",
+   "n": [
+    "Januar-Konzerte im Hrvatski dom",
+    "January concerts at Hrvatski dom",
+    "Siječanjski koncerti u Hrvatskom domu",
+    "Concerti di gennaio all’Hrvatski dom",
+    "Styczniowe koncerty w Hrvatskim domu",
+    "Lednové koncerty v Hrvatském domě"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2027-01-09",
+     "2027-01-10"
+    ],
+    [
+     "2027-01-16",
+     "2027-01-16"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://visitsplit.com/en/8205/croatian-home-split-concert-program-for-january-2027",
+   "a": {
+    "art": [
+     "musik",
+     "kultur"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "9.1. Jazz mit Marco Mezquida und Chicuelo, 10.1. Wiener Concert-Verein unter Tonči Bilić, 16.1. Valerija Nikolovska. Tickets über hdsplit.hr.",
+    "9 Jan jazz with Marco Mezquida and Chicuelo, 10 Jan Wiener Concert-Verein conducted by Tonči Bilić, 16 Jan Valerija Nikolovska. Tickets via hdsplit.hr.",
+    "9. 1. jazz s Marcom Mezquidom i Chicuelom, 10. 1. Wiener Concert-Verein pod ravnanjem Tončija Bilića, 16. 1. Valerija Nikolovska. Ulaznice na hdsplit.hr.",
+    "9/1 jazz con Marco Mezquida e Chicuelo, 10/1 Wiener Concert-Verein diretta da Tonči Bilić, 16/1 Valerija Nikolovska. Biglietti su hdsplit.hr.",
+    "9.01 jazz z Marco Mezquidą i Chicuelo, 10.01 Wiener Concert-Verein pod batutą Tončiego Bilicia, 16.01 Valerija Nikolovska. Bilety na hdsplit.hr.",
+    "9. 1. jazz s Marcem Mezquidou a Chicuelem, 10. 1. Wiener Concert-Verein pod taktovkou Tončiho Biliće, 16. 1. Valerija Nikolovska. Vstupenky na hdsplit.hr."
+   ]
+  },
+  {
+   "id": "porat-sijecanj-2027",
+   "cat": "events",
+   "n": [
+    "Konzerte im Porat Club",
+    "Concerts at Porat Club",
+    "Koncerti u Porat Clubu",
+    "Concerti al Porat Club",
+    "Koncerty w Porat Club",
+    "Koncerty v Porat Clubu"
+   ],
+   "p": "Split, Porat Club",
+   "q": "Porat Club Split Put Stinica 5",
+   "lat": 43.5186,
+   "lon": 16.4262,
+   "dd": [
+    [
+     "2027-01-09",
+     "2027-01-09"
+    ],
+    [
+     "2027-01-23",
+     "2027-01-23"
+    ]
+   ],
+   "at": "22:00",
+   "web": "https://visitsplit.com/en/8343/porat-club-split-concerts-in-january-2027",
+   "a": {
+    "art": [
+     "musik"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "9.1. Iron-Maiden-Tributeband Made in Iron, 23.1. Vuco und Živo Blato zum 30-jährigen Jubiläum. Tickets über Entrio.",
+    "9 Jan Iron Maiden tribute band Made in Iron, 23 Jan Vuco and Živo Blato celebrating 30 years. Tickets via Entrio.",
+    "9. 1. tribute bend Iron Maidena Made in Iron, 23. 1. Vuco i Živo Blato slave 30 godina. Ulaznice na Entriju.",
+    "9/1 la tribute band degli Iron Maiden Made in Iron, 23/1 Vuco e Živo Blato festeggiano 30 anni. Biglietti su Entrio.",
+    "9.01 tribute band Iron Maiden Made in Iron, 23.01 Vuco i Živo Blato na 30-lecie. Bilety przez Entrio.",
+    "9. 1. revivalová kapela Iron Maiden Made in Iron, 23. 1. Vuco a Živo Blato slaví 30 let. Vstupenky přes Entrio."
+   ]
+  },
+  {
+   "id": "hnk-foyer-mozart-2027",
+   "cat": "theater",
+   "n": [
+    "Konzert: Mozart, Krönungsmesse",
+    "Concert: Mozart, Coronation Mass",
+    "Koncert: Mozart, Krunidbena misa",
+    "Concerto: Mozart, Messa dell’Incoronazione",
+    "Koncert: Mozart, Msza koronacyjna",
+    "Koncert: Mozart, Korunovační mše"
+   ],
+   "p": "HNK Split, Foyer",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-10",
+     "2027-01-10"
+    ]
+   ],
+   "at": "19:00",
+   "web": "https://www.hnk-split.hr/raspored",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "konzert"
+    ]
+   },
+   "x": [
+    "Reihe Foyer Fortissimo: Mozarts Krönungsmesse und weitere geistliche Werke im Foyer des Nationaltheaters.",
+    "Foyer Fortissimo series: Mozart’s Coronation Mass and other sacred works in the National Theatre foyer.",
+    "Ciklus Foyer Fortissimo: Mozartova Krunidbena misa i druga sakralna djela u foyeru HNK Split.",
+    "Rassegna Foyer Fortissimo: la Messa dell’Incoronazione di Mozart e altre opere sacre nel foyer del Teatro nazionale.",
+    "Cykl Foyer Fortissimo: Msza koronacyjna Mozarta i inne utwory sakralne w foyer Teatru Narodowego.",
+    "Cyklus Foyer Fortissimo: Mozartova Korunovační mše a další duchovní skladby ve foyer Národního divadla."
+   ]
+  },
+  {
+   "id": "hnk-oluja-2026",
+   "cat": "theater",
+   "n": [
+    "Schauspiel: Der Sturm (Oluja)",
+    "Drama: The Tempest (Oluja)",
+    "Drama: Oluja",
+    "Prosa: La tempesta (Oluja)",
+    "Dramat: Burza (Oluja)",
+    "Činohra: Bouře (Oluja)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-14",
+     "2027-01-16"
+    ],
+    [
+     "2027-01-18",
+     "2027-01-19"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/oluja",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Shakespeares „Der Sturm“ in neuer Inszenierung, wieder im Januar. Beginn meist 19:30 Uhr, am Samstag 16. Januar um 17 Uhr.",
+    "Shakespeare’s The Tempest in a new production, back in January. Usually starts at 7:30 pm, on Saturday 16 January at 5 pm.",
+    "Shakespeareova Oluja u novoj postavi ponovno je na rasporedu u siječnju. Početak je uglavnom u 19:30, u subotu 16. siječnja u 17 sati.",
+    "La tempesta di Shakespeare in un nuovo allestimento, di nuovo in scena a gennaio. Inizio di solito alle 19:30, sabato 16 gennaio alle 17.",
+    "Burza Szekspira w nowej inscenizacji wraca w styczniu. Początek zwykle o 19:30, w sobotę 16 stycznia o 17:00.",
+    "Shakespearova Bouře v nové inscenaci se vrací v lednu. Začátek obvykle v 19:30, v sobotu 16. ledna v 17 hodin."
+   ]
+  },
+  {
+   "id": "hnk-kraljica-lopte-2027",
+   "cat": "theater",
+   "n": [
+    "Oper: Kraljica lopte (Tijardović)",
+    "Opera: Kraljica lopte (Tijardović)",
+    "Opera: Kraljica lopte",
+    "Opera: Kraljica lopte (Tijardović)",
+    "Opera: Kraljica lopte (Tijardović)",
+    "Opera: Kraljica lopte (Tijardović)"
+   ],
+   "p": "Split, ŠC Gripe",
+   "q": "Sportski centar Gripe Split",
+   "lat": 43.5107,
+   "lon": 16.4497,
+   "dd": [
+    [
+     "2027-01-17",
+     "2027-01-17"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/kraljica-lopte",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "oper"
+    ]
+   },
+   "x": [
+    "Ivo Tijardovićs Operette über den Fußball, aufgeführt vom Nationaltheater in der Sporthalle Gripe statt im Theater.",
+    "Ivo Tijardović’s football operetta, staged by the National Theatre in the Gripe sports hall instead of the theatre.",
+    "Tijardovićeva Kraljica lopte u izvedbi HNK Split, ovaj put u dvorani Gripe umjesto u kazalištu.",
+    "L’operetta sul calcio di Ivo Tijardović, messa in scena dal Teatro nazionale nel palazzetto Gripe invece che a teatro.",
+    "Operetka Ivo Tijardovicia o piłce nożnej w wykonaniu Teatru Narodowego, tym razem w hali sportowej Gripe.",
+    "Opereta Iva Tijardoviće o fotbale v podání Národního divadla, tentokrát ve sportovní hale Gripe místo v divadle."
+   ]
+  },
+  {
+   "id": "hd-zimski-festival-klasike-2027",
+   "cat": "events",
+   "n": [
+    "Winterfestival der Klassik",
+    "Winter Classical Festival",
+    "Zimski festival klasike",
+    "Festival invernale di musica classica",
+    "Zimowy Festiwal Klasyki",
+    "Zimní festival klasické hudby"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2027-01-19",
+     "2027-01-19"
+    ],
+    [
+     "2027-01-23",
+     "2027-01-23"
+    ],
+    [
+     "2027-01-26",
+     "2027-01-26"
+    ],
+    [
+     "2027-01-30",
+     "2027-01-30"
+    ]
+   ],
+   "web": "https://www.dalmacijadanas.hr/sijecanj-u-znaku-klasike-hrvatski-dom-split-donosi-cetiri-vrhunske-koncertne-veceri/",
+   "a": {
+    "art": [
+     "musik",
+     "kultur"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "Vier Kammerkonzerte: Vid Veljak Duo, Papandopulo-Quartett, Duo Melis und Anna Linkova. Ein Festivalpass für alle vier kostet 24 Euro.",
+    "Four chamber concerts: Vid Veljak Duo, Papandopulo Quartet, Duo Melis and Anna Linkova. A festival pass for all four costs 24 euros.",
+    "Četiri komorna koncerta: Vid Veljak Duo, Papandopulo kvartet, Duo Melis i Anna Linkova. Festivalska propusnica za sva četiri stoji 24 eura.",
+    "Quattro concerti da camera: Vid Veljak Duo, Quartetto Papandopulo, Duo Melis e Anna Linkova. Il pass per tutti e quattro costa 24 euro.",
+    "Cztery koncerty kameralne: Vid Veljak Duo, Kwartet Papandopulo, Duo Melis i Anna Linkova. Karnet na wszystkie kosztuje 24 euro.",
+    "Čtyři komorní koncerty: Vid Veljak Duo, Papandopulo kvartet, Duo Melis a Anna Linkova. Festivalová permanentka na všechny stojí 24 eur."
+   ]
+  },
+  {
+   "id": "hnk-veritas-aeterna-2027",
+   "cat": "theater",
+   "n": [
+    "Konzert: Veritas Aeterna, „Dođite k meni“",
+    "Concert: Veritas Aeterna, “Dođite k meni”",
+    "Koncert: Veritas Aeterna, Dođite k meni",
+    "Concerto: Veritas Aeterna, «Dođite k meni»",
+    "Koncert: Veritas Aeterna, „Dođite k meni”",
+    "Koncert: Veritas Aeterna, „Dođite k meni“"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-21",
+     "2027-01-21"
+    ]
+   ],
+   "at": "19:30",
+   "web": "https://www.hnk-split.hr/raspored",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "konzert"
+    ]
+   },
+   "x": [
+    "Konzert des Ensembles Veritas Aeterna im Nationaltheater Split.",
+    "Concert by the ensemble Veritas Aeterna at the National Theatre Split.",
+    "Koncert ansambla Veritas Aeterna u HNK Split.",
+    "Concerto dell’ensemble Veritas Aeterna al Teatro nazionale di Spalato.",
+    "Koncert zespołu Veritas Aeterna w Teatrze Narodowym w Splicie.",
+    "Koncert souboru Veritas Aeterna v Národním divadle ve Splitu."
+   ]
+  },
+  {
+   "id": "hnk-u-malu-je-usa-djava-2027",
+   "cat": "theater",
+   "n": [
+    "Schauspiel: U malu je uša đava",
+    "Drama: U malu je uša đava",
+    "Drama: U malu je uša đava",
+    "Prosa: U malu je uša đava",
+    "Dramat: U malu je uša đava",
+    "Činohra: U malu je uša đava"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-22",
+     "2027-01-22"
+    ]
+   ],
+   "at": "18:00",
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/u-malu-je-usa-%C4%91ava-2",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Stück nach Tisja Kljaković Braić im Nationaltheater, gespielt auf Kroatisch.",
+    "Play based on Tisja Kljaković Braić at the National Theatre, performed in Croatian.",
+    "Predstava prema Tisji Kljaković Braić u HNK Split.",
+    "Spettacolo tratto da Tisja Kljaković Braić al Teatro nazionale, in croato.",
+    "Spektakl według Tisji Kljaković Braić w Teatrze Narodowym, grany po chorwacku.",
+    "Hra podle Tisji Kljaković Braić v Národním divadle, hraná chorvatsky."
+   ]
+  },
+  {
+   "id": "hnk-balet3-2027",
+   "cat": "theater",
+   "n": [
+    "Ballett: Balet3 (Gershwin, Rachmaninow, Ravel)",
+    "Ballet: Balet3 (Gershwin, Rachmaninoff, Ravel)",
+    "Balet: Balet3 (Gershwin, Rahmanjinov, Ravel)",
+    "Balletto: Balet3 (Gershwin, Rachmaninov, Ravel)",
+    "Balet: Balet3 (Gershwin, Rachmaninow, Ravel)",
+    "Balet: Balet3 (Gershwin, Rachmaninov, Ravel)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-27",
+     "2027-01-28"
+    ],
+    [
+     "2027-01-30",
+     "2027-01-30"
+    ],
+    [
+     "2027-02-01",
+     "2027-02-01"
+    ]
+   ],
+   "at": "19:30",
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/balet3",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "ballett"
+    ]
+   },
+   "x": [
+    "Ballettabend in drei Teilen zu Musik von Gershwin, Rachmaninow und Ravel.",
+    "A ballet evening in three parts to music by Gershwin, Rachmaninoff and Ravel.",
+    "Baletna večer u tri dijela uz glazbu Gershwina, Rahmanjinova i Ravela.",
+    "Serata di balletto in tre parti su musiche di Gershwin, Rachmaninov e Ravel.",
+    "Wieczór baletowy w trzech częściach do muzyki Gershwina, Rachmaninowa i Ravela.",
+    "Baletní večer o třech částech na hudbu Gershwina, Rachmaninova a Ravela."
+   ]
+  },
+  {
+   "id": "hnk-fantom-slobode-2027",
+   "cat": "theater",
+   "n": [
+    "Konzert: Fantom slobode",
+    "Concert: Fantom slobode",
+    "Koncert: Fantom slobode",
+    "Concerto: Fantom slobode",
+    "Koncert: Fantom slobode",
+    "Koncert: Fantom slobode"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-29",
+     "2027-01-29"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/fantom-slobode",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "konzert"
+    ]
+   },
+   "x": [
+    "Chor und Orchester der Oper Split mit dem Chor des kroatischen Rundfunks HRT.",
+    "Choir and orchestra of the Split Opera together with the Croatian Radiotelevision (HRT) choir.",
+    "Zbor i Orkestar Opere HNK Split zajedno sa Zborom HRT-a.",
+    "Coro e orchestra dell’Opera di Spalato insieme al coro della radiotelevisione croata HRT.",
+    "Chór i orkiestra Opery w Splicie razem z chórem chorwackiego radia i telewizji HRT.",
+    "Sbor a orchestr splitské opery společně se sborem chorvatského rozhlasu a televize HRT."
+   ]
+  },
+  {
    "id": "hajduk-istra-2027-01-30",
    "cat": "events",
    "n": [
@@ -706,37 +876,108 @@
     "Pierwszy mecz domowy po przerwie zimowej, z Istrą 1961. Godzina nie jest jeszcze ustalona, a według klubu data może się zmienić.",
     "První domácí zápas po zimní přestávce, proti Istře 1961. Čas výkopu zatím není stanoven a podle klubu se může změnit i datum."
    ]
+  },
+  {
+   "id": "hajduk-osijek-2027-02-13",
+   "cat": "events",
+   "n": [
+    "Fußball: Hajduk Split – Osijek",
+    "Football: Hajduk Split vs Osijek",
+    "Nogomet: Hajduk – Osijek",
+    "Calcio: Hajduk Spalato – Osijek",
+    "Piłka nożna: Hajduk Split – Osijek",
+    "Fotbal: Hajduk Split – Osijek"
+   ],
+   "p": "Split, Stadion Poljud",
+   "q": "Stadion Poljud Split",
+   "lat": 43.5197,
+   "lon": 16.4317,
+   "dd": [
+    [
+     "2027-02-13",
+     "2027-02-13"
+    ]
+   ],
+   "web": "https://hajduk.hr/utakmice/raspored",
+   "tix": "https://hajduk.ulaznice.hr",
+   "a": {
+    "art": [
+     "sport"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Heimspiel in der Liga gegen Osijek. Die Anstoßzeit steht noch nicht fest, auch das Datum kann sich laut Klub noch ändern.",
+    "League home match against Osijek. Kick-off time is not set yet, and the club says the date may still change.",
+    "Domaća prvenstvena utakmica protiv Osijeka. Satnica još nije određena, a prema klubu moguće su i promjene datuma.",
+    "Partita di campionato in casa contro l’Osijek. L’orario non è ancora fissato e secondo il club anche la data può cambiare.",
+    "Ligowy mecz domowy z Osijekiem. Godzina nie jest jeszcze ustalona, a według klubu data może się zmienić.",
+    "Domácí ligový zápas proti Osijeku. Čas výkopu zatím není stanoven a podle klubu se může změnit i datum."
+   ]
   }
  ],
  "news": [
   {
-   "id": "split-struja-2026-12-14",
-   "d": "2026-12-12",
-   "bis": "2026-12-14",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/bez-struje-ostaju-brojne-splitske-ulice-evo-tko-ce-sve-biti-pogoden-i-koliko-ce-trajati-radovi/",
+   "id": "wetter-2026-12-21",
+   "d": "2026-12-21",
+   "bis": "2026-12-22",
+   "src": "Dalmatinski portal",
+   "url": "https://dalmatinskiportal.hr/olujno-jugo-postupno-slabi-ali-dalmaciju-i-dalje-ocekuju-kisa-i-grmljavinski-pljuskovi",
    "x": [
-    "Am Montag, 14. Dezember, wird in mehreren Straßen von Split wegen Netzarbeiten der Strom abgeschaltet, je nach Ort zwischen 8:30 und 15 Uhr. Betroffen sind unter anderem Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica und Manđerova.",
-    "On Monday 14 December, power will be cut in several streets in Split for grid works, between 8:30 and 15:00 depending on the location. Affected areas include Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica and Manđerova.",
-    "U ponedjeljak, 14. prosinca, zbog radova na mreži bez struje će biti nekoliko ulica u Splitu, ovisno o lokaciji od 8:30 do 15 sati. Među ostalima pogođeni su Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica i Manđerova.",
-    "Lunedì 14 dicembre in diverse vie di Spalato mancherà la corrente per lavori sulla rete, a seconda della zona tra le 8:30 e le 15:00. Tra le aree interessate: Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica e Manđerova.",
-    "W poniedziałek 14 grudnia w kilku ulicach Splitu nie będzie prądu z powodu prac przy sieci, w zależności od miejsca od 8:30 do 15:00. Dotyczy to m.in. Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica i Manđerova.",
-    "V pondělí 14. prosince bude v několika ulicích Splitu kvůli pracím na síti vypnutý proud, podle místa od 8:30 do 15:00. Týká se to mimo jiné ulic Poljička cesta, Gospinica, Lazarica, Boktuljin put, Put Skalica a Manđerova."
+    "Der stürmische Jugo lässt nach, aber am 21. und 22. Dezember gibt es in Dalmatien weiter Regen und Gewitterschauer. Am Dienstag morgens Bora, abends wieder Jugo. 11 bis 16 Grad.",
+    "The stormy jugo wind is easing, but Dalmatia still gets rain and thundery showers on 21 and 22 December. Bura on Tuesday morning, jugo again in the evening. 11 to 16 °C.",
+    "Olujno jugo slabi, ali 21. i 22. prosinca u Dalmaciji su i dalje mogući kiša i grmljavinski pljuskovi. U utorak ujutro bura, navečer opet jugo. Od 11 do 16 °C.",
+    "Lo scirocco tempestoso si attenua, ma il 21 e 22 dicembre in Dalmazia ci sono ancora pioggia e temporali. Martedì mattina bora, la sera di nuovo scirocco. Da 11 a 16 °C.",
+    "Sztormowe jugo słabnie, ale 21 i 22 grudnia w Dalmacji nadal możliwy deszcz i burze. We wtorek rano bura, wieczorem znów jugo. Od 11 do 16 °C.",
+    "Bouřlivé jugo slábne, ale 21. a 22. prosince jsou v Dalmácii stále možné deště a bouřkové přeháňky. V úterý ráno bura, večer opět jugo. 11 až 16 °C."
    ]
   },
   {
-   "id": "seget-cesta-2026-12",
-   "d": "2026-12-11",
-   "bis": "2026-12-16",
-   "src": "Dalmatinski portal",
-   "url": "https://dalmatinskiportal.hr/radovi-u-segetu-cesta-se-privremeno-zatvara-za-sav-promet",
+   "id": "wetter-weihnachten-2026",
+   "d": "2026-12-21",
+   "bis": "2026-12-27",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/donosimo-detaljnu-prognozu-za-badnjak-bozic-i-dane-nakon/",
    "x": [
-    "In Seget bei Trogir ist die Kreisstraße ŽC6132 von der Kreuzung mit der D8 bis zur ŽC6133 wegen Asphaltarbeiten komplett gesperrt, vom 14. Dezember 8 Uhr bis 16. Dezember 16 Uhr. Nur Einsatzfahrzeuge dürfen durch.",
-    "In Seget near Trogir, county road ŽC6132 from the D8 junction to the ŽC6133 is fully closed for resurfacing, from 14 December at 8 am to 16 December at 4 pm. Only emergency vehicles can pass.",
-    "U Segetu je zbog asfaltiranja zatvorena županijska cesta ŽC6132 od raskrižja s DC8 do raskrižja sa ŽC6133, od 14. prosinca u 8 sati do 16. prosinca u 16 sati. Propuštaju se samo interventna vozila.",
-    "A Seget, vicino a Traù, la strada provinciale ŽC6132 è chiusa dall’incrocio con la D8 fino alla ŽC6133 per lavori di asfaltatura, dal 14 dicembre alle 8 al 16 dicembre alle 16. Passano solo i mezzi di soccorso.",
-    "W Segecie koło Trogiru droga powiatowa ŽC6132 od skrzyżowania z D8 do ŽC6133 jest całkowicie zamknięta z powodu asfaltowania, od 14 grudnia od 8:00 do 16 grudnia do 16:00. Przejadą tylko pojazdy służb ratunkowych.",
-    "V Segetu u Trogiru je krajská silnice ŽC6132 od křižovatky s D8 po ŽC6133 kvůli asfaltování zcela uzavřená, od 14. prosince od 8 hodin do 16. prosince do 16 hodin. Projedou jen záchranná vozidla."
+    "Ab Mittwochabend frischt die Bora auf. Heiligabend und Weihnachten werden laut Vorhersage überwiegend sonnig und trocken, aber kühler, 9 bis 16 Grad. Bis 27. Dezember bleibt es meist trocken.",
+    "Bura picks up from Wednesday evening. Christmas Eve and Christmas Day are forecast mostly sunny and dry but cooler, 9 to 16 °C. It should stay mostly dry until 27 December.",
+    "Od srijede navečer jača bura. Badnjak i Božić prema prognozi bit će uglavnom sunčani i suhi, ali hladniji, od 9 do 16 °C. Do 27. prosinca uglavnom bez oborina.",
+    "Da mercoledì sera rinforza la bora. La vigilia e il giorno di Natale saranno per lo più soleggiati e asciutti ma più freschi, da 9 a 16 °C. Fino al 27 dicembre tempo per lo più asciutto.",
+    "Od środy wieczorem wzmaga się bura. Wigilia i Boże Narodzenie mają być przeważnie słoneczne i suche, ale chłodniejsze, od 9 do 16 °C. Do 27 grudnia raczej bez opadów.",
+    "Od středy večer zesílí bura. Štědrý den a Vánoce mají být převážně slunečné a suché, ale chladnější, 9 až 16 °C. Do 27. prosince by mělo být většinou sucho."
+   ]
+  },
+  {
+   "id": "faehren-sturm-2026-12-19",
+   "d": "2026-12-19",
+   "bis": "2026-12-23",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/problemi-u-pomorskom-prometu-diljem-jadrana-hak-upozorava-i-na-opasnost-od-odrona-na-jadranskoj-magistrali/",
+   "x": [
+    "Wegen des Sturms fielen am 19. Dezember Katamarane aus, darunter Split–Hvar–Korčula und Split–Hvar–Vela Luka–Ubli. Der HAK warnt vor Steinschlag auf der Küstenstraße D8. Prüf vor der Fahrt den aktuellen Fahrplan.",
+    "Because of the storm, catamarans were cancelled on 19 December, including Split–Hvar–Korčula and Split–Hvar–Vela Luka–Ubli. HAK warns of rockfall on the D8 coastal road. Check the current timetable before you travel.",
+    "Zbog nevremena 19. prosinca nisu plovili katamarani, među njima Split–Hvar–Korčula i Split–Hvar–Vela Luka–Ubli. HAK upozorava na odrone na Jadranskoj magistrali (D8). Prije puta provjerite aktualni red plovidbe.",
+    "A causa della tempesta il 19 dicembre sono stati cancellati dei catamarani, tra cui Spalato–Hvar–Korčula e Spalato–Hvar–Vela Luka–Ubli. L’HAK avverte del rischio di frane sulla litoranea D8. Controllate l’orario prima di partire.",
+    "Z powodu sztormu 19 grudnia odwołano katamarany, m.in. Split–Hvar–Korčula i Split–Hvar–Vela Luka–Ubli. HAK ostrzega przed spadającymi kamieniami na drodze nadmorskiej D8. Przed podróżą sprawdź aktualny rozkład.",
+    "Kvůli bouři 19. prosince nejely katamarány, mimo jiné Split–Hvar–Korčula a Split–Hvar–Vela Luka–Ubli. HAK varuje před padajícím kamením na pobřežní silnici D8. Před cestou si ověř aktuální jízdní řád."
+   ]
+  },
+  {
+   "id": "parkplatz-stobrec-2026",
+   "d": "2026-12-19",
+   "bis": "2027-01-15",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/konacno-se-na-ulazu-u-split-otvara-parkiraliste-koje-se-dugo-cekalo-prije-je-bilo-ruglo-sada-je-neprepoznatljivo/",
+   "x": [
+    "In Stobreč neben dem Sportplatz von NK Primorac öffnet bald ein neuer Parkplatz. Ein genaues Datum gibt es noch nicht. Gebühren sollen im Januar eingeführt werden.",
+    "A new car park is opening soon in Stobreč, next to the NK Primorac pitch. No exact date yet. Parking fees are due to start in January.",
+    "U Stobreču pokraj igrališta NK Primorac uskoro se otvara novo parkiralište. Točan datum još nije poznat. Naplata bi trebala početi u siječnju.",
+    "A Stobreč, accanto al campo dell’NK Primorac, apre presto un nuovo parcheggio. La data esatta non è ancora nota. Il pagamento dovrebbe partire a gennaio.",
+    "W Stobreču obok boiska NK Primorac wkrótce otworzy się nowy parking. Dokładna data nie jest znana. Opłaty mają ruszyć w styczniu.",
+    "Ve Stobreči vedle hřiště NK Primorac se brzy otevře nové parkoviště. Přesné datum zatím není známé. Zpoplatnění má začít v lednu."
    ]
   },
   {
