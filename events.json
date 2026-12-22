@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T12:55",
+ "stand": "2026-12-22T06:50",
  "events": [
   {
    "id": "hnk-orasar-2026",
@@ -177,6 +177,46 @@
     "Ogni sera alle 20 un concerto, tra cui Zorica Kondža (22/12), Tony Cetinski (23/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 24/12 già a mezzogiorno.",
     "Codziennie o 20:00 koncert, m.in. Zorica Kondža (22.12), Tony Cetinski (23.12), Sergej Ćetković (28.12) i Vatra (29.12). 24.12 już w południe.",
     "Každý večer ve 20 hodin koncert, mimo jiné Zorica Kondža (22. 12.), Tony Cetinski (23. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 24. 12. už v poledne."
+   ]
+  },
+  {
+   "id": "advent-dardin-klizaliste-2026",
+   "cat": "events",
+   "n": [
+    "Eislaufbahn im Đardin",
+    "Ice rink in Đardin",
+    "Klizalište na Đardinu",
+    "Pista di pattinaggio al Đardin",
+    "Lodowisko w parku Đardin",
+    "Kluziště v parku Đardin"
+   ],
+   "p": "Split, Đardin (Strossmayerov park)",
+   "q": "Strossmayerov park Split",
+   "lat": 43.5099,
+   "lon": 16.4381,
+   "dd": [
+    [
+     "2026-12-22",
+     "2027-01-07"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/7650/advent-in-strossmayers-park-dardin",
+   "a": {
+    "art": [
+     "advent",
+     "sport"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "Im Advent gibt es im Strossmayer-Park (Đardin) wieder eine Eislaufbahn. Die Saison endet am 7. Januar um 19 Uhr mit einer Abschlussfeier.",
+    "During Advent there is an ice rink again in Strossmayer Park (Đardin). The season ends on 7 January with a closing event at 7 pm.",
+    "Tijekom Adventa u Strossmayerovu parku (Đardin) ponovno radi klizalište. Sezona klizanja završava 7. siječnja u 19 sati zatvaranjem.",
+    "Durante l’Avvento nel parco Strossmayer (Đardin) torna la pista di pattinaggio. La stagione si chiude il 7 gennaio alle 19 con una festa finale.",
+    "W okresie adwentu w parku Strossmayera (Đardin) znów działa lodowisko. Sezon kończy się 7 stycznia o 19:00 imprezą zamykającą.",
+    "V adventu je ve Strossmayerově parku (Đardin) opět kluziště. Sezóna končí 7. ledna v 19 hodin závěrečnou akcí."
    ]
   },
   {
@@ -422,7 +462,8 @@
     "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.",
     "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.",
     "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."
-   ]
+   ],
+   "at": "20:00"
   },
   {
    "id": "hd-koncerti-sijecanj-2027",
