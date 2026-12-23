@@ -1,95 +1,6 @@
 {
- "stand": "2026-12-22T06:50",
+ "stand": "2026-12-23T06:33",
  "events": [
-  {
-   "id": "hnk-orasar-2026",
-   "cat": "theater",
-   "n": [
-    "Ballett: Der Nussknacker (Orašar)",
-    "Ballet: The Nutcracker (Orašar)",
-    "Balet: Orašar",
-    "Balletto: Lo schiaccianoci (Orašar)",
-    "Balet: Dziadek do orzechów (Orašar)",
-    "Balet: Louskáček (Orašar)"
-   ],
-   "p": "HNK Split",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-21",
-     "2026-12-23"
-    ],
-    [
-     "2027-01-05",
-     "2027-01-05"
-    ],
-    [
-     "2027-01-07",
-     "2027-01-09"
-    ]
-   ],
-   "web": "https://www.hnk-split.hr/raspored",
-   "a": {
-    "sparte": [
-     "ballett",
-     "kinder"
-    ]
-   },
-   "x": [
-    "Tschaikowskys Weihnachtsballett im Nationaltheater. Vorstellungen im Dezember und Anfang Januar, einige Termine sind schon ausverkauft. Uhrzeiten im Spielplan.",
-    "Tchaikovsky’s Christmas ballet at the National Theatre. Performances in December and early January, some dates are already sold out. Times in the schedule.",
-    "Čajkovskijev božićni balet u HNK Split. Izvedbe su u prosincu i početkom siječnja, neki termini već su rasprodani. Satnica je u rasporedu.",
-    "Il balletto natalizio di Čajkovskij al Teatro nazionale. Repliche a dicembre e inizio gennaio, alcune date sono già esaurite. Orari nel calendario.",
-    "Świąteczny balet Czajkowskiego w Teatrze Narodowym. Spektakle w grudniu i na początku stycznia, część terminów jest już wyprzedana. Godziny w repertuarze.",
-    "Čajkovského vánoční balet v Národním divadle. Představení v prosinci a na začátku ledna, některé termíny jsou už vyprodané. Časy najdeš v programu."
-   ],
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
-  },
-  {
-   "id": "hnk-pas-zena-muskarac-2026",
-   "cat": "theater",
-   "n": [
-    "Schauspiel: Hund, Frau, Mann (Pas, žena, muškarac)",
-    "Drama: Dog, Woman, Man (Pas, žena, muškarac)",
-    "Drama: Pas, žena, muškarac",
-    "Prosa: Cane, donna, uomo (Pas, žena, muškarac)",
-    "Dramat: Pies, kobieta, mężczyzna (Pas, žena, muškarac)",
-    "Činohra: Pes, žena, muž (Pas, žena, muškarac)"
-   ],
-   "p": "HNK Split, Scena 55",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-21",
-     "2026-12-22"
-    ],
-    [
-     "2027-01-12",
-     "2027-01-13"
-    ],
-    [
-     "2027-01-20",
-     "2027-01-21"
-    ]
-   ],
-   "web": "https://www.hnk-split.hr/predstave/detalj/article/pas-zena-muskarac-6",
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
-   "a": {
-    "sparte": [
-     "schauspiel"
-    ]
-   },
-   "x": [
-    "Stück von Sibylle Berg auf der kleinen Bühne Scena 55. Die Dezembertermine (18 Uhr) sind ausverkauft, im Januar beginnt es um 19 Uhr.",
-    "Play by Sibylle Berg on the small stage Scena 55. The December dates (6 pm) are sold out, in January it starts at 7 pm.",
-    "Predstava Sibylle Berg na Sceni 55. Prosinački termini (18 sati) su rasprodani, u siječnju je početak u 19 sati.",
-    "Testo di Sibylle Berg sul piccolo palco Scena 55. Le date di dicembre (ore 18) sono esaurite, a gennaio si inizia alle 19.",
-    "Sztuka Sibylle Berg na małej scenie Scena 55. Grudniowe terminy (18:00) są wyprzedane, w styczniu początek o 19:00.",
-    "Hra Sibylle Berg na malé scéně Scena 55. Prosincové termíny (18 hodin) jsou vyprodané, v lednu začíná v 19 hodin."
-   ]
-  },
   {
    "id": "mestrovic-bozic-2026",
    "cat": "events",
@@ -134,52 +45,6 @@
    ]
   },
   {
-   "id": "prokurative-advent-koncerti-2026",
-   "cat": "events",
-   "n": [
-    "Advent-Konzerte auf den Prokurative",
-    "Advent concerts on Prokurative Square",
-    "Adventski koncerti na Prokurativama",
-    "Concerti dell’Avvento sulle Prokurative",
-    "Koncerty adwentowe na Prokurative",
-    "Adventní koncerty na Prokurative"
-   ],
-   "p": "Split, Prokurative",
-   "q": "Prokurative Split",
-   "lat": 43.5089,
-   "lon": 16.4366,
-   "dd": [
-    [
-     "2026-12-21",
-     "2026-12-29"
-    ],
-    [
-     "2027-01-01",
-     "2027-01-02"
-    ]
-   ],
-   "at": "20:00",
-   "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
-   "a": {
-    "art": [
-     "advent",
-     "musik"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Jeden Abend um 20 Uhr ein Konzert, unter anderem Zorica Kondža (22.12.), Tony Cetinski (23.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 24.12. schon mittags.",
-    "A concert every evening at 8 pm, including Zorica Kondža (22 Dec), Tony Cetinski (23 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). On 24 Dec already at midday.",
-    "Svake večeri u 20 sati koncert, među ostalima Zorica Kondža (22. 12.), Tony Cetinski (23. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Na Badnjak već u podne.",
-    "Ogni sera alle 20 un concerto, tra cui Zorica Kondža (22/12), Tony Cetinski (23/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 24/12 già a mezzogiorno.",
-    "Codziennie o 20:00 koncert, m.in. Zorica Kondža (22.12), Tony Cetinski (23.12), Sergej Ćetković (28.12) i Vatra (29.12). 24.12 już w południe.",
-    "Každý večer ve 20 hodin koncert, mimo jiné Zorica Kondža (22. 12.), Tony Cetinski (23. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 24. 12. už v poledne."
-   ]
-  },
-  {
    "id": "advent-dardin-klizaliste-2026",
    "cat": "events",
    "n": [
@@ -220,6 +85,51 @@
    ]
   },
   {
+   "id": "hnk-orasar-2026",
+   "cat": "theater",
+   "n": [
+    "Ballett: Der Nussknacker (Orašar)",
+    "Ballet: The Nutcracker (Orašar)",
+    "Balet: Orašar",
+    "Balletto: Lo schiaccianoci (Orašar)",
+    "Balet: Dziadek do orzechów (Orašar)",
+    "Balet: Louskáček (Orašar)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2026-12-23",
+     "2026-12-23"
+    ],
+    [
+     "2027-01-05",
+     "2027-01-05"
+    ],
+    [
+     "2027-01-07",
+     "2027-01-09"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/raspored",
+   "a": {
+    "sparte": [
+     "ballett",
+     "kinder"
+    ]
+   },
+   "x": [
+    "Tschaikowskys Weihnachtsballett im Nationaltheater. Vorstellungen im Dezember und Anfang Januar, einige Termine sind schon ausverkauft. Uhrzeiten im Spielplan.",
+    "Tchaikovsky’s Christmas ballet at the National Theatre. Performances in December and early January, some dates are already sold out. Times in the schedule.",
+    "Čajkovskijev božićni balet u HNK Split. Izvedbe su u prosincu i početkom siječnja, neki termini već su rasprodani. Satnica je u rasporedu.",
+    "Il balletto natalizio di Čajkovskij al Teatro nazionale. Repliche a dicembre e inizio gennaio, alcune date sono già esaurite. Orari nel calendario.",
+    "Świąteczny balet Czajkowskiego w Teatrze Narodowym. Spektakle w grudniu i na początku stycznia, część terminów jest już wyprzedana. Godziny w repertuarze.",
+    "Čajkovského vánoční balet v Národním divadle. Představení v prosinci a na začátku ledna, některé termíny jsou už vyprodané. Časy najdeš v programu."
+   ],
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
+  },
+  {
    "id": "hnk-bozicni-koncert-2026",
    "cat": "theater",
    "n": [
@@ -246,14 +156,154 @@
     ]
    },
    "x": [
-    "Weihnachtskonzert des Opernchors des HNK Split mit dem Chor des HNK Mostar und dem Orchester der Kunstakademie UMAS. Laut Theater ausverkauft.",
-    "Christmas concert by the HNK Split Opera Chorus with the HNK Mostar Chorus and the UMAS Arts Academy Orchestra. Sold out according to the theatre.",
-    "Božićni koncert Zbora Opere HNK Split, Zbora HNK Mostar i Orkestra UMAS-a. Prema kazalištu, ulaznice su rasprodane.",
-    "Concerto di Natale del Coro dell’Opera dell’HNK Split con il Coro dell’HNK Mostar e l’Orchestra dell’Accademia UMAS. Secondo il teatro è esaurito.",
-    "Koncert bożonarodzeniowy Chóru Opery HNK Split z Chórem HNK Mostar i Orkiestrą Akademii Sztuk UMAS. Według teatru bilety są wyprzedane.",
-    "Vánoční koncert sboru opery HNK Split se sborem HNK Mostar a orchestrem umělecké akademie UMAS. Podle divadla je vyprodáno."
+    "Weihnachtskonzert des Opernchors des HNK Split mit dem Chor des HNK Mostar und der Bigband der Kunstakademie UMAS.",
+    "Christmas concert by the HNK Split Opera Chorus with the HNK Mostar Chorus and the big band of the UMAS Arts Academy.",
+    "Božićni koncert Zbora Opere HNK Split, Zbora HNK Mostar i Big banda UMAS-a.",
+    "Concerto di Natale del Coro dell’Opera dell’HNK Split con il Coro dell’HNK Mostar e la big band dell’Accademia UMAS.",
+    "Koncert bożonarodzeniowy Chóru Opery HNK Split z Chórem HNK Mostar i big bandem Akademii Sztuk UMAS.",
+    "Vánoční koncert sboru opery HNK Split se sborem HNK Mostar a big bandem umělecké akademie UMAS."
    ],
    "at": "20:00"
+  },
+  {
+   "id": "prokurative-advent-koncerti-2026",
+   "cat": "events",
+   "n": [
+    "Advent-Konzerte auf den Prokurative",
+    "Advent concerts on Prokurative Square",
+    "Adventski koncerti na Prokurativama",
+    "Concerti dell’Avvento sulle Prokurative",
+    "Koncerty adwentowe na Prokurative",
+    "Adventní koncerty na Prokurative"
+   ],
+   "p": "Split, Prokurative",
+   "q": "Prokurative Split",
+   "lat": 43.5089,
+   "lon": 16.4366,
+   "dd": [
+    [
+     "2026-12-24",
+     "2026-12-29"
+    ],
+    [
+     "2027-01-01",
+     "2027-01-02"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://visitsplit.com/en/6465/advent-at-prokurative-square",
+   "a": {
+    "art": [
+     "advent",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Das Konzert von Tony Cetinski am 23.12. ist abgesagt. Danach um 20 Uhr unter anderem Duško Kuliš (26.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 24.12. spielt Neno Belan schon um 12:30 Uhr.",
+    "Tony Cetinski’s concert on 23 Dec is cancelled. After that, at 8 pm, acts include Duško Kuliš (26 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). On 24 Dec Neno Belan plays at 12:30 pm.",
+    "Koncert Tonyja Cetinskog 23. 12. je otkazan. Nakon toga u 20 sati nastupaju, među ostalima, Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Na Badnjak Neno Belan nastupa već u 12:30.",
+    "Il concerto di Tony Cetinski del 23/12 è annullato. Poi alle 20 suonano tra gli altri Duško Kuliš (26/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 24/12 Neno Belan si esibisce già alle 12:30.",
+    "Koncert Tony’ego Cetinskiego 23.12 jest odwołany. Potem o 20:00 wystąpią m.in. Duško Kuliš (26.12), Sergej Ćetković (28.12) i Vatra (29.12). 24.12 Neno Belan gra już o 12:30.",
+    "Koncert Tonyho Cetinského 23. 12. je zrušen. Potom ve 20 hodin vystoupí mimo jiné Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 24. 12. hraje Neno Belan už ve 12:30."
+   ]
+  },
+  {
+   "id": "klape-ispod-ure-2026",
+   "cat": "events",
+   "n": [
+    "Klapa-Gesang unter der Uhr (Ispod ure)",
+    "Klapa singing under the clock (Ispod ure)",
+    "Klape Ispod ure",
+    "Canto klapa sotto l’orologio (Ispod ure)",
+    "Śpiew klapa pod zegarem (Ispod ure)",
+    "Zpěv klapa pod hodinami (Ispod ure)"
+   ],
+   "p": "Split, Pjaca",
+   "q": "Narodni trg Split",
+   "lat": 43.5085,
+   "lon": 16.439,
+   "dd": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "at": "12:00",
+   "web": "https://visitsplit.com/en/6523/advent-on-pjaca-square-peoples-square",
+   "a": {
+    "art": [
+     "advent",
+     "tradition",
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Traditioneller dalmatinischer A-cappella-Gesang unter der Stadtuhr an der Pjaca, an Heiligabend und Silvester um 12 Uhr.",
+    "Traditional Dalmatian a cappella singing under the town clock by Pjaca, at noon on Christmas Eve and New Year’s Eve.",
+    "Tradicionalno dalmatinsko klapsko pjevanje ispod gradskog sata na Pjaci, na Badnjak i Staru godinu u 12 sati.",
+    "Tradizionale canto dalmata a cappella sotto l’orologio cittadino in Pjaca, la vigilia di Natale e il 31 dicembre alle 12.",
+    "Tradycyjny dalmatyński śpiew a cappella pod miejskim zegarem przy Pjaca, w Wigilię i sylwestra o 12:00.",
+    "Tradiční dalmatský zpěv a cappella pod městskými hodinami na náměstí Pjaca, na Štědrý den a na Silvestra ve 12 hodin."
+   ]
+  },
+  {
+   "id": "djecji-advent-prokurative-2026",
+   "cat": "events",
+   "n": [
+    "Kinder-Advent auf den Prokurative",
+    "Children’s Advent on Prokurative Square",
+    "Dječji advent na Prokurativama",
+    "Avvento dei bambini sulle Prokurative",
+    "Adwent dla dzieci na Prokurative",
+    "Dětský advent na Prokurative"
+   ],
+   "p": "Split, Prokurative",
+   "q": "Prokurative Split",
+   "lat": 43.5089,
+   "lon": 16.4366,
+   "dd": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    [
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/7000/childrens-advent",
+   "a": {
+    "art": [
+     "advent"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "24.12. um 12 Uhr Kinderfest mit Jacques Houdek, 26.12. um 11 Uhr Mini-Disco, 27.12. um 11 Uhr Kindertheater. Am 31.12. ab 12 Uhr Kinder-Silvester, wieder mit Jacques Houdek.",
+    "24 Dec at noon children’s party with Jacques Houdek, 26 Dec at 11 am mini disco, 27 Dec at 11 am children’s theatre. On 31 Dec children’s New Year’s Eve from noon, again with Jacques Houdek.",
+    "24. 12. u 12 sati dječja zabava s Jacquesom Houdekom, 26. 12. u 11 sati mini disco, 27. 12. u 11 sati dječja predstava. 31. 12. od 12 sati dječji doček, ponovno s Jacquesom Houdekom.",
+    "24/12 alle 12 festa per bambini con Jacques Houdek, 26/12 alle 11 mini disco, 27/12 alle 11 teatro per bambini. Il 31/12 dalle 12 Capodanno dei bambini, di nuovo con Jacques Houdek.",
+    "24.12 o 12:00 zabawa dla dzieci z Jacques’em Houdkiem, 26.12 o 11:00 mini disco, 27.12 o 11:00 teatr dla dzieci. 31.12 od 12:00 sylwester dla dzieci, znów z Jacques’em Houdkiem.",
+    "24. 12. ve 12 hodin dětská oslava s Jacquesem Houdekem, 26. 12. v 11 hodin minidisko, 27. 12. v 11 hodin dětské divadlo. 31. 12. od 12 hodin dětský Silvestr, opět s Jacquesem Houdekem."
+   ]
   },
   {
    "id": "masokaric-kastel-sucurac-2026",
@@ -466,6 +516,47 @@
    "at": "20:00"
   },
   {
+   "id": "candlelight-sijecanj-2027",
+   "cat": "events",
+   "n": [
+    "Candlelight: Tribute an Michael Jackson",
+    "Candlelight: A Tribute to Michael Jackson",
+    "Candlelight: posveta Michaelu Jacksonu",
+    "Candlelight: tributo a Michael Jackson",
+    "Candlelight: hołd dla Michaela Jacksona",
+    "Candlelight: pocta Michaelu Jacksonovi"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2027-01-08",
+     "2027-01-08"
+    ]
+   ],
+   "at": "19:00",
+   "web": "https://visitsplit.com/en/8294/candelight-koncerti-u-splitu-january-2027",
+   "a": {
+    "art": [
+     "musik"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ]
+   },
+   "x": [
+    "Ein Streichquartett spielt bei Kerzenlicht Songs von Michael Jackson. Um 21 Uhr folgt ein zweites Candlelight-Konzert. Tickets über Fever.",
+    "A string quartet plays Michael Jackson songs by candlelight. A second Candlelight concert follows at 9 pm. Tickets via Fever.",
+    "Gudački kvartet uz svjetlost svijeća svira pjesme Michaela Jacksona. U 21 sat slijedi drugi koncert Candlelight. Ulaznice su dostupne na platformi Fever.",
+    "Un quartetto d’archi suona brani di Michael Jackson a lume di candela. Alle 21 segue un secondo concerto Candlelight. Biglietti su Fever.",
+    "Kwartet smyczkowy gra przy świecach utwory Michaela Jacksona. O 21:00 odbędzie się drugi koncert Candlelight. Bilety przez Fever.",
+    "Smyčcový kvartet hraje při svíčkách písně Michaela Jacksona. Ve 21 hodin následuje druhý koncert Candlelight. Vstupenky přes Fever."
+   ]
+  },
+  {
    "id": "hd-koncerti-sijecanj-2027",
    "cat": "events",
    "n": [
@@ -590,6 +681,47 @@
     "Cykl Foyer Fortissimo: Msza koronacyjna Mozarta i inne utwory sakralne w foyer Teatru Narodowego.",
     "Cyklus Foyer Fortissimo: Mozartova Korunovační mše a další duchovní skladby ve foyer Národního divadla."
    ]
+  },
+  {
+   "id": "hnk-pas-zena-muskarac-2026",
+   "cat": "theater",
+   "n": [
+    "Schauspiel: Hund, Frau, Mann (Pas, žena, muškarac)",
+    "Drama: Dog, Woman, Man (Pas, žena, muškarac)",
+    "Drama: Pas, žena, muškarac",
+    "Prosa: Cane, donna, uomo (Pas, žena, muškarac)",
+    "Dramat: Pies, kobieta, mężczyzna (Pas, žena, muškarac)",
+    "Činohra: Pes, žena, muž (Pas, žena, muškarac)"
+   ],
+   "p": "HNK Split, Scena 55",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-12",
+     "2027-01-13"
+    ],
+    [
+     "2027-01-20",
+     "2027-01-21"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/predstave/detalj/article/pas-zena-muskarac-6",
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Stück von Sibylle Berg auf der kleinen Bühne Scena 55. Beginn ist um 19 Uhr.",
+    "Play by Sibylle Berg on the small stage Scena 55. It starts at 7 pm.",
+    "Predstava Sibylle Berg na Sceni 55. Početak je u 19 sati.",
+    "Testo di Sibylle Berg sul piccolo palco Scena 55. Inizio alle 19.",
+    "Sztuka Sibylle Berg na małej scenie Scena 55. Początek o 19:00.",
+    "Hra Sibylle Berg na malé scéně Scena 55. Začátek v 19 hodin."
+   ],
+   "at": "19:00"
   },
   {
    "id": "hnk-oluja-2026",
@@ -743,19 +875,18 @@
    ],
    "at": "19:30",
    "web": "https://www.hnk-split.hr/raspored",
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html",
    "a": {
     "sparte": [
      "konzert"
     ]
    },
    "x": [
-    "Konzert des Ensembles Veritas Aeterna im Nationaltheater Split.",
-    "Concert by the ensemble Veritas Aeterna at the National Theatre Split.",
-    "Koncert ansambla Veritas Aeterna u HNK Split.",
-    "Concerto dell’ensemble Veritas Aeterna al Teatro nazionale di Spalato.",
-    "Koncert zespołu Veritas Aeterna w Teatrze Narodowym w Splicie.",
-    "Koncert souboru Veritas Aeterna v Národním divadle ve Splitu."
+    "Konzert des Ensembles Veritas Aeterna im Nationaltheater Split. Laut Spielplan ausverkauft.",
+    "Concert by the ensemble Veritas Aeterna at the National Theatre Split. Sold out according to the schedule.",
+    "Koncert ansambla Veritas Aeterna u HNK Split. Prema rasporedu, koncert je rasprodan.",
+    "Concerto dell’ensemble Veritas Aeterna al Teatro nazionale di Spalato. Secondo il calendario è esaurito.",
+    "Koncert zespołu Veritas Aeterna w Teatrze Narodowym w Splicie. Według repertuaru bilety są wyprzedane.",
+    "Koncert souboru Veritas Aeterna v Národním divadle ve Splitu. Podle programu je vyprodáno."
    ]
   },
   {
@@ -919,6 +1050,55 @@
    ]
   },
   {
+   "id": "hd-koncerti-veljaca-2027",
+   "cat": "events",
+   "n": [
+    "Februar-Konzerte im Hrvatski dom",
+    "February concerts at Hrvatski dom",
+    "Veljački koncerti u Hrvatskom domu",
+    "Concerti di febbraio all’Hrvatski dom",
+    "Lutowe koncerty w Hrvatskim domu",
+    "Únorové koncerty v Hrvatském domě"
+   ],
+   "p": "Split, Hrvatski dom",
+   "q": "Hrvatski dom Split Tončićeva 1",
+   "lat": 43.5097,
+   "lon": 16.4374,
+   "dd": [
+    [
+     "2027-02-06",
+     "2027-02-06"
+    ],
+    [
+     "2027-02-11",
+     "2027-02-13"
+    ],
+    [
+     "2027-02-20",
+     "2027-02-20"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://visitsplit.com/en/8206/croatian-home-split-concert-program-for-february-2027",
+   "a": {
+    "art": [
+     "musik",
+     "kultur"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "6.2. Jazz mit dem Zoran Majstorović Oramai Sextet, 11.2. Quintett Željko Milić, 12.2. Boris Štok zum Valentinstag, 13.2. Jazz mit Petrit Petar Ćulibrk, 20.2. Kroatisches Barockensemble. Tickets über hdsplit.hr.",
+    "6 Feb jazz with the Zoran Majstorović Oramai Sextet, 11 Feb Željko Milić Quintet, 12 Feb Boris Štok for Valentine’s Day, 13 Feb jazz with Petrit Petar Ćulibrk, 20 Feb Croatian Baroque Ensemble. Tickets via hdsplit.hr.",
+    "6. 2. jazz sa sastavom Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željka Milića, 12. 2. Boris Štok uz Valentinovo, 13. 2. jazz s Petritom Petrom Ćulibrkom, 20. 2. Hrvatski barokni ansambl. Ulaznice na hdsplit.hr.",
+    "6/2 jazz con lo Zoran Majstorović Oramai Sextet, 11/2 Quintetto Željko Milić, 12/2 Boris Štok per San Valentino, 13/2 jazz con Petrit Petar Ćulibrk, 20/2 Ensemble barocco croato. Biglietti su hdsplit.hr.",
+    "6.02 jazz: Zoran Majstorović Oramai Sextet, 11.02 Kwintet Željko Milić, 12.02 walentynkowo Boris Štok, 13.02 jazz: Petrit Petar Ćulibrk, 20.02 Chorwacki Zespół Barokowy. Bilety na hdsplit.hr.",
+    "6. 2. jazz: Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željko Milić, 12. 2. Boris Štok k Valentýnu, 13. 2. jazz: Petrit Petar Ćulibrk, 20. 2. Chorvatský barokní soubor. Vstupenky na hdsplit.hr."
+   ]
+  },
+  {
    "id": "hajduk-osijek-2027-02-13",
    "cat": "events",
    "n": [
@@ -958,22 +1138,131 @@
     "Ligowy mecz domowy z Osijekiem. Godzina nie jest jeszcze ustalona, a według klubu data może się zmienić.",
     "Domácí ligový zápas proti Osijeku. Čas výkopu zatím není stanoven a podle klubu se může změnit i datum."
    ]
+  },
+  {
+   "id": "porat-jasna-zlokic-2027",
+   "cat": "events",
+   "n": [
+    "Jasna Zlokić im Porat Club",
+    "Jasna Zlokić at Porat Club",
+    "Jasna Zlokić u Porat Clubu",
+    "Jasna Zlokić al Porat Club",
+    "Jasna Zlokić w Porat Club",
+    "Jasna Zlokić v Porat Clubu"
+   ],
+   "p": "Split, Porat Club",
+   "q": "Porat Club Split Put Stinica 5",
+   "lat": 43.5186,
+   "lon": 16.4262,
+   "dd": [
+    [
+     "2027-02-13",
+     "2027-02-13"
+    ]
+   ],
+   "at": "22:00",
+   "web": "https://visitsplit.com/en/8344/porat-club-split-concerts-in-february-2027",
+   "a": {
+    "art": [
+     "musik"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "Konzert der kroatischen Sängerin Jasna Zlokić. Beginn um 22 Uhr, Tickets über Entrio.",
+    "Concert by Croatian singer Jasna Zlokić. Starts at 10 pm, tickets via Entrio.",
+    "Koncert hrvatske pjevačice Jasne Zlokić. Početak je u 22 sata, ulaznice na Entriju.",
+    "Concerto della cantante croata Jasna Zlokić. Inizio alle 22, biglietti su Entrio.",
+    "Koncert chorwackiej piosenkarki Jasny Zlokić. Początek o 22:00, bilety przez Entrio.",
+    "Koncert chorvatské zpěvačky Jasny Zlokić. Začátek ve 22 hodin, vstupenky přes Entrio."
+   ]
+  },
+  {
+   "id": "adriatic-gastro-show-2027",
+   "cat": "events",
+   "n": [
+    "Adriatic Gastro Show 2027",
+    "Adriatic Gastro Show 2027",
+    "Adriatic Gastro Show 2027",
+    "Adriatic Gastro Show 2027",
+    "Adriatic Gastro Show 2027",
+    "Adriatic Gastro Show 2027"
+   ],
+   "p": "Split, ŠC Gripe",
+   "q": "ŠC Gripe Split",
+   "lat": 43.5107,
+   "lon": 16.4497,
+   "dd": [
+    [
+     "2027-02-18",
+     "2027-02-20"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8365/12th-international-gastronomy-and-tourism-festival-adriatic-gastro-show-2027-gripe-sports-centre",
+   "a": {
+    "art": [
+     "kultur"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "Messe für Gastronomie, Wein und Tourismus in der Sporthalle Gripe. Sie richtet sich an Fachleute, ist aber auch für das allgemeine Publikum gedacht.",
+    "Trade fair for food, wine and tourism at the Gripe Sports Centre. It is aimed at professionals but also at the general public.",
+    "Sajam gastronomije, vina i turizma u ŠC Gripe. Namijenjen je stručnjacima, ali i široj publici.",
+    "Fiera di gastronomia, vino e turismo al centro sportivo Gripe. È rivolta ai professionisti ma anche al pubblico generale.",
+    "Targi gastronomii, wina i turystyki w centrum sportowym Gripe. Są przeznaczone dla branży, ale także dla szerokiej publiczności.",
+    "Veletrh gastronomie, vína a turismu ve sportovním centru Gripe. Je určen odborníkům, ale i široké veřejnosti."
+   ]
   }
  ],
  "news": [
   {
-   "id": "wetter-2026-12-21",
-   "d": "2026-12-21",
-   "bis": "2026-12-22",
-   "src": "Dalmatinski portal",
-   "url": "https://dalmatinskiportal.hr/olujno-jugo-postupno-slabi-ali-dalmaciju-i-dalje-ocekuju-kisa-i-grmljavinski-pljuskovi",
+   "id": "cetinski-absage-2026-12-23",
+   "d": "2026-12-22",
+   "bis": "2026-12-23",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/tony-cetinski-otkazao-sutrasnji-koncert-na-splitskim-prokurativama-vjerujte-nije-mi-lako/",
    "x": [
-    "Der stürmische Jugo lässt nach, aber am 21. und 22. Dezember gibt es in Dalmatien weiter Regen und Gewitterschauer. Am Dienstag morgens Bora, abends wieder Jugo. 11 bis 16 Grad.",
-    "The stormy jugo wind is easing, but Dalmatia still gets rain and thundery showers on 21 and 22 December. Bura on Tuesday morning, jugo again in the evening. 11 to 16 °C.",
-    "Olujno jugo slabi, ali 21. i 22. prosinca u Dalmaciji su i dalje mogući kiša i grmljavinski pljuskovi. U utorak ujutro bura, navečer opet jugo. Od 11 do 16 °C.",
-    "Lo scirocco tempestoso si attenua, ma il 21 e 22 dicembre in Dalmazia ci sono ancora pioggia e temporali. Martedì mattina bora, la sera di nuovo scirocco. Da 11 a 16 °C.",
-    "Sztormowe jugo słabnie, ale 21 i 22 grudnia w Dalmacji nadal możliwy deszcz i burze. We wtorek rano bura, wieczorem znów jugo. Od 11 do 16 °C.",
-    "Bouřlivé jugo slábne, ale 21. a 22. prosince jsou v Dalmácii stále možné deště a bouřkové přeháňky. V úterý ráno bura, večer opět jugo. 11 až 16 °C."
+    "Tony Cetinski hat sein Adventskonzert am 23. Dezember auf den Prokurative wegen Krankheit abgesagt.",
+    "Tony Cetinski has cancelled his Advent concert on Prokurative Square on 23 December due to illness.",
+    "Tony Cetinski zbog bolesti je otkazao adventski koncert na Prokurativama 23. prosinca.",
+    "Tony Cetinski ha annullato per malattia il concerto dell’Avvento del 23 dicembre sulle Prokurative.",
+    "Tony Cetinski z powodu choroby odwołał koncert adwentowy 23 grudnia na Prokurative.",
+    "Tony Cetinski zrušil kvůli nemoci adventní koncert 23. prosince na Prokurative."
+   ]
+  },
+  {
+   "id": "busse-weihnachten-2026",
+   "d": "2026-12-22",
+   "bis": "2026-12-26",
+   "src": "Dalmatinski portal",
+   "url": "https://dalmatinskiportal.hr/promet-izmjene-voznog-reda-za-badnjak-bozic-i-blagdan-sv-stjepana",
+   "x": [
+    "Stadtbusse in Split: An Heiligabend fallen auf den Linien 6, 8, 9, 13, 14, 15, 16 und 18 nachmittags und abends Fahrten aus. Am 25. und 26. Dezember gilt der Sonntagsfahrplan.",
+    "City buses in Split: on Christmas Eve some afternoon and evening departures on lines 6, 8, 9, 13, 14, 15, 16 and 18 are cancelled. On 25 and 26 December the Sunday timetable applies.",
+    "Gradski autobusi u Splitu: na Badnjak se poslijepodne i navečer ukida dio polazaka na linijama 6, 8, 9, 13, 14, 15, 16 i 18. Na Božić i Svetog Stjepana vrijedi nedjeljni vozni red.",
+    "Autobus urbani a Spalato: la vigilia di Natale saltano alcune corse pomeridiane e serali delle linee 6, 8, 9, 13, 14, 15, 16 e 18. Il 25 e 26 dicembre vale l’orario domenicale.",
+    "Autobusy miejskie w Splicie: w Wigilię po południu i wieczorem nie pojedzie część kursów linii 6, 8, 9, 13, 14, 15, 16 i 18. 25 i 26 grudnia obowiązuje rozkład niedzielny.",
+    "Městské autobusy ve Splitu: na Štědrý den odpoledne a večer odpadnou některé spoje linek 6, 8, 9, 13, 14, 15, 16 a 18. 25. a 26. prosince platí nedělní jízdní řád."
+   ]
+  },
+  {
+   "id": "touristinfo-heiligabend-2026",
+   "d": "2026-12-23",
+   "bis": "2026-12-24",
+   "src": "Visit Split",
+   "url": "https://visitsplit.com/en/8412/tourist-information-centres-christmas-eve-opening-hours",
+   "x": [
+    "Die Touristeninformationen in Split haben an Heiligabend, 24. Dezember, nur von 9 bis 14 Uhr geöffnet.",
+    "The tourist information centres in Split are open only from 9 am to 2 pm on Christmas Eve, 24 December.",
+    "Turistički informativni centri u Splitu na Badnjak, 24. prosinca, rade samo od 9 do 14 sati.",
+    "Gli uffici di informazione turistica di Spalato la vigilia di Natale, 24 dicembre, sono aperti solo dalle 9 alle 14.",
+    "Punkty informacji turystycznej w Splicie są w Wigilię, 24 grudnia, otwarte tylko od 9:00 do 14:00.",
+    "Turistická informační centra ve Splitu mají na Štědrý den, 24. prosince, otevřeno jen od 9 do 14 hodin."
    ]
   },
   {
@@ -1049,21 +1338,6 @@
     "Capodanno sulla Riva: il 30 dicembre suona Dino Merlin, il 31 dicembre Jelena Rozga e Jakov Jozinović accolgono il nuovo anno.",
     "Sylwester na Rivie: 30 grudnia gra Dino Merlin, a 31 grudnia nowy rok witają Jelena Rozga i Jakov Jozinović.",
     "Silvestr na Rivě: 30. prosince hraje Dino Merlin, 31. prosince vítají nový rok Jelena Rozga a Jakov Jozinović."
-   ]
-  },
-  {
-   "id": "peljesac-sanacija",
-   "d": "2026-12-08",
-   "bis": "2026-12-22",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/peljeski-most-ide-u-veliku-sanaciju-zbog-pukotina-radovi-bi-mogli-trajati-sve-do-2028-godine/",
-   "x": [
-    "Die Pelješac-Brücke wird wegen Rissen umfassend saniert. Die Arbeiten könnten bis 2028 dauern. Wer Richtung Dubrovnik fährt, sollte vorher die Verkehrslage prüfen.",
-    "The Pelješac Bridge is getting a major repair because of cracks. The work could last until 2028. If you drive towards Dubrovnik, check the traffic first.",
-    "Pelješki most ide u veliku sanaciju zbog pukotina. Radovi bi mogli trajati do 2028. Ako putujete prema Dubrovniku, provjerite stanje u prometu.",
-    "Il ponte di Sabbioncello sarà ristrutturato a fondo per delle crepe. I lavori potrebbero durare fino al 2028. Se andate verso Dubrovnik, controllate prima il traffico.",
-    "Most na Pelješac przejdzie gruntowny remont z powodu pęknięć. Prace mogą potrwać do 2028 roku. Jadąc w stronę Dubrownika, sprawdź wcześniej sytuację na drodze.",
-    "Most na Pelješac čeká kvůli prasklinám velká oprava. Práce mohou trvat až do roku 2028. Pokud jedeš směrem na Dubrovník, ověř si předem dopravní situaci."
    ]
   }
  ]
