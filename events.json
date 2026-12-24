@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T06:33",
+ "stand": "2026-12-24T06:33",
  "events": [
   {
    "id": "mestrovic-bozic-2026",
@@ -85,87 +85,6 @@
    ]
   },
   {
-   "id": "hnk-orasar-2026",
-   "cat": "theater",
-   "n": [
-    "Ballett: Der Nussknacker (Orašar)",
-    "Ballet: The Nutcracker (Orašar)",
-    "Balet: Orašar",
-    "Balletto: Lo schiaccianoci (Orašar)",
-    "Balet: Dziadek do orzechów (Orašar)",
-    "Balet: Louskáček (Orašar)"
-   ],
-   "p": "HNK Split",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-23",
-     "2026-12-23"
-    ],
-    [
-     "2027-01-05",
-     "2027-01-05"
-    ],
-    [
-     "2027-01-07",
-     "2027-01-09"
-    ]
-   ],
-   "web": "https://www.hnk-split.hr/raspored",
-   "a": {
-    "sparte": [
-     "ballett",
-     "kinder"
-    ]
-   },
-   "x": [
-    "Tschaikowskys Weihnachtsballett im Nationaltheater. Vorstellungen im Dezember und Anfang Januar, einige Termine sind schon ausverkauft. Uhrzeiten im Spielplan.",
-    "Tchaikovsky’s Christmas ballet at the National Theatre. Performances in December and early January, some dates are already sold out. Times in the schedule.",
-    "Čajkovskijev božićni balet u HNK Split. Izvedbe su u prosincu i početkom siječnja, neki termini već su rasprodani. Satnica je u rasporedu.",
-    "Il balletto natalizio di Čajkovskij al Teatro nazionale. Repliche a dicembre e inizio gennaio, alcune date sono già esaurite. Orari nel calendario.",
-    "Świąteczny balet Czajkowskiego w Teatrze Narodowym. Spektakle w grudniu i na początku stycznia, część terminów jest już wyprzedana. Godziny w repertuarze.",
-    "Čajkovského vánoční balet v Národním divadle. Představení v prosinci a na začátku ledna, některé termíny jsou už vyprodané. Časy najdeš v programu."
-   ],
-   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
-  },
-  {
-   "id": "hnk-bozicni-koncert-2026",
-   "cat": "theater",
-   "n": [
-    "Weihnachtskonzert im HNK",
-    "Christmas concert at the HNK",
-    "Božićni koncert u HNK",
-    "Concerto di Natale all’HNK",
-    "Koncert bożonarodzeniowy w HNK",
-    "Vánoční koncert v HNK"
-   ],
-   "p": "HNK Split",
-   "lat": 43.5104,
-   "lon": 16.4369,
-   "dd": [
-    [
-     "2026-12-23",
-     "2026-12-23"
-    ]
-   ],
-   "web": "https://www.hnk-split.hr/raspored",
-   "a": {
-    "sparte": [
-     "konzert"
-    ]
-   },
-   "x": [
-    "Weihnachtskonzert des Opernchors des HNK Split mit dem Chor des HNK Mostar und der Bigband der Kunstakademie UMAS.",
-    "Christmas concert by the HNK Split Opera Chorus with the HNK Mostar Chorus and the big band of the UMAS Arts Academy.",
-    "Božićni koncert Zbora Opere HNK Split, Zbora HNK Mostar i Big banda UMAS-a.",
-    "Concerto di Natale del Coro dell’Opera dell’HNK Split con il Coro dell’HNK Mostar e la big band dell’Accademia UMAS.",
-    "Koncert bożonarodzeniowy Chóru Opery HNK Split z Chórem HNK Mostar i big bandem Akademii Sztuk UMAS.",
-    "Vánoční koncert sboru opery HNK Split se sborem HNK Mostar a big bandem umělecké akademie UMAS."
-   ],
-   "at": "20:00"
-  },
-  {
    "id": "prokurative-advent-koncerti-2026",
    "cat": "events",
    "n": [
@@ -203,12 +122,12 @@
     ]
    },
    "x": [
-    "Das Konzert von Tony Cetinski am 23.12. ist abgesagt. Danach um 20 Uhr unter anderem Duško Kuliš (26.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 24.12. spielt Neno Belan schon um 12:30 Uhr.",
-    "Tony Cetinski’s concert on 23 Dec is cancelled. After that, at 8 pm, acts include Duško Kuliš (26 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). On 24 Dec Neno Belan plays at 12:30 pm.",
-    "Koncert Tonyja Cetinskog 23. 12. je otkazan. Nakon toga u 20 sati nastupaju, među ostalima, Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Na Badnjak Neno Belan nastupa već u 12:30.",
-    "Il concerto di Tony Cetinski del 23/12 è annullato. Poi alle 20 suonano tra gli altri Duško Kuliš (26/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 24/12 Neno Belan si esibisce già alle 12:30.",
-    "Koncert Tony’ego Cetinskiego 23.12 jest odwołany. Potem o 20:00 wystąpią m.in. Duško Kuliš (26.12), Sergej Ćetković (28.12) i Vatra (29.12). 24.12 Neno Belan gra już o 12:30.",
-    "Koncert Tonyho Cetinského 23. 12. je zrušen. Potom ve 20 hodin vystoupí mimo jiné Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 24. 12. hraje Neno Belan už ve 12:30."
+    "Am 24.12. spielen Neno Belan um 12:30 Uhr und die Gruppe Boss um 15 Uhr. An den anderen Tagen geht es um 20 Uhr los, unter anderem mit Duško Kuliš (26.12.), Sergej Ćetković (28.12.) und Vatra (29.12.).",
+    "On 24 Dec Neno Belan plays at 12:30 pm and the band Boss at 3 pm. On the other days concerts start at 8 pm, with acts including Duško Kuliš (26 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec).",
+    "Na Badnjak nastupaju Neno Belan u 12:30 i Grupa Boss u 15 sati. Ostalih dana koncerti počinju u 20 sati, a nastupaju, među ostalima, Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.).",
+    "Il 24/12 suonano Neno Belan alle 12:30 e il gruppo Boss alle 15. Negli altri giorni i concerti iniziano alle 20, tra gli altri con Duško Kuliš (26/12), Sergej Ćetković (28/12) e Vatra (29/12).",
+    "24.12 grają Neno Belan o 12:30 i zespół Boss o 15:00. W pozostałe dni koncerty zaczynają się o 20:00, wystąpią m.in. Duško Kuliš (26.12), Sergej Ćetković (28.12) i Vatra (29.12).",
+    "24. 12. hrají Neno Belan ve 12:30 a skupina Boss v 15 hodin. V ostatní dny začínají koncerty ve 20 hodin, vystoupí mimo jiné Duško Kuliš (26. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.)."
    ]
   },
   {
@@ -303,6 +222,51 @@
     "24/12 alle 12 festa per bambini con Jacques Houdek, 26/12 alle 11 mini disco, 27/12 alle 11 teatro per bambini. Il 31/12 dalle 12 Capodanno dei bambini, di nuovo con Jacques Houdek.",
     "24.12 o 12:00 zabawa dla dzieci z Jacques’em Houdkiem, 26.12 o 11:00 mini disco, 27.12 o 11:00 teatr dla dzieci. 31.12 od 12:00 sylwester dla dzieci, znów z Jacques’em Houdkiem.",
     "24. 12. ve 12 hodin dětská oslava s Jacquesem Houdekem, 26. 12. v 11 hodin minidisko, 27. 12. v 11 hodin dětské divadlo. 31. 12. od 12 hodin dětský Silvestr, opět s Jacquesem Houdekem."
+   ]
+  },
+  {
+   "id": "bakalar-peskarija-badnjak-2026",
+   "cat": "events",
+   "n": [
+    "Gratis Bakalar und Fritule auf der Peškarija",
+    "Free salted cod and fritters at the Peškarija",
+    "Podjela bakalara i fritula na Peškariji",
+    "Baccalà e frittelle gratis alla Peškarija",
+    "Darmowy dorsz i fritule na Peškariji",
+    "Treska a fritule zdarma na Peškariji"
+   ],
+   "p": "Split, Peškarija",
+   "q": "Peškarija Split",
+   "lat": 43.5084,
+   "lon": 16.4381,
+   "dd": [
+    [
+     "2026-12-24",
+     "2026-12-24"
+    ]
+   ],
+   "at": "11:00",
+   "web": "https://www.dalmacijadanas.hr/na-splitskoj-peskariji-dijelit-ce-se-240-kilograma-bakalara-i-2-000-fritula-ove-godine-pripremaju-ga-na-drukciji-nacin/",
+   "a": {
+    "art": [
+     "tradition",
+     "advent"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "An Heiligabend verteilt die Stadt ab 11 Uhr am Fischmarkt kostenlos Stockfischgericht und Fritule, auch an Gäste. Dazu singen der Chor Brodosplit und die Klapa Filip Dević.",
+    "On Christmas Eve from 11 am the city hands out free cod stew and fritters at the fish market, visitors included. The Brodosplit choir and klapa Filip Dević sing.",
+    "Na Badnjak od 11 sati Grad Split na Peškariji građanima i gostima besplatno dijeli bakalar i fritule. Pjevaju Gradski zbor Brodosplit i mješovita klapa Filip Dević.",
+    "La vigilia di Natale dalle 11 la città offre gratis baccalà e frittelle al mercato del pesce, anche ai visitatori. Cantano il coro Brodosplit e la klapa Filip Dević.",
+    "W Wigilię od 11:00 miasto rozdaje na targu rybnym darmowe danie z dorsza i fritule, także gościom. Śpiewają chór Brodosplit i klapa Filip Dević.",
+    "Na Štědrý den od 11 hodin rozdává město na rybím trhu zdarma pokrm z tresky a fritule, i návštěvníkům. Zpívají sbor Brodosplit a klapa Filip Dević."
    ]
   },
   {
@@ -514,6 +478,92 @@
     "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."
    ],
    "at": "20:00"
+  },
+  {
+   "id": "veli-varos-tura-2027",
+   "cat": "events",
+   "n": [
+    "Advents-Rundgang durch Veli Varoš",
+    "Advent walking tour of Veli Varoš",
+    "Adventsko razgledavanje Velog Varoša",
+    "Visita guidata d’Avvento a Veli Varoš",
+    "Adwentowy spacer po Velim Varošu",
+    "Adventní procházka čtvrtí Veli Varoš"
+   ],
+   "p": "Split, crkva sv. Frane",
+   "q": "Crkva sv. Frane Split",
+   "lat": 43.5085,
+   "lon": 16.4355,
+   "dd": [
+    [
+     "2027-01-02",
+     "2027-01-03"
+    ]
+   ],
+   "at": "11:00",
+   "web": "https://visitsplit.com/hr/8355/adventsko-razgledavanje-velog-varosa",
+   "a": {
+    "art": [
+     "advent",
+     "kultur"
+    ],
+    "kids": [
+     "ja",
+     "nein"
+    ],
+    "preis": [
+     "frei"
+    ]
+   },
+   "x": [
+    "Kostenlose Führung durch das alte Viertel Veli Varoš, etwa 2 Stunden, nur auf Kroatisch. Die Plätze sind begrenzt, du musst dich vorher per SMS oder WhatsApp anmelden.",
+    "Free guided walk through the old Veli Varoš quarter, about 2 hours, in Croatian only. Places are limited and you need to book by SMS or WhatsApp.",
+    "Besplatno vođeno razgledavanje Velog Varoša na hrvatskom jeziku, traje oko 2 sata. Broj mjesta je ograničen, a prijava SMS-om ili WhatsAppom je obavezna.",
+    "Visita guidata gratuita del vecchio quartiere di Veli Varoš, circa 2 ore, solo in croato. I posti sono limitati e bisogna prenotare via SMS o WhatsApp.",
+    "Bezpłatny spacer z przewodnikiem po starej dzielnicy Veli Varoš, około 2 godzin, tylko po chorwacku. Liczba miejsc jest ograniczona, trzeba zapisać się przez SMS lub WhatsApp.",
+    "Bezplatná komentovaná procházka starou čtvrtí Veli Varoš, asi 2 hodiny, jen v chorvatštině. Počet míst je omezený, je nutné se přihlásit přes SMS nebo WhatsApp."
+   ]
+  },
+  {
+   "id": "hnk-orasar-2026",
+   "cat": "theater",
+   "n": [
+    "Ballett: Der Nussknacker (Orašar)",
+    "Ballet: The Nutcracker (Orašar)",
+    "Balet: Orašar",
+    "Balletto: Lo schiaccianoci (Orašar)",
+    "Balet: Dziadek do orzechów (Orašar)",
+    "Balet: Louskáček (Orašar)"
+   ],
+   "p": "HNK Split",
+   "lat": 43.5104,
+   "lon": 16.4369,
+   "dd": [
+    [
+     "2027-01-05",
+     "2027-01-05"
+    ],
+    [
+     "2027-01-07",
+     "2027-01-09"
+    ]
+   ],
+   "web": "https://www.hnk-split.hr/raspored",
+   "a": {
+    "sparte": [
+     "ballett",
+     "kinder"
+    ]
+   },
+   "x": [
+    "Tschaikowskys Weihnachtsballett im Nationaltheater. Am 5., 7. und 8. Januar um 19 Uhr, am 9. Januar um 18 Uhr.",
+    "Tchaikovsky’s Christmas ballet at the National Theatre. On 5, 7 and 8 January at 7 pm, on 9 January at 6 pm.",
+    "Božićni balet Čajkovskog u HNK Split. Izvedbe su 5., 7. i 8. siječnja u 19 sati te 9. siječnja u 18 sati.",
+    "Il balletto natalizio di Čajkovskij al Teatro nazionale. Il 5, 7 e 8 gennaio alle 19, il 9 gennaio alle 18.",
+    "Świąteczny balet Czajkowskiego w Teatrze Narodowym. 5, 7 i 8 stycznia o 19:00, 9 stycznia o 18:00.",
+    "Čajkovského vánoční balet v Národním divadle. 5., 7. a 8. ledna v 19 hodin, 9. ledna v 18 hodin."
+   ],
+   "tix": "https://hnk-split.mojekarte.hr/hr/ulaznice.html"
   },
   {
    "id": "candlelight-sijecanj-2027",
@@ -1221,18 +1271,33 @@
  ],
  "news": [
   {
-   "id": "cetinski-absage-2026-12-23",
-   "d": "2026-12-22",
-   "bis": "2026-12-23",
+   "id": "a1-dugopolje-2026",
+   "d": "2026-12-21",
+   "bis": "2027-01-11",
    "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/tony-cetinski-otkazao-sutrasnji-koncert-na-splitskim-prokurativama-vjerujte-nije-mi-lako/",
+   "url": "https://www.dalmacijadanas.hr/na-ovom-izlazu-prema-splitu-necete-moci-sici-s-autoceste-sve-do-11-sijecnja/",
    "x": [
-    "Tony Cetinski hat sein Adventskonzert am 23. Dezember auf den Prokurative wegen Krankheit abgesagt.",
-    "Tony Cetinski has cancelled his Advent concert on Prokurative Square on 23 December due to illness.",
-    "Tony Cetinski zbog bolesti je otkazao adventski koncert na Prokurativama 23. prosinca.",
-    "Tony Cetinski ha annullato per malattia il concerto dell’Avvento del 23 dicembre sulle Prokurative.",
-    "Tony Cetinski z powodu choroby odwołał koncert adwentowy 23 grudnia na Prokurative.",
-    "Tony Cetinski zrušil kvůli nemoci adventní koncert 23. prosince na Prokurative."
+    "Autobahn A1: Bis 11. Januar kannst du aus Richtung Dubrovnik nicht an der Ausfahrt Split (Dugopolje) abfahren. Die Umleitung führt über Bisko. Richtung Dubrovnik musst du in Dugopolje kurz ab- und wieder auffahren.",
+    "A1 motorway: until 11 January you cannot leave at the Split (Dugopolje) exit when coming from Dubrovnik. The diversion runs via Bisko. Towards Dubrovnik you have to leave and rejoin the motorway at Dugopolje.",
+    "Autocesta A1: do 11. siječnja iz smjera Dubrovnika nije moguć izlaz na čvoru Split (Dugopolje). Obilazak vodi preko čvora Bisko. U smjeru Dubrovnika morate u Dugopolju sići s autoceste i ponovno se uključiti.",
+    "Autostrada A1: fino all’11 gennaio chi arriva da Dubrovnik non può uscire a Split (Dugopolje). La deviazione passa per Bisko. Verso Dubrovnik bisogna uscire a Dugopolje e rientrare in autostrada.",
+    "Autostrada A1: do 11 stycznia, jadąc od strony Dubrownika, nie zjedziesz na węźle Split (Dugopolje). Objazd prowadzi przez Bisko. W stronę Dubrownika trzeba w Dugopolju zjechać i ponownie wjechać na autostradę.",
+    "Dálnice A1: do 11. ledna nelze ve směru od Dubrovníku sjet na sjezdu Split (Dugopolje). Objížďka vede přes Bisko. Směrem na Dubrovník musíš v Dugopolji z dálnice sjet a znovu na ni najet."
+   ]
+  },
+  {
+   "id": "geschaefte-weihnachten-2026",
+   "d": "2026-12-23",
+   "bis": "2026-12-26",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/stizu-dva-neradna-dana-zaredom-provjerite-do-kada-na-badnjak-rade-trgovine-i-shopping-centri/",
+   "x": [
+    "Supermärkte schließen an Heiligabend früher, Lidl meist um 14 Uhr, Konzum spätestens um 17 Uhr. Die Mall of Split hat von 9 bis 15 Uhr geöffnet. Am 25. und 26. Dezember sind Geschäfte zu, Ausnahmen gibt es etwa an Tankstellen und Bahnhöfen.",
+    "Supermarkets close early on Christmas Eve, Lidl mostly at 2 pm, Konzum by 5 pm at the latest. Mall of Split is open from 9 am to 3 pm. Shops are closed on 25 and 26 December, with exceptions such as petrol stations and railway or bus stations.",
+    "Trgovine na Badnjak rade kraće, Lidl uglavnom do 14, a Konzum najkasnije do 17 sati. Mall of Split otvoren je od 9 do 15 sati. Trgovine su 25. i 26. prosinca zatvorene, uz iznimke poput benzinskih postaja i kolodvora.",
+    "La vigilia di Natale i supermercati chiudono prima, Lidl per lo più alle 14, Konzum al massimo alle 17. Il Mall of Split è aperto dalle 9 alle 15. Il 25 e 26 dicembre i negozi sono chiusi, con eccezioni come distributori di benzina e stazioni.",
+    "W Wigilię supermarkety zamykają wcześniej, Lidl przeważnie o 14:00, Konzum najpóźniej o 17:00. Mall of Split jest czynny od 9:00 do 15:00. 25 i 26 grudnia sklepy są zamknięte, z wyjątkami, np. na stacjach benzynowych i dworcach.",
+    "Na Štědrý den zavírají supermarkety dříve, Lidl většinou ve 14 hodin, Konzum nejpozději v 17 hodin. Mall of Split má otevřeno od 9 do 15 hodin. 25. a 26. prosince jsou obchody zavřené, výjimkou jsou třeba čerpací stanice a nádraží."
    ]
   },
   {
@@ -1252,17 +1317,17 @@
   },
   {
    "id": "touristinfo-heiligabend-2026",
-   "d": "2026-12-23",
-   "bis": "2026-12-24",
+   "d": "2026-12-24",
+   "bis": "2026-12-27",
    "src": "Visit Split",
-   "url": "https://visitsplit.com/en/8412/tourist-information-centres-christmas-eve-opening-hours",
+   "url": "https://visitsplit.com/en/8412/tourist-information-centres-christmas-holiday-opening-hours",
    "x": [
-    "Die Touristeninformationen in Split haben an Heiligabend, 24. Dezember, nur von 9 bis 14 Uhr geöffnet.",
-    "The tourist information centres in Split are open only from 9 am to 2 pm on Christmas Eve, 24 December.",
-    "Turistički informativni centri u Splitu na Badnjak, 24. prosinca, rade samo od 9 do 14 sati.",
-    "Gli uffici di informazione turistica di Spalato la vigilia di Natale, 24 dicembre, sono aperti solo dalle 9 alle 14.",
-    "Punkty informacji turystycznej w Splicie są w Wigilię, 24 grudnia, otwarte tylko od 9:00 do 14:00.",
-    "Turistická informační centra ve Splitu mají na Štědrý den, 24. prosince, otevřeno jen od 9 do 14 hodin."
+    "Die Touristeninformationen in Split haben am 24. und 26. Dezember von 9 bis 14 Uhr geöffnet. Am 25. und 27. Dezember bleiben sie geschlossen.",
+    "The tourist information centres in Split are open from 9 am to 2 pm on 24 and 26 December. They are closed on 25 and 27 December.",
+    "Turistički informativni centri u Splitu 24. i 26. prosinca rade od 9 do 14 sati. Zatvoreni su 25. i 27. prosinca.",
+    "Gli uffici di informazione turistica di Spalato sono aperti il 24 e 26 dicembre dalle 9 alle 14. Il 25 e 27 dicembre restano chiusi.",
+    "Punkty informacji turystycznej w Splicie są otwarte 24 i 26 grudnia od 9:00 do 14:00. 25 i 27 grudnia są zamknięte.",
+    "Turistická informační centra ve Splitu mají 24. a 26. prosince otevřeno od 9 do 14 hodin. 25. a 27. prosince jsou zavřená."
    ]
   },
   {
@@ -1272,27 +1337,12 @@
    "src": "Dalmacija Danas",
    "url": "https://www.dalmacijadanas.hr/donosimo-detaljnu-prognozu-za-badnjak-bozic-i-dane-nakon/",
    "x": [
-    "Ab Mittwochabend frischt die Bora auf. Heiligabend und Weihnachten werden laut Vorhersage überwiegend sonnig und trocken, aber kühler, 9 bis 16 Grad. Bis 27. Dezember bleibt es meist trocken.",
-    "Bura picks up from Wednesday evening. Christmas Eve and Christmas Day are forecast mostly sunny and dry but cooler, 9 to 16 °C. It should stay mostly dry until 27 December.",
-    "Od srijede navečer jača bura. Badnjak i Božić prema prognozi bit će uglavnom sunčani i suhi, ali hladniji, od 9 do 16 °C. Do 27. prosinca uglavnom bez oborina.",
-    "Da mercoledì sera rinforza la bora. La vigilia e il giorno di Natale saranno per lo più soleggiati e asciutti ma più freschi, da 9 a 16 °C. Fino al 27 dicembre tempo per lo più asciutto.",
-    "Od środy wieczorem wzmaga się bura. Wigilia i Boże Narodzenie mają być przeważnie słoneczne i suche, ale chłodniejsze, od 9 do 16 °C. Do 27 grudnia raczej bez opadów.",
-    "Od středy večer zesílí bura. Štědrý den a Vánoce mají být převážně slunečné a suché, ale chladnější, 9 až 16 °C. Do 27. prosince by mělo být většinou sucho."
-   ]
-  },
-  {
-   "id": "faehren-sturm-2026-12-19",
-   "d": "2026-12-19",
-   "bis": "2026-12-23",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/problemi-u-pomorskom-prometu-diljem-jadrana-hak-upozorava-i-na-opasnost-od-odrona-na-jadranskoj-magistrali/",
-   "x": [
-    "Wegen des Sturms fielen am 19. Dezember Katamarane aus, darunter Split–Hvar–Korčula und Split–Hvar–Vela Luka–Ubli. Der HAK warnt vor Steinschlag auf der Küstenstraße D8. Prüf vor der Fahrt den aktuellen Fahrplan.",
-    "Because of the storm, catamarans were cancelled on 19 December, including Split–Hvar–Korčula and Split–Hvar–Vela Luka–Ubli. HAK warns of rockfall on the D8 coastal road. Check the current timetable before you travel.",
-    "Zbog nevremena 19. prosinca nisu plovili katamarani, među njima Split–Hvar–Korčula i Split–Hvar–Vela Luka–Ubli. HAK upozorava na odrone na Jadranskoj magistrali (D8). Prije puta provjerite aktualni red plovidbe.",
-    "A causa della tempesta il 19 dicembre sono stati cancellati dei catamarani, tra cui Spalato–Hvar–Korčula e Spalato–Hvar–Vela Luka–Ubli. L’HAK avverte del rischio di frane sulla litoranea D8. Controllate l’orario prima di partire.",
-    "Z powodu sztormu 19 grudnia odwołano katamarany, m.in. Split–Hvar–Korčula i Split–Hvar–Vela Luka–Ubli. HAK ostrzega przed spadającymi kamieniami na drodze nadmorskiej D8. Przed podróżą sprawdź aktualny rozkład.",
-    "Kvůli bouři 19. prosince nejely katamarány, mimo jiné Split–Hvar–Korčula a Split–Hvar–Vela Luka–Ubli. HAK varuje před padajícím kamením na pobřežní silnici D8. Před cestou si ověř aktuální jízdní řád."
+    "Heiligabend und Weihnachten werden laut Vorhersage überwiegend sonnig und trocken, aber kühler, 9 bis 16 Grad. Bis 27. Dezember bleibt es meist trocken.",
+    "Christmas Eve and Christmas Day are forecast mostly sunny and dry but cooler, 9 to 16 °C. It should stay mostly dry until 27 December.",
+    "Badnjak i Božić prema prognozi bit će uglavnom sunčani i suhi, ali hladniji, od 9 do 16 °C. Do 27. prosinca uglavnom bez oborina.",
+    "La vigilia e il giorno di Natale saranno per lo più soleggiati e asciutti ma più freschi, da 9 a 16 °C. Fino al 27 dicembre tempo per lo più asciutto.",
+    "Wigilia i Boże Narodzenie mają być przeważnie słoneczne i suche, ale chłodniejsze, od 9 do 16 °C. Do 27 grudnia raczej bez opadów.",
+    "Štědrý den a Vánoce mají být převážně slunečné a suché, ale chladnější, 9 až 16 °C. Do 27. prosince by mělo být většinou sucho."
    ]
   },
   {
