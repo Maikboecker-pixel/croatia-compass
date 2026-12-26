@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T06:36",
+ "stand": "2026-12-26T06:33",
  "events": [
   {
    "id": "mestrovic-bozic-2026",
@@ -101,7 +101,7 @@
    "lon": 16.4366,
    "dd": [
     [
-     "2026-12-25",
+     "2026-12-26",
      "2026-12-29"
     ],
     [
@@ -122,52 +122,12 @@
     ]
    },
    "x": [
-    "Jeden Abend um 20 Uhr Live-Musik, unter anderem mit Ružica Čović (25.12.), Duško Kuliš (26.12.), Teo Grčić (27.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 1.1. singt Marino Jakobić.",
-    "Live music every evening at 8 pm, with acts including Ružica Čović (25 Dec), Duško Kuliš (26 Dec), Teo Grčić (27 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). Marino Jakobić sings on 1 Jan.",
-    "Svake večeri u 20 sati glazba uživo, a nastupaju, među ostalima, Ružica Čović (25. 12.), Duško Kuliš (26. 12.), Teo Grčić (27. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Marino Jakobić pjeva 1. 1.",
-    "Ogni sera alle 20 musica dal vivo, tra gli altri con Ružica Čović (25/12), Duško Kuliš (26/12), Teo Grčić (27/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 1/1 canta Marino Jakobić.",
-    "Każdego wieczoru o 20:00 muzyka na żywo, wystąpią m.in. Ružica Čović (25.12), Duško Kuliš (26.12), Teo Grčić (27.12), Sergej Ćetković (28.12) i Vatra (29.12). 1.01 śpiewa Marino Jakobić.",
-    "Každý večer ve 20 hodin živá hudba, vystoupí mimo jiné Ružica Čović (25. 12.), Duško Kuliš (26. 12.), Teo Grčić (27. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 1. 1. zpívá Marino Jakobić."
-   ]
-  },
-  {
-   "id": "porat-tbf-bozic-2026",
-   "cat": "events",
-   "n": [
-    "TBF im Porat Club",
-    "TBF at Porat Club",
-    "TBF u Porat Clubu",
-    "TBF al Porat Club",
-    "TBF w Porat Club",
-    "TBF v Porat Clubu"
-   ],
-   "p": "Split, Porat Club",
-   "q": "Porat Club Split Put Stinica 5",
-   "lat": 43.5186,
-   "lon": 16.4262,
-   "dd": [
-    [
-     "2026-12-25",
-     "2026-12-25"
-    ]
-   ],
-   "at": "22:00",
-   "web": "https://visitsplit.com/en/8291/porat-club-split-concerts-in-december",
-   "a": {
-    "art": [
-     "musik"
-    ],
-    "kids": [
-     "nein"
-    ]
-   },
-   "x": [
-    "Die Splitter Band TBF (The Beat Fleet) spielt am ersten Weihnachtstag im Porat Club. Beginn um 22 Uhr, Tickets über Entrio.",
-    "Split band TBF (The Beat Fleet) plays Porat Club on Christmas Day. Starts at 10 pm, tickets via Entrio.",
-    "Splitski bend TBF (The Beat Fleet) na Božić svira u Porat Clubu. Početak je u 22 sata, ulaznice na Entriju.",
-    "La band spalatina TBF (The Beat Fleet) suona al Porat Club il giorno di Natale. Inizio alle 22, biglietti su Entrio.",
-    "Zespół TBF (The Beat Fleet) ze Splitu gra w Boże Narodzenie w Porat Club. Początek o 22:00, bilety przez Entrio.",
-    "Splitská kapela TBF (The Beat Fleet) hraje 25. prosince v Porat Clubu. Začátek ve 22 hodin, vstupenky přes Entrio."
+    "Jeden Abend um 20 Uhr Live-Musik, unter anderem mit Duško Kuliš (26.12.), Teo Grčić (27.12.), Sergej Ćetković (28.12.) und Vatra (29.12.). Am 1.1. singt Marino Jakobić.",
+    "Live music every evening at 8 pm, with acts including Duško Kuliš (26 Dec), Teo Grčić (27 Dec), Sergej Ćetković (28 Dec) and Vatra (29 Dec). Marino Jakobić sings on 1 Jan.",
+    "Svake večeri u 20 sati glazba uživo, a nastupaju, među ostalima, Duško Kuliš (26. 12.), Teo Grčić (27. 12.), Sergej Ćetković (28. 12.) i Vatra (29. 12.). Marino Jakobić pjeva 1. 1.",
+    "Ogni sera alle 20 musica dal vivo, tra gli altri con Duško Kuliš (26/12), Teo Grčić (27/12), Sergej Ćetković (28/12) e Vatra (29/12). Il 1/1 canta Marino Jakobić.",
+    "Każdego wieczoru o 20:00 muzyka na żywo, wystąpią m.in. Duško Kuliš (26.12), Teo Grčić (27.12), Sergej Ćetković (28.12) i Vatra (29.12). 1.01 śpiewa Marino Jakobić.",
+    "Každý večer ve 20 hodin živá hudba, vystoupí mimo jiné Duško Kuliš (26. 12.), Teo Grčić (27. 12.), Sergej Ćetković (28. 12.) a Vatra (29. 12.). 1. 1. zpívá Marino Jakobić."
    ]
   },
   {
@@ -187,7 +147,7 @@
    "lon": 16.5262,
    "dd": [
     [
-     "2026-12-25",
+     "2026-12-26",
      "2026-12-27"
     ],
     [
@@ -207,12 +167,12 @@
     ]
    },
    "x": [
-    "Live-Musik im Küstenort Stobreč, meist um 20 Uhr: Josip Ivančić (25.12.), Johnny Gitara (26.12.), Cortez Band (27.12.), Medak (29.12.) und Magazin (30.12.). An Silvester spielt ab 17:27 Uhr das Trio Gušt.",
-    "Live music in the seaside village of Stobreč, mostly at 8 pm: Josip Ivančić (25 Dec), Johnny Gitara (26 Dec), Cortez Band (27 Dec), Medak (29 Dec) and Magazin (30 Dec). On New Year’s Eve Trio Gušt plays from 5:27 pm.",
-    "Glazba uživo u Stobreču, uglavnom u 20 sati: Josip Ivančić (25. 12.), Johnny Gitara (26. 12.), Cortez Band (27. 12.), Medak (29. 12.) i Magazin (30. 12.). Na Staru godinu od 17:27 svira Trio Gušt.",
-    "Musica dal vivo nella località costiera di Stobreč, per lo più alle 20: Josip Ivančić (25/12), Johnny Gitara (26/12), Cortez Band (27/12), Medak (29/12) e Magazin (30/12). Il 31 dicembre dalle 17:27 suona il Trio Gušt.",
-    "Muzyka na żywo w nadmorskiej miejscowości Stobreč, przeważnie o 20:00: Josip Ivančić (25.12), Johnny Gitara (26.12), Cortez Band (27.12), Medak (29.12) i Magazin (30.12). W sylwestra od 17:27 gra Trio Gušt.",
-    "Živá hudba v přímořské obci Stobreč, většinou ve 20 hodin: Josip Ivančić (25. 12.), Johnny Gitara (26. 12.), Cortez Band (27. 12.), Medak (29. 12.) a Magazin (30. 12.). Na Silvestra od 17:27 hraje Trio Gušt."
+    "Live-Musik im Küstenort Stobreč, meist um 20 Uhr: Johnny Gitara (26.12.), Cortez Band (27.12.), Medak (29.12.) und Magazin (30.12.). An Silvester spielt ab 17:27 Uhr das Trio Gušt.",
+    "Live music in the seaside village of Stobreč, mostly at 8 pm: Johnny Gitara (26 Dec), Cortez Band (27 Dec), Medak (29 Dec) and Magazin (30 Dec). On New Year’s Eve Trio Gušt plays from 5:27 pm.",
+    "Glazba uživo u Stobreču, uglavnom u 20 sati: Johnny Gitara (26. 12.), Cortez Band (27. 12.), Medak (29. 12.) i Magazin (30. 12.). Na Staru godinu od 17:27 svira Trio Gušt.",
+    "Musica dal vivo nella località costiera di Stobreč, per lo più alle 20: Johnny Gitara (26/12), Cortez Band (27/12), Medak (29/12) e Magazin (30/12). Il 31 dicembre dalle 17:27 suona il Trio Gušt.",
+    "Muzyka na żywo w nadmorskiej miejscowości Stobreč, przeważnie o 20:00: Johnny Gitara (26.12), Cortez Band (27.12), Medak (29.12) i Magazin (30.12). W sylwestra od 17:27 gra Trio Gušt.",
+    "Živá hudba v přímořské obci Stobreč, většinou ve 20 hodin: Johnny Gitara (26. 12.), Cortez Band (27. 12.), Medak (29. 12.) a Magazin (30. 12.). Na Silvestra od 17:27 hraje Trio Gušt."
    ]
   },
   {
@@ -232,7 +192,7 @@
    "lon": 16.365,
    "dd": [
     [
-     "2026-12-25",
+     "2026-12-26",
      "2026-12-27"
     ],
     [
@@ -252,12 +212,12 @@
     ]
    },
    "x": [
-    "Konzerte im Novi park: Grupa Viva (25.12.), Mejaši (26.12.), Josip Ivančić (27.12.), Siniša Vuco (Silvester), Željko Bebek (1.1.) und Tomislav Bralić mit Klapa Intrade (2.1.).",
-    "Concerts in Novi park: Grupa Viva (25 Dec), Mejaši (26 Dec), Josip Ivančić (27 Dec), Siniša Vuco (New Year’s Eve), Željko Bebek (1 Jan) and Tomislav Bralić with Klapa Intrade (2 Jan).",
-    "Koncerti u Novom parku: Grupa Viva (25. 12.), Mejaši (26. 12.), Josip Ivančić (27. 12.), Siniša Vuco (doček Nove godine), Željko Bebek (1. 1.) te Tomislav Bralić i Klapa Intrade (2. 1.).",
-    "Concerti nel Novi park: Grupa Viva (25/12), Mejaši (26/12), Josip Ivančić (27/12), Siniša Vuco (Capodanno, 31/12), Željko Bebek (1/1) e Tomislav Bralić con la Klapa Intrade (2/1).",
-    "Koncerty w parku Novi park: Grupa Viva (25.12), Mejaši (26.12), Josip Ivančić (27.12), Siniša Vuco (sylwester), Željko Bebek (1.01) oraz Tomislav Bralić i Klapa Intrade (2.01).",
-    "Koncerty v parku Novi park: Grupa Viva (25. 12.), Mejaši (26. 12.), Josip Ivančić (27. 12.), Siniša Vuco (Silvestr), Željko Bebek (1. 1.) a Tomislav Bralić s Klapou Intrade (2. 1.)."
+    "Konzerte im Novi park: Mejaši (26.12.), Josip Ivančić (27.12.), Siniša Vuco (Silvester), Željko Bebek (1.1.) und Tomislav Bralić mit Klapa Intrade (2.1.).",
+    "Concerts in Novi park: Mejaši (26 Dec), Josip Ivančić (27 Dec), Siniša Vuco (New Year’s Eve), Željko Bebek (1 Jan) and Tomislav Bralić with Klapa Intrade (2 Jan).",
+    "Koncerti u Novom parku: Mejaši (26. 12.), Josip Ivančić (27. 12.), Siniša Vuco (doček Nove godine), Željko Bebek (1. 1.) te Tomislav Bralić i Klapa Intrade (2. 1.).",
+    "Concerti nel Novi park: Mejaši (26/12), Josip Ivančić (27/12), Siniša Vuco (Capodanno, 31/12), Željko Bebek (1/1) e Tomislav Bralić con la Klapa Intrade (2/1).",
+    "Koncerty w parku Novi park: Mejaši (26.12), Josip Ivančić (27.12), Siniša Vuco (sylwester), Željko Bebek (1.01) oraz Tomislav Bralić i Klapa Intrade (2.01).",
+    "Koncerty v parku Novi park: Mejaši (26. 12.), Josip Ivančić (27. 12.), Siniša Vuco (Silvestr), Željko Bebek (1. 1.) a Tomislav Bralić s Klapou Intrade (2. 1.)."
    ]
   },
   {
@@ -301,6 +261,50 @@
     "26/12 alle 11 mini disco, 27/12 alle 11 teatro per bambini. Il 31/12 dalle 12 Capodanno dei bambini con Jacques Houdek.",
     "26.12 o 11:00 mini disco, 27.12 o 11:00 teatr dla dzieci. 31.12 od 12:00 sylwester dla dzieci z Jacques’em Houdkiem.",
     "26. 12. v 11 hodin minidisko, 27. 12. v 11 hodin dětské divadlo. 31. 12. od 12 hodin dětský Silvestr s Jacquesem Houdekem."
+   ]
+  },
+  {
+   "id": "djecji-advent-stobrec-2026",
+   "cat": "events",
+   "n": [
+    "Kinder-Advent in Stobreč",
+    "Children’s Advent in Stobreč",
+    "Dječji advent u Stobreču",
+    "Avvento dei bambini a Stobreč",
+    "Adwent dla dzieci w Stobreču",
+    "Dětský advent ve Stobreči"
+   ],
+   "p": "Stobreč",
+   "q": "Stobreč",
+   "lat": 43.5036,
+   "lon": 16.5262,
+   "dd": [
+    [
+     "2026-12-27",
+     "2026-12-29"
+    ],
+    [
+     "2027-01-02",
+     "2027-01-02"
+    ]
+   ],
+   "at": "11:00",
+   "web": "https://visitsplit.com/en/7000/childrens-advent",
+   "a": {
+    "art": [
+     "advent"
+    ],
+    "kids": [
+     "ja"
+    ]
+   },
+   "x": [
+    "Weihnachtliche Kindershows der Gruppe Goranga, jeweils um 11 Uhr: am 27., 28. und 29. Dezember und am 2. Januar. Jeden Tag läuft ein anderes Stück.",
+    "Christmas shows for children by the group Goranga, each at 11 am: on 27, 28 and 29 December and on 2 January. There is a different show each day.",
+    "Božićne predstave za djecu skupine Goranga, uvijek u 11 sati: 27., 28. i 29. prosinca te 2. siječnja. Svaki dan na programu je druga predstava.",
+    "Spettacoli natalizi per bambini del gruppo Goranga, sempre alle 11: il 27, 28 e 29 dicembre e il 2 gennaio. Ogni giorno va in scena uno spettacolo diverso.",
+    "Świąteczne przedstawienia dla dzieci grupy Goranga, zawsze o 11:00: 27, 28 i 29 grudnia oraz 2 stycznia. Każdego dnia inny spektakl.",
+    "Vánoční představení pro děti od skupiny Goranga, vždy v 11 hodin: 27., 28. a 29. prosince a 2. ledna. Každý den se hraje jiné představení."
    ]
   },
   {
@@ -1403,12 +1407,27 @@
    "src": "Dalmacija Danas",
    "url": "https://www.dalmacijadanas.hr/dhmz-izdao-upozorenja-za-bozic-evo-sto-nas-ceka-u-dalmaciji-tijekom-blagdana/",
    "x": [
-    "Gelbe Windwarnung für Teile der Küste, auch in der Region Split: Am 25. Dezember frischt starke Bura auf, örtlich mit Sturmböen. Auch am 26. gelten Warnungen, der Wind lässt aber nach. Fähren und Katamarane können ausfallen, prüf vor der Fahrt die aktuellen Infos.",
-    "Yellow wind warning for parts of the coast, including the Split region: strong bura picks up on 25 December, with stormy gusts in places. Warnings also apply on the 26th, though the wind eases. Ferries and catamarans may be disrupted, so check the latest information before you travel.",
-    "Žuto upozorenje zbog vjetra za dijelove obale, i na splitskom području: 25. prosinca jača bura, mjestimice s olujnim udarima. Upozorenja vrijede i 26. prosinca, ali vjetar slabi. Mogući su poremećaji u prometu trajekata i katamarana, prije puta provjeri aktualne obavijesti.",
-    "Allerta gialla per vento su parti della costa, anche nella zona di Spalato: il 25 dicembre si rinforza la bora, a tratti con raffiche di burrasca. Allerta anche il 26, ma il vento cala. Traghetti e catamarani possono subire disagi, controlla le informazioni aggiornate prima di partire.",
-    "Żółte ostrzeżenie przed wiatrem dla części wybrzeża, także w regionie Splitu: 25 grudnia wzmaga się silna bora, miejscami z wichurą w porywach. Ostrzeżenia obowiązują też 26 grudnia, ale wiatr słabnie. Możliwe zakłócenia w kursowaniu promów i katamaranów, przed podróżą sprawdź aktualne informacje.",
-    "Žlutá výstraha před větrem pro části pobřeží, i na Splitsku: 25. prosince zesílí bóra, místy s bouřlivými nárazy. Výstrahy platí i 26. prosince, vítr ale slábne. Trajekty a katamarány mohou mít výpadky, před cestou si ověř aktuální informace."
+    "Bura an der Küste: Am 26. Dezember gelten noch Windwarnungen für Teile der Küste, auch in der Region Split. Örtlich sind Sturmböen möglich, der Wind lässt aber nach. Fähren und Katamarane können ausfallen, prüf vor der Fahrt die aktuellen Infos.",
+    "Bura on the coast: wind warnings still apply on 26 December for parts of the coast, including the Split region. Stormy gusts are possible in places, but the wind is easing. Ferries and catamarans may be disrupted, so check the latest information before you travel.",
+    "Bura na obali: 26. prosinca još vrijede upozorenja zbog vjetra za dijelove obale, i na splitskom području. Mjestimice su mogući olujni udari, ali vjetar slabi. Mogući su poremećaji u prometu trajekata i katamarana, prije puta provjeri aktualne obavijesti.",
+    "Bora sulla costa: il 26 dicembre restano in vigore allerte per vento su parti della costa, anche nella zona di Spalato. A tratti sono possibili raffiche di burrasca, ma il vento cala. Traghetti e catamarani possono subire disagi, controlla le informazioni aggiornate prima di partire.",
+    "Bora na wybrzeżu: 26 grudnia nadal obowiązują ostrzeżenia przed wiatrem dla części wybrzeża, także w regionie Splitu. Miejscami możliwe są wichury w porywach, ale wiatr słabnie. Możliwe zakłócenia w kursowaniu promów i katamaranów, przed podróżą sprawdź aktualne informacje.",
+    "Bóra na pobřeží: 26. prosince ještě platí výstrahy před větrem pro části pobřeží, i na Splitsku. Místy jsou možné bouřlivé nárazy, vítr ale slábne. Trajekty a katamarány mohou mít výpadky, před cestou si ověř aktuální informace."
+   ]
+  },
+  {
+   "id": "wetter-silvester-2026",
+   "d": "2026-12-25",
+   "bis": "2026-12-31",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/najgori-moguci-scenarij-na-vidiku-za-doceke-na-otvorenom-cjelodnevna-kisa-i-olujni-udari-juga-sve-izgledniji-na-staru-godinu/",
+   "x": [
+    "Wetter an Silvester: Die Prognose vom 25. Dezember erwartet für den 31. Dezember in Dalmatien Regen, örtlich kräftig, und Südwind (Jugo) mit möglichen Sturmböen. Bis dahin bleibt es meist stabil. Wenn du draußen feiern willst, prüf kurz vorher Wetter und Programm.",
+    "New Year’s Eve weather: the forecast from 25 December expects rain in Dalmatia on 31 December, heavy in places, and a southerly wind (jugo) with possible stormy gusts. Until then it stays mostly settled. If you plan to celebrate outdoors, check the weather and programme shortly before.",
+    "Vrijeme na Staru godinu: prema prognozi od 25. prosinca, 31. prosinca u Dalmaciji se očekuje kiša, mjestimice obilna, i jugo s mogućim olujnim udarima. Do tada će vrijeme biti uglavnom stabilno. Ako slaviš na otvorenom, neposredno prije provjeri prognozu i program.",
+    "Meteo di San Silvestro: secondo le previsioni del 25 dicembre, il 31 dicembre in Dalmazia sono attese piogge, a tratti intense, e scirocco (jugo) con possibili raffiche di burrasca. Fino ad allora il tempo resta per lo più stabile. Se festeggi all’aperto, controlla poco prima meteo e programma.",
+    "Pogoda w sylwestra: według prognozy z 25 grudnia 31 grudnia w Dalmacji spodziewany jest deszcz, miejscami obfity, i południowy wiatr (jugo) z możliwymi wichurami w porywach. Do tego czasu pogoda będzie przeważnie stabilna. Jeśli świętujesz na zewnątrz, tuż przed sprawdź pogodę i program.",
+    "Počasí na Silvestra: podle předpovědi z 25. prosince se 31. prosince v Dalmácii čeká déšť, místy vydatný, a jižní vítr (jugo) s možnými bouřlivými nárazy. Do té doby bude převážně stabilní počasí. Pokud slavíš venku, krátce předtím si ověř počasí a program."
    ]
   },
   {
@@ -1499,21 +1518,6 @@
     "L’Avvento a Spalato dura dal 27 novembre al 6 gennaio. Bancarelle e palchi sulla Riva, alle Prokurative, sulla Pjaca e in via Marmontova.",
     "Adwent w Splicie trwa od 27 listopada do 6 stycznia. Stoiska i sceny są na Rivie, Prokurative, Pjacy i ulicy Marmontova.",
     "Advent ve Splitu trvá od 27. listopadu do 6. ledna. Stánky a pódia jsou na Rivě, Prokurative, Pjace a v ulici Marmontova."
-   ]
-  },
-  {
-   "id": "riva-silvester-2026",
-   "d": "2026-12-08",
-   "bis": "2026-12-31",
-   "src": "karlobag.eu",
-   "url": "https://karlobag.eu/en/music/split-s-new-year-2027-concerts-jelena-rozga-and-jakov-jozinovic-on-the-riva-dino-58ena/",
-   "x": [
-    "Silvester auf der Riva: Am 30.12. spielt Dino Merlin, am 31.12. feiern Jelena Rozga und Jakov Jozinović mit dem Publikum ins neue Jahr.",
-    "New Year on the Riva: Dino Merlin plays on 30 December, and Jelena Rozga and Jakov Jozinović see in the new year on 31 December.",
-    "Doček na Rivi: 30. prosinca nastupa Dino Merlin, a 31. prosinca Novu godinu dočekuju Jelena Rozga i Jakov Jozinović.",
-    "Capodanno sulla Riva: il 30 dicembre suona Dino Merlin, il 31 dicembre Jelena Rozga e Jakov Jozinović accolgono il nuovo anno.",
-    "Sylwester na Rivie: 30 grudnia gra Dino Merlin, a 31 grudnia nowy rok witają Jelena Rozga i Jakov Jozinović.",
-    "Silvestr na Rivě: 30. prosince hraje Dino Merlin, 31. prosince vítají nový rok Jelena Rozga a Jakov Jozinović."
    ]
   }
  ]
