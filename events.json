@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T06:34",
+ "stand": "2026-12-30T06:35",
  "events": [
   {
    "id": "mestrovic-bozic-2026",
@@ -76,12 +76,12 @@
     ]
    },
    "x": [
-    "Im Advent gibt es im Strossmayer-Park (Đardin) wieder eine Eislaufbahn. Die Saison endet am 7. Januar um 19 Uhr mit einer Abschlussfeier.",
-    "During Advent there is an ice rink again in Strossmayer Park (Đardin). The season ends on 7 January with a closing event at 7 pm.",
-    "Tijekom Adventa u Strossmayerovu parku (Đardin) ponovno radi klizalište. Sezona klizanja završava 7. siječnja u 19 sati zatvaranjem.",
-    "Durante l’Avvento nel parco Strossmayer (Đardin) torna la pista di pattinaggio. La stagione si chiude il 7 gennaio alle 19 con una festa finale.",
-    "W okresie adwentu w parku Strossmayera (Đardin) znów działa lodowisko. Sezon kończy się 7 stycznia o 19:00 imprezą zamykającą.",
-    "V adventu je ve Strossmayerově parku (Đardin) opět kluziště. Sezóna končí 7. ledna v 19 hodin závěrečnou akcí."
+    "Im Advent gibt es im Strossmayer-Park (Đardin) wieder eine Eislaufbahn. Die Saison endet am 7. Januar um 19 Uhr mit einer Abschlussfeier. An Silvester gibt es um 11 Uhr eine Neujahrsfeier für Kinder.",
+    "During Advent there is an ice rink again in Strossmayer Park (Đardin). The season ends on 7 January with a closing event at 7 pm. On 31 December there is a children’s New Year party at 11 am.",
+    "Tijekom Adventa u Strossmayerovu parku (Đardin) ponovno radi klizalište. Sezona klizanja završava 7. siječnja u 19 sati zatvaranjem. Na Staru godinu u 11 sati održava se dječji doček Nove godine.",
+    "Durante l’Avvento nel parco Strossmayer (Đardin) torna la pista di pattinaggio. La stagione si chiude il 7 gennaio alle 19 con una festa finale. Il 31 dicembre alle 11 c’è la festa di Capodanno per i bambini.",
+    "W okresie adwentu w parku Strossmayera (Đardin) znów działa lodowisko. Sezon kończy się 7 stycznia o 19:00 imprezą zamykającą. 31 grudnia o 11:00 odbędzie się noworoczna zabawa dla dzieci.",
+    "V adventu je ve Strossmayerově parku (Đardin) opět kluziště. Sezóna končí 7. ledna v 19 hodin závěrečnou akcí. 31. prosince v 11 hodin se koná novoroční oslava pro děti."
    ]
   },
   {
@@ -101,10 +101,6 @@
    "lon": 16.4366,
    "dd": [
     [
-     "2026-12-29",
-     "2026-12-29"
-    ],
-    [
      "2027-01-01",
      "2027-01-02"
     ]
@@ -122,12 +118,12 @@
     ]
    },
    "x": [
-    "Musik um 20 Uhr: am 29.12. spielt die Rockband Vatra, am 1.1. singt Marino Jakobić. Am 2.1. legt DJ Black Shark auf.",
-    "Music at 8 pm: rock band Vatra plays on 29 Dec, Marino Jakobić sings on 1 Jan. DJ Black Shark is on the decks on 2 Jan.",
-    "Glazba u 20 sati: 29. 12. svira rock-sastav Vatra, a 1. 1. pjeva Marino Jakobić. 2. 1. nastupa DJ Black Shark.",
-    "Musica alle 20: il 29/12 suona il gruppo rock Vatra, l’1/1 canta Marino Jakobić. Il 2/1 c’è DJ Black Shark.",
-    "Muzyka o 20:00: 29.12 gra zespół rockowy Vatra, 1.01 śpiewa Marino Jakobić. 2.01 gra DJ Black Shark.",
-    "Hudba ve 20 hodin: 29. 12. hraje rocková kapela Vatra, 1. 1. zpívá Marino Jakobić. 2. 1. hraje DJ Black Shark."
+    "Musik um 20 Uhr: Am 1.1. singt Marino Jakobić, am 2.1. legt DJ Black Shark auf.",
+    "Music at 8 pm: Marino Jakobić sings on 1 Jan, DJ Black Shark is on the decks on 2 Jan.",
+    "Glazba u 20 sati: 1. 1. pjeva Marino Jakobić, a 2. 1. nastupa DJ Black Shark.",
+    "Musica alle 20: l’1/1 canta Marino Jakobić, il 2/1 c’è DJ Black Shark.",
+    "Muzyka o 20:00: 1.01 śpiewa Marino Jakobić, 2.01 gra DJ Black Shark.",
+    "Hudba ve 20 hodin: 1. 1. zpívá Marino Jakobić, 2. 1. hraje DJ Black Shark."
    ]
   },
   {
@@ -147,7 +143,7 @@
    "lon": 16.5262,
    "dd": [
     [
-     "2026-12-29",
+     "2026-12-30",
      "2027-01-03"
     ]
    ],
@@ -163,12 +159,12 @@
     ]
    },
    "x": [
-    "Live-Musik im Küstenort Stobreč, meist um 20 Uhr: Medak (29.12.) und Magazin (30.12.). An Silvester spielt ab 17:27 Uhr das Trio Gušt.",
-    "Live music in the seaside village of Stobreč, mostly at 8 pm: Medak (29 Dec) and Magazin (30 Dec). On New Year’s Eve Trio Gušt plays from 5:27 pm.",
-    "Glazba uživo u Stobreču, uglavnom u 20 sati: Medak (29. 12.) i Magazin (30. 12.). Na Staru godinu od 17:27 svira Trio Gušt.",
-    "Musica dal vivo nella località costiera di Stobreč, per lo più alle 20: Medak (29/12) e Magazin (30/12). Il 31 dicembre dalle 17:27 suona il Trio Gušt.",
-    "Muzyka na żywo w nadmorskiej miejscowości Stobreč, przeważnie o 20:00: Medak (29.12) i Magazin (30.12). W sylwestra od 17:27 gra Trio Gušt.",
-    "Živá hudba v přímořské obci Stobreč, většinou ve 20 hodin: Medak (29. 12.) a Magazin (30. 12.). Na Silvestra od 17:27 hraje Trio Gušt."
+    "Live-Musik im Küstenort Stobreč, meist um 20 Uhr: am 30.12. die Band Magazin. An Silvester spielt ab 17:27 Uhr das Trio Gušt.",
+    "Live music in the seaside village of Stobreč, mostly at 8 pm: the band Magazin on 30 Dec. On New Year’s Eve Trio Gušt plays from 5:27 pm.",
+    "Glazba uživo u Stobreču, uglavnom u 20 sati: 30. 12. nastupa Magazin. Na Staru godinu od 17:27 svira Trio Gušt.",
+    "Musica dal vivo nella località costiera di Stobreč, per lo più alle 20: il 30/12 il gruppo Magazin. Il 31 dicembre dalle 17:27 suona il Trio Gušt.",
+    "Muzyka na żywo w nadmorskiej miejscowości Stobreč, przeważnie o 20:00: 30.12 zespół Magazin. W sylwestra od 17:27 gra Trio Gušt.",
+    "Živá hudba v přímořské obci Stobreč, většinou ve 20 hodin: 30. 12. kapela Magazin. Na Silvestra od 17:27 hraje Trio Gušt."
    ]
   },
   {
@@ -269,10 +265,6 @@
    "lon": 16.5262,
    "dd": [
     [
-     "2026-12-29",
-     "2026-12-29"
-    ],
-    [
      "2027-01-02",
      "2027-01-02"
     ]
@@ -288,12 +280,12 @@
     ]
    },
    "x": [
-    "Weihnachtliche Kindershows der Gruppe Goranga, jeweils um 11 Uhr: am 29. Dezember und am 2. Januar. Jeden Tag läuft ein anderes Stück.",
-    "Christmas shows for children by the group Goranga, each at 11 am: on 29 December and on 2 January. There is a different show each day.",
-    "Božićne predstave za djecu skupine Goranga, uvijek u 11 sati: 29. prosinca te 2. siječnja. Svaki dan na programu je druga predstava.",
-    "Spettacoli natalizi per bambini del gruppo Goranga, sempre alle 11: il 29 dicembre e il 2 gennaio. Ogni giorno va in scena uno spettacolo diverso.",
-    "Świąteczne przedstawienia dla dzieci grupy Goranga, zawsze o 11:00: 29 grudnia oraz 2 stycznia. Każdego dnia inny spektakl.",
-    "Vánoční představení pro děti od skupiny Goranga, vždy v 11 hodin: 29. prosince a 2. ledna. Každý den se hraje jiné představení."
+    "Weihnachtliche Kindershow der Gruppe Goranga am 2. Januar um 11 Uhr.",
+    "Christmas show for children by the group Goranga on 2 January at 11 am.",
+    "Božićna predstava za djecu skupine Goranga 2. siječnja u 11 sati.",
+    "Spettacolo natalizio per bambini del gruppo Goranga il 2 gennaio alle 11.",
+    "Świąteczne przedstawienie dla dzieci grupy Goranga 2 stycznia o 11:00.",
+    "Vánoční představení pro děti od skupiny Goranga 2. ledna v 11 hodin."
    ]
   },
   {
@@ -313,7 +305,7 @@
    "lon": 16.251,
    "dd": [
     [
-     "2026-12-29",
+     "2026-12-30",
      "2027-01-03"
     ]
    ],
@@ -329,12 +321,12 @@
     ]
    },
    "x": [
-    "Auf dem Hauptplatz der Altstadt: Zlatko Pejaković (29.12., 21 Uhr), Kinder-Silvester (30.12., 16 Uhr), Jurica Pađen & Aerodrom (1.1., 21 Uhr). An Silvester geht es schon um 11 Uhr los, ab 22 Uhr spielt die Taxi Band. Am 2. und 3. Januar legen DJs auf.",
-    "On the main square of the old town: Zlatko Pejaković (29 Dec, 9 pm), children’s New Year party (30 Dec, 4 pm), Jurica Pađen & Aerodrom (1 Jan, 9 pm). On New Year’s Eve it starts at 11 am, and the Taxi Band plays from 10 pm. DJs play on 2 and 3 January.",
-    "Na glavnom trgu stare jezgre: Zlatko Pejaković (29. 12. u 21 sat), dječji doček (30. 12. u 16 sati), Jurica Pađen & Aerodrom (1. 1. u 21 sat). Na Staru godinu slavlje počinje već u 11 sati, a od 22 sata svira Taxi Band. 2. i 3. siječnja na programu je DJ glazba.",
-    "Nella piazza principale del centro storico: Zlatko Pejaković (29/12, ore 21), Capodanno dei bambini (30/12, ore 16), Jurica Pađen & Aerodrom (1/1, ore 21). Il 31 dicembre si comincia già alle 11 e dalle 22 suona la Taxi Band. Il 2 e 3 gennaio musica con DJ.",
-    "Na głównym placu starego miasta: Zlatko Pejaković (29.12, 21:00), sylwester dla dzieci (30.12, 16:00), Jurica Pađen & Aerodrom (1.01, 21:00). W sylwestra zabawa zaczyna się już o 11:00, a od 22:00 gra Taxi Band. 2 i 3 stycznia grają DJ-e.",
-    "Na hlavním náměstí starého města: Zlatko Pejaković (29. 12. ve 21 hodin), dětský Silvestr (30. 12. v 16 hodin), Jurica Pađen & Aerodrom (1. 1. ve 21 hodin). Na Silvestra se začíná už v 11 hodin a od 22 hodin hraje Taxi Band. 2. a 3. ledna hrají DJové."
+    "Auf dem Hauptplatz der Altstadt: Kinder-Silvester (30.12., 16 Uhr), Jurica Pađen & Aerodrom (1.1., 21 Uhr). An Silvester geht es schon um 11 Uhr los, ab 22 Uhr spielt die Taxi Band. Am 2. und 3. Januar legen DJs auf.",
+    "On the main square of the old town: children’s New Year party (30 Dec, 4 pm), Jurica Pađen & Aerodrom (1 Jan, 9 pm). On New Year’s Eve it starts at 11 am, and the Taxi Band plays from 10 pm. DJs play on 2 and 3 January.",
+    "Na glavnom trgu stare jezgre: dječji doček (30. 12. u 16 sati), Jurica Pađen & Aerodrom (1. 1. u 21 sat). Na Staru godinu slavlje počinje već u 11 sati, a od 22 sata svira Taxi Band. 2. i 3. siječnja na programu je DJ glazba.",
+    "Nella piazza principale del centro storico: Capodanno dei bambini (30/12, ore 16), Jurica Pađen & Aerodrom (1/1, ore 21). Il 31 dicembre si comincia già alle 11 e dalle 22 suona la Taxi Band. Il 2 e 3 gennaio musica con DJ.",
+    "Na głównym placu starego miasta: sylwester dla dzieci (30.12, 16:00), Jurica Pađen & Aerodrom (1.01, 21:00). W sylwestra zabawa zaczyna się już o 11:00, a od 22:00 gra Taxi Band. 2 i 3 stycznia grają DJ-e.",
+    "Na hlavním náměstí starého města: dětský Silvestr (30. 12. v 16 hodin), Jurica Pađen & Aerodrom (1. 1. ve 21 hodin). Na Silvestra se začíná už v 11 hodin a od 22 hodin hraje Taxi Band. 2. a 3. ledna hrají DJové."
    ]
   },
   {
@@ -392,7 +384,7 @@
    "lon": 16.4369,
    "dd": [
     [
-     "2026-12-29",
+     "2026-12-30",
      "2026-12-30"
     ]
    ],
@@ -405,12 +397,12 @@
     ]
    },
    "x": [
-    "Das Neujahrskonzert des Theaters an zwei Abenden, jeweils um 20 Uhr.",
-    "The theatre’s New Year’s concert on two evenings, both at 8 pm.",
-    "Novogodišnji koncert kazališta u dvije večeri, oba puta u 20 sati.",
-    "Il concerto di Capodanno del teatro in due serate, alle 20.",
-    "Koncert noworoczny teatru w dwa wieczory, za każdym razem o 20:00.",
-    "Novoroční koncert divadla ve dvou večerech, vždy ve 20 hodin."
+    "Zweiter und letzter Abend des Neujahrskonzerts im Nationaltheater, Beginn um 20 Uhr.",
+    "Second and last evening of the New Year’s concert at the National Theatre, starting at 8 pm.",
+    "Druga i posljednja večer novogodišnjeg koncerta u kazalištu, početak u 20 sati.",
+    "Seconda e ultima serata del concerto di Capodanno al Teatro Nazionale, inizio alle 20.",
+    "Drugi i ostatni wieczór koncertu noworocznego w Teatrze Narodowym, początek o 20:00.",
+    "Druhý a poslední večer novoročního koncertu v Národním divadle, začátek ve 20 hodin."
    ]
   },
   {
@@ -430,10 +422,6 @@
    "lon": 16.4915,
    "dd": [
     [
-     "2026-12-29",
-     "2026-12-29"
-    ],
-    [
      "2026-12-31",
      "2027-01-01"
     ]
@@ -450,12 +438,12 @@
     ]
    },
    "x": [
-    "Konzerte an der Gradina in Solin, gleich neben Split: Nikola Rokvić (29.12.), Indira (Silvester) sowie Matko und Brane (1.1.).",
-    "Concerts at Gradina in Solin, right next to Split: Nikola Rokvić (29 Dec), Indira (New Year’s Eve) and Matko and Brane (1 Jan).",
-    "Koncerti na Gradini u Solinu, nadomak Splita: Nikola Rokvić (29. 12.), Indira (31. 12.) te Matko i Brane (1. 1.).",
-    "Concerti alla Gradina di Solin, vicino a Spalato: Nikola Rokvić (29/12), Indira (31/12) e Matko e Brane (1/1).",
-    "Koncerty na Gradinie w Solinie, tuż obok Splitu: Nikola Rokvić (29.12), Indira (sylwester) oraz Matko i Brane (1.01).",
-    "Koncerty na Gradině v Solinu, hned vedle Splitu: Nikola Rokvić (29. 12.), Indira (Silvestr) a Matko a Brane (1. 1.)."
+    "Konzerte an der Gradina in Solin, gleich neben Split: Indira (Silvester) sowie Matko und Brane (1.1.).",
+    "Concerts at Gradina in Solin, right next to Split: Indira (New Year’s Eve) and Matko and Brane (1 Jan).",
+    "Koncerti na Gradini u Solinu, nadomak Splita: Indira (31. 12.) te Matko i Brane (1. 1.).",
+    "Concerti alla Gradina di Solin, vicino a Spalato: Indira (31/12) e Matko e Brane (1/1).",
+    "Koncerty na Gradinie w Solinie, tuż obok Splitu: Indira (sylwester) oraz Matko i Brane (1.01).",
+    "Koncerty na Gradině v Solinu, hned vedle Splitu: Indira (Silvestr) a Matko a Brane (1. 1.)."
    ]
   },
   {
@@ -494,12 +482,12 @@
     ]
    },
    "x": [
-    "Am Abend vor Silvester spielt der bosnische Star Dino Merlin ab 21 Uhr unter freiem Himmel. Die Bühne steht am westlichen Ende der Riva, nahe den Prokurative. Der Eintritt ist frei.",
-    "On the evening before New Year’s Eve, Bosnian star Dino Merlin plays an open-air show from 9 pm. The stage is at the western end of the Riva, near Prokurative. Admission is free.",
-    "Večer uoči Stare godine bosanskohercegovačka zvijezda Dino Merlin pjeva na otvorenom od 21 sat. Pozornica je na zapadnom dijelu Rive, blizu Prokurativa. Ulaz je besplatan.",
-    "La sera prima di San Silvestro la star bosniaca Dino Merlin suona all’aperto dalle 21. Il palco è all’estremità ovest della Riva, vicino alle Prokurative. L’ingresso è gratuito.",
-    "Wieczorem przed sylwestrem bośniacka gwiazda Dino Merlin zagra plenerowy koncert od 21:00. Scena stoi w zachodniej części Rivy, blisko Prokurative. Wstęp jest bezpłatny.",
-    "Večer před Silvestrem zahraje bosenská hvězda Dino Merlin pod širým nebem od 21 hodin. Pódium stojí na západním konci Rivy, blízko Prokurative. Vstup je zdarma."
+    "Am Abend vor Silvester spielt der bosnische Star Dino Merlin ab 21 Uhr unter freiem Himmel. Die Bühne steht am westlichen Ende der Riva, nahe den Prokurative. Der Eintritt ist frei. Auf den Prokurative wird das Konzert live auf LED-Wänden übertragen.",
+    "On the evening before New Year’s Eve, Bosnian star Dino Merlin plays an open-air show from 9 pm. The stage is at the western end of the Riva, near Prokurative. Admission is free. The concert is also shown live on LED screens on Prokurative.",
+    "Večer uoči Stare godine bosanskohercegovačka zvijezda Dino Merlin pjeva na otvorenom od 21 sat. Pozornica je na zapadnom dijelu Rive, blizu Prokurativa. Ulaz je besplatan. Koncert se uživo prenosi i na LED ekranima na Prokurativama.",
+    "La sera prima di San Silvestro la star bosniaca Dino Merlin suona all’aperto dalle 21. Il palco è all’estremità ovest della Riva, vicino alle Prokurative. L’ingresso è gratuito. Il concerto viene trasmesso in diretta anche sui maxischermi LED alle Prokurative.",
+    "Wieczorem przed sylwestrem bośniacka gwiazda Dino Merlin zagra plenerowy koncert od 21:00. Scena stoi w zachodniej części Rivy, blisko Prokurative. Wstęp jest bezpłatny. Koncert będzie też transmitowany na żywo na ekranach LED na Prokurative.",
+    "Večer před Silvestrem zahraje bosenská hvězda Dino Merlin pod širým nebem od 21 hodin. Pódium stojí na západním konci Rivy, blízko Prokurative. Vstup je zdarma. Koncert se živě přenáší i na LED obrazovkách na Prokurative."
    ],
    "at": "21:00"
   },
@@ -1286,7 +1274,7 @@
     ],
     [
      "2027-02-25",
-     "2027-02-25"
+     "2027-02-26"
     ]
    ],
    "at": "20:00",
@@ -1301,12 +1289,52 @@
     ]
    },
    "x": [
-    "6.2. Jazz mit dem Zoran Majstorović Oramai Sextet, 11.2. Quintett Željko Milić, 12.2. Boris Štok zum Valentinstag, 13.2. Jazz mit Petrit Petar Ćulibrk, 20.2. Kroatisches Barockensemble, 25.2. Emilia Rukavina mit spanischem Programm. Tickets über hdsplit.hr.",
-    "6 Feb jazz with the Zoran Majstorović Oramai Sextet, 11 Feb Željko Milić Quintet, 12 Feb Boris Štok for Valentine’s Day, 13 Feb jazz with Petrit Petar Ćulibrk, 20 Feb Croatian Baroque Ensemble, 25 Feb Emilia Rukavina with a Spanish-themed programme. Tickets via hdsplit.hr.",
-    "6. 2. jazz sa sastavom Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željka Milića, 12. 2. Boris Štok uz Valentinovo, 13. 2. jazz s Petritom Petrom Ćulibrkom, 20. 2. Hrvatski barokni ansambl, 25. 2. Emilia Rukavina s programom u španjolskom duhu. Ulaznice na hdsplit.hr.",
-    "6/2 jazz con lo Zoran Majstorović Oramai Sextet, 11/2 Quintetto Željko Milić, 12/2 Boris Štok per San Valentino, 13/2 jazz con Petrit Petar Ćulibrk, 20/2 Ensemble barocco croato, 25/2 Emilia Rukavina con un programma di ispirazione spagnola. Biglietti su hdsplit.hr.",
-    "6.02 jazz: Zoran Majstorović Oramai Sextet, 11.02 Kwintet Željko Milić, 12.02 walentynkowo Boris Štok, 13.02 jazz: Petrit Petar Ćulibrk, 20.02 Chorwacki Zespół Barokowy, 25.02 Emilia Rukavina z programem w hiszpańskim klimacie. Bilety na hdsplit.hr.",
-    "6. 2. jazz: Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željko Milić, 12. 2. Boris Štok k Valentýnu, 13. 2. jazz: Petrit Petar Ćulibrk, 20. 2. Chorvatský barokní soubor, 25. 2. Emilia Rukavina s programem ve španělském duchu. Vstupenky na hdsplit.hr."
+    "6.2. Jazz mit dem Zoran Majstorović Oramai Sextet, 11.2. Quintett Željko Milić, 12.2. Boris Štok zum Valentinstag, 13.2. Jazz mit Petrit Petar Ćulibrk, 20.2. Kroatisches Barockensemble, 25.2. Emilia Rukavina mit spanischem Programm. 26.2. Weltmusik mit dem Duo Hadžimanov und Atanasovski. Tickets über hdsplit.hr.",
+    "6 Feb jazz with the Zoran Majstorović Oramai Sextet, 11 Feb Željko Milić Quintet, 12 Feb Boris Štok for Valentine’s Day, 13 Feb jazz with Petrit Petar Ćulibrk, 20 Feb Croatian Baroque Ensemble, 25 Feb Emilia Rukavina with a Spanish-themed programme. 26 Feb world music with the duo Hadžimanov and Atanasovski. Tickets via hdsplit.hr.",
+    "6. 2. jazz sa sastavom Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željka Milića, 12. 2. Boris Štok uz Valentinovo, 13. 2. jazz s Petritom Petrom Ćulibrkom, 20. 2. Hrvatski barokni ansambl, 25. 2. Emilia Rukavina s programom u španjolskom duhu. 26. 2. world music uz duo Hadžimanov i Atanasovski. Ulaznice na hdsplit.hr.",
+    "6/2 jazz con lo Zoran Majstorović Oramai Sextet, 11/2 Quintetto Željko Milić, 12/2 Boris Štok per San Valentino, 13/2 jazz con Petrit Petar Ćulibrk, 20/2 Ensemble barocco croato, 25/2 Emilia Rukavina con un programma di ispirazione spagnola. 26/2 world music con il duo Hadžimanov e Atanasovski. Biglietti su hdsplit.hr.",
+    "6.02 jazz: Zoran Majstorović Oramai Sextet, 11.02 Kwintet Željko Milić, 12.02 walentynkowo Boris Štok, 13.02 jazz: Petrit Petar Ćulibrk, 20.02 Chorwacki Zespół Barokowy, 25.02 Emilia Rukavina z programem w hiszpańskim klimacie. 26.02 world music: duet Hadžimanov i Atanasovski. Bilety na hdsplit.hr.",
+    "6. 2. jazz: Zoran Majstorović Oramai Sextet, 11. 2. Kvintet Željko Milić, 12. 2. Boris Štok k Valentýnu, 13. 2. jazz: Petrit Petar Ćulibrk, 20. 2. Chorvatský barokní soubor, 25. 2. Emilia Rukavina s programem ve španělském duchu. 26. 2. world music: duo Hadžimanov a Atanasovski. Vstupenky na hdsplit.hr."
+   ]
+  },
+  {
+   "id": "porat-kao-rani-mraz-2027",
+   "cat": "events",
+   "n": [
+    "Balašević-Tribute im Porat Club",
+    "Balašević tribute at Porat Club",
+    "Kao rani mraz: Balašević tribute u Porat Clubu",
+    "Tributo a Balašević al Porat Club",
+    "Tribute dla Balaševicia w Porat Club",
+    "Pocta Balaševićovi v Porat Clubu"
+   ],
+   "p": "Split, Porat Club",
+   "q": "Porat Club Split Put Stinica 5",
+   "lat": 43.5186,
+   "lon": 16.4262,
+   "dd": [
+    [
+     "2027-02-06",
+     "2027-02-06"
+    ]
+   ],
+   "web": "https://visitsplit.com/en/8344/porat-club-split-concerts-in-february-2027",
+   "tix": "https://www.entrio.hr/en/event/kao-rani-mraz-djordje-balasevic-tribute-porat-37190",
+   "a": {
+    "art": [
+     "musik"
+    ],
+    "kids": [
+     "nein"
+    ]
+   },
+   "x": [
+    "Die Band Kao rani mraz spielt Lieder des Liedermachers Đorđe Balašević. Die Uhrzeit nennt der Kalender noch nicht, Tickets über Entrio.",
+    "The band Kao rani mraz plays songs by singer-songwriter Đorđe Balašević. The calendar does not give a start time yet, tickets via Entrio.",
+    "Sastav Kao rani mraz izvodi pjesme kantautora Đorđa Balaševića. Vrijeme početka još nije navedeno u kalendaru, ulaznice su na Entriju.",
+    "Il gruppo Kao rani mraz suona le canzoni del cantautore Đorđe Balašević. L’orario non è ancora indicato nel calendario, biglietti su Entrio.",
+    "Zespół Kao rani mraz gra piosenki barda Đorđe Balaševicia. Kalendarz nie podaje jeszcze godziny, bilety przez Entrio.",
+    "Kapela Kao rani mraz hraje písně písničkáře Đorđe Balaševiće. Čas začátku kalendář zatím neuvádí, vstupenky přes Entrio."
    ]
   },
   {
@@ -1471,6 +1499,51 @@
   }
  ],
  "news": [
+  {
+   "id": "nachtbusse-silvester-2026",
+   "d": "2026-12-29",
+   "bis": "2027-01-01",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/dvije-noci-zaredom-promjene-u-splitu-promet-uvodi-dodatne-polaske-pogledajte-raspored/",
+   "x": [
+    "Zusätzliche Nachtbusse in Split auf den Linien 3, 3A, 6 und 18: In der Nacht auf den 31. Dezember fahren die letzten um 0:45 Uhr, in der Silvesternacht um 1:15 Uhr. Am 1. Januar gilt der Sonntagsfahrplan.",
+    "Extra night buses in Split on lines 3, 3A, 6 and 18: in the night to 31 December the last ones leave at 0:45 am, on New Year’s night at 1:15 am. On 1 January the Sunday timetable applies.",
+    "Dodatni noćni autobusi u Splitu na linijama 3, 3A, 6 i 18: u noći na 31. prosinca zadnji polasci su u 00:45, a u novogodišnjoj noći u 01:15. Prvog siječnja vrijedi nedjeljni vozni red.",
+    "Autobus notturni in più a Spalato sulle linee 3, 3A, 6 e 18: nella notte sul 31 dicembre gli ultimi partono alle 0:45, nella notte di Capodanno all’1:15. Il 1° gennaio vale l’orario domenicale.",
+    "Dodatkowe autobusy nocne w Splicie na liniach 3, 3A, 6 i 18: w nocy na 31 grudnia ostatnie odjeżdżają o 0:45, w noc sylwestrową o 1:15. 1 stycznia obowiązuje rozkład niedzielny.",
+    "Noční autobusy navíc ve Splitu na linkách 3, 3A, 6 a 18: v noci na 31. prosince jedou poslední v 0:45, o silvestrovské noci v 1:15. 1. ledna platí nedělní jízdní řád."
+   ]
+  },
+  {
+   "id": "parken-advent-split-2026",
+   "d": "2026-12-29",
+   "bis": "2027-01-03",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/sutra-se-u-splitu-ocekuju-velike-guzve-idete-na-koncert-dine-merlina-evo-gdje-mozete-besplatno-parkirati/",
+   "x": [
+    "Parken in Split: Während des Advents parkst du am Trg Hrvatske bratske zajednice täglich von 17 bis 5 Uhr kostenlos. Bis 3. Januar gilt Parkverbot auf Teilen der Parkplätze Šperun – Sv. Frane und Ulica bana Jelačića. Zum Konzert am 30. Dezember wird viel Verkehr erwartet, komm früh oder nimm den Bus.",
+    "Parking in Split: during Advent, parking at Trg Hrvatske bratske zajednice is free daily from 5 pm to 5 am. Until 3 January, parking is banned on parts of the Šperun – Sv. Frane and Ulica bana Jelačića car parks. Heavy traffic is expected for the concert on 30 December, so come early or take the bus.",
+    "Parkiranje u Splitu: tijekom Adventa parkiranje na Trgu Hrvatske bratske zajednice besplatno je svaki dan od 17 do 5 sati. Do 3. siječnja zabranjeno je parkiranje na dijelu parkirališta Šperun – Sv. Frane i u Ulici bana Jelačića. Za koncert 30. prosinca očekuju se gužve, pa dođi ranije ili autobusom.",
+    "Parcheggi a Spalato: durante l’Avvento in Trg Hrvatske bratske zajednice si parcheggia gratis ogni giorno dalle 17 alle 5. Fino al 3 gennaio divieto di sosta in parte dei parcheggi Šperun – Sv. Frane e Ulica bana Jelačića. Per il concerto del 30 dicembre è previsto molto traffico: arriva presto o prendi l’autobus.",
+    "Parkowanie w Splicie: w czasie adwentu na Trg Hrvatske bratske zajednice parkujesz za darmo codziennie od 17:00 do 5:00. Do 3 stycznia obowiązuje zakaz na części parkingów Šperun – Sv. Frane i Ulica bana Jelačića. Na koncert 30 grudnia spodziewany jest duży ruch, przyjedź wcześniej lub autobusem.",
+    "Parkování ve Splitu: během adventu parkuješ na Trg Hrvatske bratske zajednice zdarma denně od 17 do 5 hodin. Do 3. ledna platí zákaz parkování na části parkovišť Šperun – Sv. Frane a Ulica bana Jelačića. Ke koncertu 30. prosince se čeká silný provoz, přijeď dřív nebo autobusem."
+   ]
+  },
+  {
+   "id": "hak-verkehr-feiertage-2026",
+   "d": "2026-12-27",
+   "bis": "2027-01-10",
+   "src": "Dalmacija Danas",
+   "url": "https://www.dalmacijadanas.hr/hak-upozorava-vozace-bura-poledica-i-cekanja-na-granicama-mogli-bi-otezati-blagdanska-putovanja/",
+   "x": [
+    "Der Autoklub HAK erwartet am 2. Januar deutlich mehr Verkehr, vor allem bei der Ausreise nach Slowenien und Bosnien und Herzegowina. Am Wochenende nach dem 6. Januar sind bei der Einreise aus Bosnien und Herzegowina längere Wartezeiten möglich. Starke Bora kann Straßen, Fähren und Katamarane behindern.",
+    "The HAK auto club expects much more traffic on 2 January, mainly leaving Croatia for Slovenia and Bosnia and Herzegovina. On the weekend after 6 January, longer waits are possible when entering from Bosnia and Herzegovina. Strong bora wind may disrupt roads, ferries and catamarans.",
+    "HAK 2. siječnja očekuje znatno više prometa, osobito na izlazu prema Sloveniji te Bosni i Hercegovini. Za vikend nakon 6. siječnja moguća su dulja čekanja na ulazu iz Bosne i Hercegovine. Jaka bura može otežati promet na cestama te trajektne i katamaranske linije.",
+    "L’automobile club HAK prevede molto più traffico il 2 gennaio, soprattutto in uscita verso Slovenia e Bosnia ed Erzegovina. Nel weekend dopo il 6 gennaio possibili attese più lunghe in entrata dalla Bosnia ed Erzegovina. La bora forte può creare disagi a strade, traghetti e catamarani.",
+    "Autoklub HAK spodziewa się 2 stycznia znacznie większego ruchu, głównie na wyjeździe do Słowenii oraz Bośni i Hercegowiny. W weekend po 6 stycznia możliwe są dłuższe kolejki przy wjeździe z Bośni i Hercegowiny. Silna bora może utrudniać ruch na drogach oraz kursy promów i katamaranów.",
+    "Autoklub HAK čeká 2. ledna výrazně silnější provoz, hlavně při výjezdu do Slovinska a Bosny a Hercegoviny. O víkendu po 6. lednu jsou možné delší fronty při vjezdu z Bosny a Hercegoviny. Silná bóra může omezit silnice, trajekty i katamarány."
+   ]
+  },
   {
    "id": "wetter-silvester-2026",
    "d": "2026-12-28",
