@@ -1,49 +1,6 @@
 {
- "stand": "2026-12-31T06:33",
+ "stand": "2027-01-01T06:34",
  "events": [
-  {
-   "id": "mestrovic-bozic-2026",
-   "cat": "events",
-   "n": [
-    "Weihnachten in den Meštrović-Museen",
-    "Christmas at the Meštrović Museums",
-    "Božić u Muzejima Ivana Meštrovića",
-    "Natale ai Musei Meštrović",
-    "Boże Narodzenie w Muzeach Meštrovicia",
-    "Vánoce v Meštrovićových muzeích"
-   ],
-   "p": "Split, Galerija Meštrović",
-   "q": "Galerija Meštrović Split",
-   "lat": 43.5071,
-   "lon": 16.4253,
-   "dd": [
-    [
-     "2026-12-21",
-     "2026-12-31"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/8369/christmas-at-the-mestrovic-museums",
-   "a": {
-    "art": [
-     "kultur",
-     "advent"
-    ],
-    "kids": [
-     "ja"
-    ],
-    "preis": [
-     "frei"
-    ]
-   },
-   "x": [
-    "Weihnachtsprogramm in der Galerie Meštrović bis 31. Dezember. Alles ist kostenlos, für manche Angebote musst du dich vorher per E-Mail anmelden.",
-    "Christmas programme at the Meštrović Gallery until 31 December. Everything is free, some activities need registration by email in advance.",
-    "Božićni program u Galeriji Meštrović do 31. prosinca. Sve je besplatno, za neke aktivnosti potrebna je prethodna prijava e-poštom.",
-    "Programma natalizio alla Galleria Meštrović fino al 31 dicembre. Tutto gratuito, per alcune attività serve l’iscrizione via e-mail.",
-    "Świąteczny program w Galerii Meštrovicia do 31 grudnia. Wszystko za darmo, na niektóre zajęcia trzeba się wcześniej zapisać mailowo.",
-    "Vánoční program v Galerii Meštrović do 31. prosince. Vše je zdarma, na některé akce se musíš předem přihlásit e-mailem."
-   ]
-  },
   {
    "id": "advent-dardin-klizaliste-2026",
    "cat": "events",
@@ -76,12 +33,12 @@
     ]
    },
    "x": [
-    "Im Advent gibt es im Strossmayer-Park (Đardin) wieder eine Eislaufbahn. Die Saison endet am 7. Januar um 19 Uhr mit einer Abschlussfeier. An Silvester gibt es um 11 Uhr eine Neujahrsfeier für Kinder.",
-    "During Advent there is an ice rink again in Strossmayer Park (Đardin). The season ends on 7 January with a closing event at 7 pm. On 31 December there is a children’s New Year party at 11 am.",
-    "Tijekom Adventa u Strossmayerovu parku (Đardin) ponovno radi klizalište. Sezona klizanja završava 7. siječnja u 19 sati zatvaranjem. Na Staru godinu u 11 sati održava se dječji doček Nove godine.",
-    "Durante l’Avvento nel parco Strossmayer (Đardin) torna la pista di pattinaggio. La stagione si chiude il 7 gennaio alle 19 con una festa finale. Il 31 dicembre alle 11 c’è la festa di Capodanno per i bambini.",
-    "W okresie adwentu w parku Strossmayera (Đardin) znów działa lodowisko. Sezon kończy się 7 stycznia o 19:00 imprezą zamykającą. 31 grudnia o 11:00 odbędzie się noworoczna zabawa dla dzieci.",
-    "V adventu je ve Strossmayerově parku (Đardin) opět kluziště. Sezóna končí 7. ledna v 19 hodin závěrečnou akcí. 31. prosince v 11 hodin se koná novoroční oslava pro děti."
+    "Im Advent gibt es im Strossmayer-Park (Đardin) wieder eine Eislaufbahn. Die Saison endet am 7. Januar um 19 Uhr mit einer Abschlussfeier.",
+    "During Advent there is an ice rink again in Strossmayer Park (Đardin). The season ends on 7 January with a closing event at 7 pm.",
+    "Tijekom Adventa u Strossmayerovu parku (Đardin) ponovno radi klizalište. Sezona klizanja završava 7. siječnja u 19 sati zatvaranjem.",
+    "Durante l’Avvento nel parco Strossmayer (Đardin) torna la pista di pattinaggio. La stagione si chiude il 7 gennaio alle 19 con una festa finale.",
+    "W okresie adwentu w parku Strossmayera (Đardin) znów działa lodowisko. Sezon kończy się 7 stycznia o 19:00 imprezą zamykającą.",
+    "V adventu je ve Strossmayerově parku (Đardin) opět kluziště. Sezóna končí 7. ledna v 19 hodin závěrečnou akcí."
    ]
   },
   {
@@ -143,7 +100,7 @@
    "lon": 16.5262,
    "dd": [
     [
-     "2026-12-31",
+     "2027-01-01",
      "2027-01-03"
     ]
    ],
@@ -159,13 +116,14 @@
     ]
    },
    "x": [
-    "Live-Musik im Küstenort Stobreč: An Silvester spielt ab 17:27 Uhr das Trio Gušt. Vom 1. bis 3. Januar legt um 20 Uhr DJ Occko auf.",
-    "Live music in the seaside village of Stobreč: Trio Gušt plays from 5:27 pm on New Year’s Eve. DJ Occko is on at 8 pm from 1 to 3 January.",
-    "Glazba u Stobreču: na Staru godinu od 17:27 svira Trio Gušt, a od 1. do 3. siječnja u 20 sati nastupa DJ Occko.",
-    "Musica nella località costiera di Stobreč: il 31 dicembre dalle 17:27 suona il Trio Gušt. Dall’1 al 3 gennaio alle 20 c’è DJ Occko.",
-    "Muzyka w nadmorskiej miejscowości Stobreč: w sylwestra od 17:27 gra Trio Gušt. Od 1 do 3 stycznia o 20:00 gra DJ Occko.",
-    "Hudba v přímořské obci Stobreč: na Silvestra od 17:27 hraje Trio Gušt. Od 1. do 3. ledna ve 20 hodin hraje DJ Occko."
-   ]
+    "Musik im Küstenort Stobreč: Vom 1. bis 3. Januar legt um 20 Uhr DJ Occko auf.",
+    "Music in the seaside village of Stobreč: DJ Occko is on at 8 pm from 1 to 3 January.",
+    "Glazba u Stobreču: od 1. do 3. siječnja u 20 sati nastupa DJ Occko.",
+    "Musica nella località costiera di Stobreč: dall’1 al 3 gennaio alle 20 c’è DJ Occko.",
+    "Muzyka w nadmorskiej miejscowości Stobreč: od 1 do 3 stycznia o 20:00 gra DJ Occko.",
+    "Hudba v přímořské obci Stobreč: od 1. do 3. ledna ve 20 hodin hraje DJ Occko."
+   ],
+   "at": "20:00"
   },
   {
    "id": "advent-kastel-luksic-2026",
@@ -184,7 +142,7 @@
    "lon": 16.365,
    "dd": [
     [
-     "2026-12-31",
+     "2027-01-01",
      "2027-01-02"
     ]
    ],
@@ -200,53 +158,13 @@
     ]
    },
    "x": [
-    "Konzerte im Novi park: Siniša Vuco (Silvester), Željko Bebek (1.1.) und Tomislav Bralić mit Klapa Intrade (2.1.).",
-    "Concerts in Novi park: Siniša Vuco (New Year’s Eve), Željko Bebek (1 Jan) and Tomislav Bralić with Klapa Intrade (2 Jan).",
-    "Koncerti u Novom parku: Siniša Vuco (doček Nove godine), Željko Bebek (1. 1.) te Tomislav Bralić i Klapa Intrade (2. 1.).",
-    "Concerti nel Novi park: Siniša Vuco (Capodanno, 31/12), Željko Bebek (1/1) e Tomislav Bralić con la Klapa Intrade (2/1).",
-    "Koncerty w parku Novi park: Siniša Vuco (sylwester), Željko Bebek (1.01) oraz Tomislav Bralić i Klapa Intrade (2.01).",
-    "Koncerty v parku Novi park: Siniša Vuco (Silvestr), Željko Bebek (1. 1.) a Tomislav Bralić s Klapou Intrade (2. 1.)."
+    "Konzerte im Novi park: Željko Bebek (1.1.) und Tomislav Bralić mit Klapa Intrade (2.1.).",
+    "Concerts in Novi park: Željko Bebek (1 Jan) and Tomislav Bralić with Klapa Intrade (2 Jan).",
+    "Koncerti u Novom parku: Željko Bebek (1. 1.) te Tomislav Bralić i Klapa Intrade (2. 1.).",
+    "Concerti nel Novi park: Željko Bebek (1/1) e Tomislav Bralić con la Klapa Intrade (2/1).",
+    "Koncerty w parku Novi park: Željko Bebek (1.01) oraz Tomislav Bralić i Klapa Intrade (2.01).",
+    "Koncerty v parku Novi park: Željko Bebek (1. 1.) a Tomislav Bralić s Klapou Intrade (2. 1.)."
    ]
-  },
-  {
-   "id": "djecji-advent-prokurative-2026",
-   "cat": "events",
-   "n": [
-    "Kinder-Advent auf den Prokurative",
-    "Children’s Advent on Prokurative Square",
-    "Dječji advent na Prokurativama",
-    "Avvento dei bambini sulle Prokurative",
-    "Adwent dla dzieci na Prokurative",
-    "Dětský advent na Prokurative"
-   ],
-   "p": "Split, Prokurative",
-   "q": "Prokurative Split",
-   "lat": 43.5089,
-   "lon": 16.4366,
-   "dd": [
-    [
-     "2026-12-31",
-     "2026-12-31"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/7000/childrens-advent",
-   "a": {
-    "art": [
-     "advent"
-    ],
-    "kids": [
-     "ja"
-    ]
-   },
-   "x": [
-    "Am 31. Dezember ab 12 Uhr Kinder-Silvester mit Jacques Houdek, ab 14 Uhr mit DJ Cliff.",
-    "On 31 December children’s New Year’s Eve from noon with Jacques Houdek, followed by DJ Cliff from 2 pm.",
-    "31. prosinca od 12 sati dječji doček s Jacquesom Houdekom, a od 14 sati nastupa DJ Cliff.",
-    "Il 31 dicembre dalle 12 Capodanno dei bambini con Jacques Houdek, dalle 14 con DJ Cliff.",
-    "31 grudnia od 12:00 sylwester dla dzieci z Jacques’em Houdkiem, a od 14:00 z DJ-em Cliffem.",
-    "31. prosince od 12 hodin dětský Silvestr s Jacquesem Houdekem, od 14 hodin s DJ Cliffem."
-   ],
-   "at": "12:00"
   },
   {
    "id": "djecji-advent-stobrec-2026",
@@ -292,12 +210,12 @@
    "id": "advent-trogir-2026",
    "cat": "events",
    "n": [
-    "Advent in Trogir: Konzerte und Silvester",
-    "Advent in Trogir: concerts and New Year’s Eve",
-    "Advent u Trogiru: koncerti i doček Nove godine",
-    "Avvento a Trogir: concerti e Capodanno",
-    "Adwent w Trogirze: koncerty i sylwester",
-    "Advent v Trogiru: koncerty a Silvestr"
+    "Advent in Trogir: Konzerte",
+    "Advent in Trogir: concerts",
+    "Advent u Trogiru: koncerti",
+    "Avvento a Trogir: concerti",
+    "Adwent w Trogirze: koncerty",
+    "Advent v Trogiru: koncerty"
    ],
    "p": "Trogir, Trg Ivana Pavla II",
    "q": "Trg Ivana Pavla II Trogir",
@@ -305,7 +223,7 @@
    "lon": 16.251,
    "dd": [
     [
-     "2026-12-31",
+     "2027-01-01",
      "2027-01-03"
     ]
    ],
@@ -321,12 +239,12 @@
     ]
    },
    "x": [
-    "Auf dem Hauptplatz der Altstadt: Jurica Pađen & Aerodrom (1.1., 21 Uhr). An Silvester geht es schon um 11 Uhr los, ab 22 Uhr spielt die Taxi Band. Am 2. und 3. Januar legen DJs auf.",
-    "On the main square of the old town: Jurica Pađen & Aerodrom (1 Jan, 9 pm). On New Year’s Eve it starts at 11 am, and the Taxi Band plays from 10 pm. DJs play on 2 and 3 January.",
-    "Na glavnom trgu stare jezgre: Jurica Pađen & Aerodrom (1. 1. u 21 sat). Na Staru godinu slavlje počinje već u 11 sati, a od 22 sata svira Taxi Band. 2. i 3. siječnja na programu je DJ glazba.",
-    "Nella piazza principale del centro storico: Jurica Pađen & Aerodrom (1/1, ore 21). Il 31 dicembre si comincia già alle 11 e dalle 22 suona la Taxi Band. Il 2 e 3 gennaio musica con DJ.",
-    "Na głównym placu starego miasta: Jurica Pađen & Aerodrom (1.01, 21:00). W sylwestra zabawa zaczyna się już o 11:00, a od 22:00 gra Taxi Band. 2 i 3 stycznia grają DJ-e.",
-    "Na hlavním náměstí starého města: Jurica Pađen & Aerodrom (1. 1. ve 21 hodin). Na Silvestra se začíná už v 11 hodin a od 22 hodin hraje Taxi Band. 2. a 3. ledna hrají DJové."
+    "Auf dem Hauptplatz der Altstadt: Jurica Pađen & Aerodrom (1.1., 21 Uhr). Am 2. und 3. Januar legen DJs auf.",
+    "On the main square of the old town: Jurica Pađen & Aerodrom (1 Jan, 9 pm). DJs play on 2 and 3 January.",
+    "Na glavnom trgu stare jezgre: Jurica Pađen & Aerodrom (1. 1. u 21 sat). 2. i 3. siječnja na programu je DJ glazba.",
+    "Nella piazza principale del centro storico: Jurica Pađen & Aerodrom (1/1, ore 21). Il 2 e 3 gennaio musica con DJ.",
+    "Na głównym placu starego miasta: Jurica Pađen & Aerodrom (1.01, 21:00). 2 i 3 stycznia grają DJ-e.",
+    "Na hlavním náměstí starého města: Jurica Pađen & Aerodrom (1. 1. ve 21 hodin). 2. a 3. ledna hrají DJové."
    ]
   },
   {
@@ -385,7 +303,7 @@
    "lon": 16.4915,
    "dd": [
     [
-     "2026-12-31",
+     "2027-01-01",
      "2027-01-01"
     ]
    ],
@@ -401,112 +319,24 @@
     ]
    },
    "x": [
-    "Konzerte an der Gradina in Solin, gleich neben Split: Indira (Silvester) sowie Matko und Brane (1.1.). An Silvester um 11 Uhr gibt es am Izletište Jadro eine Neujahrsfeier für Kinder mit der Sängerin Domenica.",
-    "Concerts at Gradina in Solin, right next to Split: Indira (New Year’s Eve) and Matko and Brane (1 Jan). On New Year’s Eve at 11 am there is a children’s party at Izletište Jadro with the singer Domenica.",
-    "Koncerti na Gradini u Solinu, nadomak Splita: Indira (31. 12.) te Matko i Brane (1. 1.). Na Staru godinu u 11 sati na Izletištu Jadro održava se dječji doček s pjevačicom Domenicom.",
-    "Concerti alla Gradina di Solin, vicino a Spalato: Indira (31/12) e Matko e Brane (1/1). Il 31 dicembre alle 11 a Izletište Jadro c’è la festa di Capodanno per i bambini con la cantante Domenica.",
-    "Koncerty na Gradinie w Solinie, tuż obok Splitu: Indira (sylwester) oraz Matko i Brane (1.01). W sylwestra o 11:00 na terenie Izletište Jadro odbędzie się zabawa noworoczna dla dzieci z piosenkarką Domenicą.",
-    "Koncerty na Gradině v Solinu, hned vedle Splitu: Indira (Silvestr) a Matko a Brane (1. 1.). Na Silvestra v 11 hodin se v areálu Izletište Jadro koná novoroční oslava pro děti se zpěvačkou Domenicou."
+    "Konzert an der Gradina in Solin, gleich neben Split: Am 1. Januar treten Matko und Brane auf.",
+    "Concert at Gradina in Solin, right next to Split: Matko and Brane perform on 1 January.",
+    "Koncert na Gradini u Solinu, nadomak Splita: 1. siječnja nastupaju Matko i Brane.",
+    "Concerto alla Gradina di Solin, vicino a Spalato: il 1° gennaio si esibiscono Matko e Brane.",
+    "Koncert na Gradinie w Solinie, tuż obok Splitu: 1 stycznia wystąpią Matko i Brane.",
+    "Koncert na Gradině v Solinu, hned vedle Splitu: 1. ledna vystoupí Matko a Brane."
    ]
-  },
-  {
-   "id": "klape-ispod-ure-2026",
-   "cat": "events",
-   "n": [
-    "Klapa-Gesang unter der Uhr (Ispod ure)",
-    "Klapa singing under the clock (Ispod ure)",
-    "Klape Ispod ure",
-    "Canto klapa sotto l’orologio (Ispod ure)",
-    "Śpiew klapa pod zegarem (Ispod ure)",
-    "Zpěv klapa pod hodinami (Ispod ure)"
-   ],
-   "p": "Split, Pjaca",
-   "q": "Narodni trg Split",
-   "lat": 43.5085,
-   "lon": 16.439,
-   "dd": [
-    [
-     "2026-12-31",
-     "2026-12-31"
-    ]
-   ],
-   "at": "12:00",
-   "web": "https://visitsplit.com/en/6523/advent-on-pjaca-square-peoples-square",
-   "a": {
-    "art": [
-     "advent",
-     "tradition",
-     "musik"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Traditioneller dalmatinischer A-cappella-Gesang unter der Stadtuhr an der Pjaca, an Silvester um 12 Uhr.",
-    "Traditional Dalmatian a cappella singing under the town clock by Pjaca, at noon on New Year’s Eve.",
-    "Tradicionalno dalmatinsko klapsko pjevanje ispod gradskog sata na Pjaci, na Staru godinu u 12 sati.",
-    "Tradizionale canto dalmata a cappella sotto l’orologio cittadino in Pjaca, il 31 dicembre alle 12.",
-    "Tradycyjny dalmatyński śpiew a cappella pod miejskim zegarem przy Pjaca, w sylwestra o 12:00.",
-    "Tradiční dalmatský zpěv a cappella pod městskými hodinami na náměstí Pjaca, na Silvestra ve 12 hodin."
-   ]
-  },
-  {
-   "id": "silvester",
-   "cat": "events",
-   "n": [
-    "Silvester auf der Riva: Jelena Rozga & Jakov Jozinović",
-    "New Year’s Eve on the Riva: Jelena Rozga & Jakov Jozinović",
-    "Doček na Rivi: Jelena Rozga i Jakov Jozinović",
-    "Capodanno sulla Riva: Jelena Rozga e Jakov Jozinović",
-    "Sylwester na Rivie: Jelena Rozga i Jakov Jozinović",
-    "Silvestr na Rivě: Jelena Rozga a Jakov Jozinović"
-   ],
-   "p": "Split, Riva",
-   "q": "Riva Split",
-   "lat": 43.5078,
-   "lon": 16.4392,
-   "dd": [
-    [
-     "2026-12-31",
-     "2026-12-31"
-    ]
-   ],
-   "web": "https://visitsplit.com/en/6430/advent-in-split-2026",
-   "a": {
-    "art": [
-     "advent",
-     "musik"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ],
-    "preis": [
-     "frei"
-    ]
-   },
-   "x": [
-    "Open-Air-Konzert zum Jahreswechsel mit Jelena Rozga und Jakov Jozinović, um Mitternacht Feuerwerk über dem Hafen. Früh kommen, die Riva wird sehr voll.",
-    "Open-air New Year’s concert with Jelena Rozga and Jakov Jozinović, fireworks over the harbour at midnight. Come early, the Riva gets very full.",
-    "Koncert na otvorenom za doček s Jelenom Rozgom i Jakovom Jozinovićem, u ponoć vatromet iznad luke. Dođite ranije, Riva bude prepuna.",
-    "Concerto all’aperto per Capodanno con Jelena Rozga e Jakov Jozinović, a mezzanotte fuochi d’artificio sul porto. Arrivate presto, la Riva si riempie.",
-    "Plenerowy koncert sylwestrowy z Jeleną Rozgą i Jakovem Jozinoviciem, o północy fajerwerki nad portem. Przyjdź wcześniej, na Rivie robi się bardzo tłoczno.",
-    "Silvestrovský koncert pod širým nebem s Jelenou Rozgou a Jakovem Jozinovićem, o půlnoci ohňostroj nad přístavem. Přijď brzy, Riva bývá plná."
-   ],
-   "at": "20:00"
   },
   {
    "id": "advent-sinj-2026",
    "cat": "events",
    "n": [
-    "Advent in Sinj: Silvester und Crvena jabuka",
-    "Advent in Sinj: New Year’s Eve and Crvena jabuka",
-    "Advent u Sinju: doček Nove godine i Crvena jabuka",
-    "Avvento a Sinj: Capodanno e Crvena jabuka",
-    "Adwent w Sinju: sylwester i Crvena jabuka",
-    "Advent v Sinji: Silvestr a Crvena jabuka"
+    "Advent in Sinj: Dalmatino und Crvena jabuka",
+    "Advent in Sinj: Dalmatino and Crvena jabuka",
+    "Advent u Sinju: Dalmatino i Crvena jabuka",
+    "Avvento a Sinj: Dalmatino e Crvena jabuka",
+    "Adwent w Sinju: Dalmatino i Crvena jabuka",
+    "Advent v Sinji: Dalmatino a Crvena jabuka"
    ],
    "p": "Sinj, Trg dr. Franje Tuđmana",
    "q": "Trg dr. Franje Tuđmana Sinj",
@@ -514,15 +344,15 @@
    "lon": 16.6394,
    "dd": [
     [
-     "2026-12-31",
-     "2026-12-31"
+     "2027-01-01",
+     "2027-01-01"
     ],
     [
      "2027-01-05",
      "2027-01-05"
     ]
    ],
-   "web": "https://www.dalmacijadanas.hr/alen-islamovic-rasplesao-sinj-a-za-docek-nove-godine-stizu-miljenici-dalmatinske-publike/",
+   "web": "https://slobodnadalmacija.hr/split-i-zupanija/obala/di-cete-za-novu-procesljali-smo-programe-diljem-zupanije-u-jednom-gradu-festa-pocinje-vec-u-9-30-1598351",
    "a": {
     "art": [
      "advent",
@@ -534,12 +364,12 @@
     ]
    },
    "x": [
-    "Sinj liegt im Hinterland von Split. An Silvester spielt die Gruppe Dalmatino auf dem Hauptplatz, am 5. Januar kommt die Band Crvena jabuka in die Stadt.",
-    "Sinj lies in the hinterland of Split. The group Dalmatino plays on the main square on New Year’s Eve, and the band Crvena jabuka comes to town on 5 January.",
-    "Sinj se nalazi u splitskom zaleđu. Na Staru godinu na glavnom trgu svira grupa Dalmatino, a 5. siječnja u grad stiže Crvena jabuka.",
-    "Sinj si trova nell’entroterra di Spalato. A San Silvestro il gruppo Dalmatino suona nella piazza principale, il 5 gennaio arriva in città la band Crvena jabuka.",
-    "Sinj leży w głębi lądu za Splitem. W sylwestra na głównym placu gra grupa Dalmatino, a 5 stycznia do miasta przyjeżdża zespół Crvena jabuka.",
-    "Sinj leží ve vnitrozemí za Splitem. Na Silvestra hraje na hlavním náměstí skupina Dalmatino, 5. ledna do města přijede kapela Crvena jabuka."
+    "Sinj liegt im Hinterland von Split. Das Silvesterkonzert der Gruppe Dalmatino wurde wegen des Wetters auf den 1. Januar um 21 Uhr verschoben, Ort ist der Hauptplatz. Am 5. Januar kommt die Band Crvena jabuka in die Stadt.",
+    "Sinj lies in the hinterland of Split. Dalmatino’s New Year’s Eve concert was moved to 1 January at 9 pm because of the weather, on the main square. The band Crvena jabuka comes to town on 5 January.",
+    "Sinj se nalazi u splitskom zaleđu. Koncert grupe Dalmatino sa Stare godine zbog vremena je odgođen za 1. siječnja u 21 sat na glavnom trgu. Crvena jabuka stiže u grad 5. siječnja.",
+    "Sinj si trova nell’entroterra di Spalato. Il concerto di San Silvestro dei Dalmatino è stato rinviato per il maltempo al 1° gennaio alle 21, nella piazza principale. Il 5 gennaio arriva in città la band Crvena jabuka.",
+    "Sinj leży w głębi lądu za Splitem. Sylwestrowy koncert grupy Dalmatino przełożono z powodu pogody na 1 stycznia o 21:00, na głównym placu. 5 stycznia do miasta przyjeżdża zespół Crvena jabuka.",
+    "Sinj leží ve vnitrozemí za Splitem. Silvestrovský koncert skupiny Dalmatino byl kvůli počasí přesunut na 1. ledna ve 21 hodin na hlavním náměstí. 5. ledna do města přijede kapela Crvena jabuka."
    ]
   },
   {
@@ -1422,18 +1252,33 @@
  ],
  "news": [
   {
+   "id": "katamaran-stari-grad-split-2027",
+   "d": "2026-12-31",
+   "bis": "2027-01-14",
+   "src": "Dalmatinski portal",
+   "url": "https://dalmatinskiportal.hr/stari-grad-i-split-od-iduce-godine-dobivaju-jos-jednu-vezu",
+   "x": [
+    "Zusätzlicher Katamaran zwischen Split und Stari Grad auf Hvar: Ab 2. Januar fährt er samstags um 11:30 Uhr ab Split und um 14 Uhr ab Stari Grad. Die Verbindung von Jadrolinija läuft bis 29. März.",
+    "Extra catamaran between Split and Stari Grad on Hvar: from 2 January it leaves Split at 11:30 am and Stari Grad at 2 pm on Saturdays. The Jadrolinija service runs until 29 March.",
+    "Dodatni katamaran između Splita i Staroga Grada na Hvaru: od 2. siječnja subotom polazi iz Splita u 11:30, a iz Staroga Grada u 14 sati. Jadrolinijina linija vozi do 29. ožujka.",
+    "Catamarano in più tra Spalato e Stari Grad, sull’isola di Hvar: dal 2 gennaio parte il sabato alle 11:30 da Spalato e alle 14 da Stari Grad. Il collegamento di Jadrolinija resta attivo fino al 29 marzo.",
+    "Dodatkowy katamaran między Splitem a miastem Stari Grad na Hvarze: od 2 stycznia w soboty odpływa o 11:30 ze Splitu i o 14:00 ze Stari Gradu. Połączenie Jadroliniji działa do 29 marca.",
+    "Katamarán navíc mezi Splitem a městem Stari Grad na Hvaru: od 2. ledna vyplouvá v sobotu v 11:30 ze Splitu a ve 14 hodin ze Stari Gradu. Spoj společnosti Jadrolinija jezdí do 29. března."
+   ]
+  },
+  {
    "id": "nachtbusse-silvester-2026",
    "d": "2026-12-29",
    "bis": "2027-01-01",
    "src": "Dalmacija Danas",
    "url": "https://www.dalmacijadanas.hr/dvije-noci-zaredom-promjene-u-splitu-promet-uvodi-dodatne-polaske-pogledajte-raspored/",
    "x": [
-    "Zusätzliche Nachtbusse in Split auf den Linien 3, 3A, 6 und 18: In der Silvesternacht fahren die letzten um 1:15 Uhr. Am 1. Januar gilt der Sonntagsfahrplan.",
-    "Extra night buses in Split on lines 3, 3A, 6 and 18: on New Year’s night the last ones leave at 1:15 am. On 1 January the Sunday timetable applies.",
-    "Dodatni noćni autobusi u Splitu na linijama 3, 3A, 6 i 18: u novogodišnjoj noći zadnji polasci su u 01:15. Prvog siječnja vrijedi nedjeljni vozni red.",
-    "Autobus notturni in più a Spalato sulle linee 3, 3A, 6 e 18: nella notte di Capodanno gli ultimi partono all’1:15. Il 1° gennaio vale l’orario domenicale.",
-    "Dodatkowe autobusy nocne w Splicie na liniach 3, 3A, 6 i 18: w noc sylwestrową ostatnie odjeżdżają o 1:15. 1 stycznia obowiązuje rozkład niedzielny.",
-    "Noční autobusy navíc ve Splitu na linkách 3, 3A, 6 a 18: o silvestrovské noci jedou poslední v 1:15. 1. ledna platí nedělní jízdní řád."
+    "Stadtbusse in Split: Am 1. Januar gilt der Sonntagsfahrplan.",
+    "City buses in Split: the Sunday timetable applies on 1 January.",
+    "Gradski autobusi u Splitu: 1. siječnja vrijedi nedjeljni vozni red.",
+    "Autobus urbani a Spalato: il 1° gennaio vale l’orario domenicale.",
+    "Autobusy miejskie w Splicie: 1 stycznia obowiązuje rozkład niedzielny.",
+    "Městské autobusy ve Splitu: 1. ledna platí nedělní jízdní řád."
    ]
   },
   {
@@ -1468,17 +1313,17 @@
   },
   {
    "id": "wetter-silvester-2026",
-   "d": "2026-12-30",
-   "bis": "2027-01-04",
-   "src": "Dalmatinski portal",
-   "url": "https://dalmatinskiportal.hr/evo-kakvo-nas-vrijeme-ceka-na-silvestrovo-i-prvih-dana-2027-godine",
+   "d": "2026-12-31",
+   "bis": "2027-01-05",
+   "src": "Slobodna Dalmacija",
+   "url": "https://slobodnadalmacija.hr/vijesti/hrvatska/dhmz-izdao-posebno-priopcenje-stize-zestok-vremenski-preokret-mecave-i-orkanska-bura-snijeg-moguc-cak-i-u-dalmaciji-1598363",
    "x": [
-    "Wetter zum Jahreswechsel: In der Silvesternacht bringen Regen, örtlich Gewitter und starker Südwind (Jugo) Unruhe nach Dalmatien. Am 1. Januar wird es ruhiger. Am Wochenende folgt neuer, teils kräftiger Regen, ab Sonntag Bora und Kälte, im Hinterland ist Schnee möglich. Prüf vor Fahrten mit Auto oder Fähre die Warnungen auf meteo.hr.",
-    "New Year weather: rain, local thunderstorms and a strong southerly wind (jugo) are expected in Dalmatia on New Year’s night. 1 January will be calmer. More rain, heavy in places, follows at the weekend, then bora wind and cold from Sunday, with snow possible inland. Check the warnings on meteo.hr before travelling by car or ferry.",
-    "Vrijeme na prijelazu godine: u novogodišnjoj noći u Dalmaciji se očekuju kiša, mjestimice grmljavina i jako jugo. Prvog siječnja bit će mirnije. Za vikend stiže nova, mjestimice obilna kiša, a od nedjelje bura i zahladnjenje, uz mogućnost snijega u zaleđu. Prije puta automobilom ili trajektom provjeri upozorenja na meteo.hr.",
-    "Meteo di Capodanno: nella notte di San Silvestro in Dalmazia sono previsti pioggia, temporali locali e forte scirocco (jugo). Il 1° gennaio sarà più calmo. Nel weekend torna la pioggia, a tratti intensa, e da domenica arrivano bora e freddo, con possibile neve nell’entroterra. Prima di partire in auto o traghetto controlla le allerte su meteo.hr.",
-    "Pogoda na przełomie roku: w noc sylwestrową w Dalmacji spodziewany jest deszcz, lokalnie burze i silny południowy wiatr (jugo). 1 stycznia będzie spokojniej. W weekend znów popada, miejscami mocno, a od niedzieli bora i ochłodzenie, w głębi lądu możliwy śnieg. Przed podróżą autem lub promem sprawdź ostrzeżenia na meteo.hr.",
-    "Počasí na přelomu roku: o silvestrovské noci se v Dalmácii čeká déšť, místy bouřky a silný jižní vítr (jugo). 1. ledna bude klidněji. O víkendu přijde další, místy vydatný déšť, od neděle bóra a ochlazení, ve vnitrozemí může sněžit. Před cestou autem nebo trajektem si ověř výstrahy na meteo.hr."
+    "Wetterumschwung: Ab Freitagabend wird der Südwind (Jugo) an der Adria stark bis stürmisch, am Samstag regnet es örtlich kräftig. Ab Sonntag wird es kälter, an der Küste kommt stürmische Bora auf, im Hinterland kann es schneien. Örtlich sind Überflutungen möglich. Prüf vor Fahrten mit Auto oder Fähre die Warnungen auf meteo.hr.",
+    "Change in the weather: from Friday evening the southerly wind (jugo) on the Adriatic becomes strong to stormy, with heavy rain in places on Saturday. From Sunday it gets colder, with a stormy bora on the coast and possible snow inland. Local flooding is possible. Check the warnings on meteo.hr before travelling by car or ferry.",
+    "Promjena vremena: od petka navečer jugo na Jadranu jača na jako i olujno, a u subotu mjestimice pada obilna kiša. Od nedjelje zahladnjuje, na obali puše olujna bura, a u zaleđu može pasti snijeg. Moguće su lokalne poplave. Prije puta automobilom ili trajektom provjeri upozorenja na meteo.hr.",
+    "Cambia il tempo: da venerdì sera lo scirocco (jugo) sull’Adriatico diventa da forte a burrascoso, sabato pioggia localmente intensa. Da domenica fa più freddo, sulla costa arriva una bora burrascosa e nell’entroterra può nevicare. Possibili allagamenti locali. Prima di partire in auto o traghetto controlla le allerte su meteo.hr.",
+    "Zmiana pogody: od piątku wieczorem południowy wiatr (jugo) nad Adriatykiem będzie silny, miejscami sztormowy, a w sobotę lokalnie mocno popada. Od niedzieli ochłodzenie, na wybrzeżu sztormowa bora, w głębi lądu możliwy śnieg. Możliwe lokalne podtopienia. Przed podróżą autem lub promem sprawdź ostrzeżenia na meteo.hr.",
+    "Změna počasí: od pátečního večera zesílí jižní vítr (jugo) na Jadranu na silný až bouřlivý, v sobotu místy vydatně zaprší. Od neděle se ochladí, na pobřeží začne foukat bouřlivá bóra a ve vnitrozemí může sněžit. Místy hrozí záplavy. Před cestou autem nebo trajektem si ověř výstrahy na meteo.hr."
    ]
   },
   {
@@ -1509,21 +1354,6 @@
     "Autostrada A1: fino all’11 gennaio chi arriva da Dubrovnik non può uscire a Split (Dugopolje). La deviazione passa per Bisko. Verso Dubrovnik bisogna uscire a Dugopolje e rientrare in autostrada.",
     "Autostrada A1: do 11 stycznia, jadąc od strony Dubrownika, nie zjedziesz na węźle Split (Dugopolje). Objazd prowadzi przez Bisko. W stronę Dubrownika trzeba w Dugopolju zjechać i ponownie wjechać na autostradę.",
     "Dálnice A1: do 11. ledna nelze ve směru od Dubrovníku sjet na sjezdu Split (Dugopolje). Objížďka vede přes Bisko. Směrem na Dubrovník musíš v Dugopolji z dálnice sjet a znovu na ni najet."
-   ]
-  },
-  {
-   "id": "parkplatz-stobrec-2026",
-   "d": "2026-12-19",
-   "bis": "2027-01-15",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/konacno-se-na-ulazu-u-split-otvara-parkiraliste-koje-se-dugo-cekalo-prije-je-bilo-ruglo-sada-je-neprepoznatljivo/",
-   "x": [
-    "In Stobreč neben dem Sportplatz von NK Primorac öffnet bald ein neuer Parkplatz. Ein genaues Datum gibt es noch nicht. Gebühren sollen im Januar eingeführt werden.",
-    "A new car park is opening soon in Stobreč, next to the NK Primorac pitch. No exact date yet. Parking fees are due to start in January.",
-    "U Stobreču pokraj igrališta NK Primorac uskoro se otvara novo parkiralište. Točan datum još nije poznat. Naplata bi trebala početi u siječnju.",
-    "A Stobreč, accanto al campo dell’NK Primorac, apre presto un nuovo parcheggio. La data esatta non è ancora nota. Il pagamento dovrebbe partire a gennaio.",
-    "W Stobreču obok boiska NK Primorac wkrótce otworzy się nowy parking. Dokładna data nie jest znana. Opłaty mają ruszyć w styczniu.",
-    "Ve Stobreči vedle hřiště NK Primorac se brzy otevře nové parkoviště. Přesné datum zatím není známé. Zpoplatnění má začít v lednu."
    ]
   },
   {
