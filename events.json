@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T06:34",
+ "stand": "2027-01-02T06:34",
  "events": [
   {
    "id": "advent-dardin-klizaliste-2026",
@@ -45,12 +45,12 @@
    "id": "prokurative-advent-koncerti-2026",
    "cat": "events",
    "n": [
-    "Advent-Konzerte auf den Prokurative",
-    "Advent concerts on Prokurative Square",
-    "Adventski koncerti na Prokurativama",
-    "Concerti dell’Avvento sulle Prokurative",
-    "Koncerty adwentowe na Prokurative",
-    "Adventní koncerty na Prokurative"
+    "Advent auf den Prokurative: DJ-Abend",
+    "Advent on Prokurative Square: DJ night",
+    "Advent na Prokurativama: DJ večer",
+    "Avvento sulle Prokurative: serata con DJ",
+    "Adwent na Prokurative: wieczór z DJ-em",
+    "Advent na Prokurative: večer s DJem"
    ],
    "p": "Split, Prokurative",
    "q": "Prokurative Split",
@@ -58,7 +58,7 @@
    "lon": 16.4366,
    "dd": [
     [
-     "2027-01-01",
+     "2027-01-02",
      "2027-01-02"
     ]
    ],
@@ -75,12 +75,12 @@
     ]
    },
    "x": [
-    "Musik um 20 Uhr: Am 1.1. singt Marino Jakobić, am 2.1. legt DJ Black Shark auf.",
-    "Music at 8 pm: Marino Jakobić sings on 1 Jan, DJ Black Shark is on the decks on 2 Jan.",
-    "Glazba u 20 sati: 1. 1. pjeva Marino Jakobić, a 2. 1. nastupa DJ Black Shark.",
-    "Musica alle 20: l’1/1 canta Marino Jakobić, il 2/1 c’è DJ Black Shark.",
-    "Muzyka o 20:00: 1.01 śpiewa Marino Jakobić, 2.01 gra DJ Black Shark.",
-    "Hudba ve 20 hodin: 1. 1. zpívá Marino Jakobić, 2. 1. hraje DJ Black Shark."
+    "Am 2. Januar legt um 20 Uhr DJ Black Shark auf.",
+    "DJ Black Shark is on the decks at 8 pm on 2 January.",
+    "2. siječnja u 20 sati nastupa DJ Black Shark.",
+    "Il 2 gennaio alle 20 c’è DJ Black Shark.",
+    "2 stycznia o 20:00 gra DJ Black Shark.",
+    "2. ledna ve 20 hodin hraje DJ Black Shark."
    ]
   },
   {
@@ -100,7 +100,7 @@
    "lon": 16.5262,
    "dd": [
     [
-     "2027-01-01",
+     "2027-01-02",
      "2027-01-03"
     ]
    ],
@@ -116,12 +116,12 @@
     ]
    },
    "x": [
-    "Musik im Küstenort Stobreč: Vom 1. bis 3. Januar legt um 20 Uhr DJ Occko auf.",
-    "Music in the seaside village of Stobreč: DJ Occko is on at 8 pm from 1 to 3 January.",
-    "Glazba u Stobreču: od 1. do 3. siječnja u 20 sati nastupa DJ Occko.",
-    "Musica nella località costiera di Stobreč: dall’1 al 3 gennaio alle 20 c’è DJ Occko.",
-    "Muzyka w nadmorskiej miejscowości Stobreč: od 1 do 3 stycznia o 20:00 gra DJ Occko.",
-    "Hudba v přímořské obci Stobreč: od 1. do 3. ledna ve 20 hodin hraje DJ Occko."
+    "Musik im Küstenort Stobreč: Am 2. und 3. Januar legt um 20 Uhr DJ Occko auf.",
+    "Music in the seaside village of Stobreč: DJ Occko is on at 8 pm on 2 and 3 January.",
+    "Glazba u Stobreču: 2. i 3. siječnja u 20 sati nastupa DJ Occko.",
+    "Musica nella località costiera di Stobreč: il 2 e 3 gennaio alle 20 c’è DJ Occko.",
+    "Muzyka w nadmorskiej miejscowości Stobreč: 2 i 3 stycznia o 20:00 gra DJ Occko.",
+    "Hudba v přímořské obci Stobreč: 2. a 3. ledna ve 20 hodin hraje DJ Occko."
    ],
    "at": "20:00"
   },
@@ -129,12 +129,12 @@
    "id": "advent-kastel-luksic-2026",
    "cat": "events",
    "n": [
-    "Weihnachtsstadt Kaštel Lukšić: Konzerte",
-    "Christmas town Kaštel Lukšić: concerts",
-    "Božićni grad u Kaštel Lukšiću: koncerti",
-    "Città del Natale a Kaštel Lukšić: concerti",
-    "Miasteczko świąteczne w Kaštel Lukšić: koncerty",
-    "Vánoční městečko Kaštel Lukšić: koncerty"
+    "Weihnachtsstadt Kaštel Lukšić: Konzert",
+    "Christmas town Kaštel Lukšić: concert",
+    "Božićni grad u Kaštel Lukšiću: koncert",
+    "Città del Natale a Kaštel Lukšić: concerto",
+    "Miasteczko świąteczne w Kaštel Lukšić: koncert",
+    "Vánoční městečko Kaštel Lukšić: koncert"
    ],
    "p": "Kaštel Lukšić, Novi park",
    "q": "Kaštel Lukšić",
@@ -142,7 +142,7 @@
    "lon": 16.365,
    "dd": [
     [
-     "2027-01-01",
+     "2027-01-02",
      "2027-01-02"
     ]
    ],
@@ -158,12 +158,12 @@
     ]
    },
    "x": [
-    "Konzerte im Novi park: Željko Bebek (1.1.) und Tomislav Bralić mit Klapa Intrade (2.1.).",
-    "Concerts in Novi park: Željko Bebek (1 Jan) and Tomislav Bralić with Klapa Intrade (2 Jan).",
-    "Koncerti u Novom parku: Željko Bebek (1. 1.) te Tomislav Bralić i Klapa Intrade (2. 1.).",
-    "Concerti nel Novi park: Željko Bebek (1/1) e Tomislav Bralić con la Klapa Intrade (2/1).",
-    "Koncerty w parku Novi park: Željko Bebek (1.01) oraz Tomislav Bralić i Klapa Intrade (2.01).",
-    "Koncerty v parku Novi park: Željko Bebek (1. 1.) a Tomislav Bralić s Klapou Intrade (2. 1.)."
+    "Konzert im Novi park: Am 2. Januar singt Tomislav Bralić mit der Klapa Intrade.",
+    "Concert in Novi park: Tomislav Bralić sings with Klapa Intrade on 2 January.",
+    "Koncert u Novom parku: 2. siječnja pjevaju Tomislav Bralić i Klapa Intrade.",
+    "Concerto nel Novi park: il 2 gennaio canta Tomislav Bralić con la Klapa Intrade.",
+    "Koncert w parku Novi park: 2 stycznia śpiewają Tomislav Bralić i Klapa Intrade.",
+    "Koncert v parku Novi park: 2. ledna zpívá Tomislav Bralić s Klapou Intrade."
    ]
   },
   {
@@ -210,12 +210,12 @@
    "id": "advent-trogir-2026",
    "cat": "events",
    "n": [
-    "Advent in Trogir: Konzerte",
-    "Advent in Trogir: concerts",
-    "Advent u Trogiru: koncerti",
-    "Avvento a Trogir: concerti",
-    "Adwent w Trogirze: koncerty",
-    "Advent v Trogiru: koncerty"
+    "Advent in Trogir: DJ-Musik",
+    "Advent in Trogir: DJ music",
+    "Advent u Trogiru: DJ glazba",
+    "Avvento a Trogir: musica con DJ",
+    "Adwent w Trogirze: muzyka z DJ-em",
+    "Advent v Trogiru: hudba s DJem"
    ],
    "p": "Trogir, Trg Ivana Pavla II",
    "q": "Trg Ivana Pavla II Trogir",
@@ -223,7 +223,7 @@
    "lon": 16.251,
    "dd": [
     [
-     "2027-01-01",
+     "2027-01-02",
      "2027-01-03"
     ]
    ],
@@ -239,12 +239,12 @@
     ]
    },
    "x": [
-    "Auf dem Hauptplatz der Altstadt: Jurica Pađen & Aerodrom (1.1., 21 Uhr). Am 2. und 3. Januar legen DJs auf.",
-    "On the main square of the old town: Jurica Pađen & Aerodrom (1 Jan, 9 pm). DJs play on 2 and 3 January.",
-    "Na glavnom trgu stare jezgre: Jurica Pađen & Aerodrom (1. 1. u 21 sat). 2. i 3. siječnja na programu je DJ glazba.",
-    "Nella piazza principale del centro storico: Jurica Pađen & Aerodrom (1/1, ore 21). Il 2 e 3 gennaio musica con DJ.",
-    "Na głównym placu starego miasta: Jurica Pađen & Aerodrom (1.01, 21:00). 2 i 3 stycznia grają DJ-e.",
-    "Na hlavním náměstí starého města: Jurica Pađen & Aerodrom (1. 1. ve 21 hodin). 2. a 3. ledna hrají DJové."
+    "Auf dem Hauptplatz der Altstadt legen am 2. und 3. Januar DJs auf.",
+    "DJs play on the main square of the old town on 2 and 3 January.",
+    "Na glavnom trgu stare jezgre 2. i 3. siječnja na programu je DJ glazba.",
+    "Nella piazza principale del centro storico il 2 e 3 gennaio c’è musica con DJ.",
+    "Na głównym placu starego miasta 2 i 3 stycznia grają DJ-e.",
+    "Na hlavním náměstí starého města hrají 2. a 3. ledna DJové."
    ]
   },
   {
@@ -264,11 +264,12 @@
    "lon": 16.43,
    "dd": [
     [
-     "2026-12-28",
+     "2027-01-04",
      "2027-01-05"
     ]
    ],
-   "web": "https://visitsplit.com/en/8366/bozicne-kreative-radionice-u-prirodoslovnom-muzeju-split",
+   "at": "11:00",
+   "web": "https://visitsplit.com/hr/8366/bozicne-kreative-radionice-u-prirodoslovnom-muzeju-split",
    "a": {
     "art": [
      "advent"
@@ -278,75 +279,30 @@
     ]
    },
    "x": [
-    "Weihnachtliche Bastelwerkstätten im Naturkundemuseum Split zwischen 28. Dezember und 5. Januar. Uhrzeiten und Preise nennt der Veranstalter noch nicht.",
-    "Christmas craft workshops at Split’s Natural History Museum between 28 December and 5 January. Times and prices are not published yet.",
-    "Božićne kreativne radionice u Prirodoslovnom muzeju Split od 28. prosinca do 5. siječnja. Satnica i cijene još nisu objavljene.",
-    "Laboratori creativi di Natale al Museo di storia naturale di Spalato dal 28 dicembre al 5 gennaio. Orari e prezzi non ancora pubblicati.",
-    "Świąteczne warsztaty plastyczne w Muzeum Przyrodniczym w Splicie od 28 grudnia do 5 stycznia. Godziny i ceny nie są jeszcze podane.",
-    "Vánoční tvořivé dílny v Přírodovědném muzeu ve Splitu od 28. prosince do 5. ledna. Časy a ceny zatím nejsou zveřejněné."
-   ]
-  },
-  {
-   "id": "advent-solin-gradina-2026",
-   "cat": "events",
-   "n": [
-    "Advent in Solin: Konzerte",
-    "Advent in Solin: concerts",
-    "Advent u Solinu: koncerti",
-    "Avvento a Solin: concerti",
-    "Adwent w Solinie: koncerty",
-    "Advent v Solinu: koncerty"
-   ],
-   "p": "Solin, Gradina",
-   "q": "Gradina Solin",
-   "lat": 43.53716,
-   "lon": 16.4915,
-   "dd": [
-    [
-     "2027-01-01",
-     "2027-01-01"
-    ]
-   ],
-   "web": "https://www.dalmacijadanas.hr/solin-spreman-za-docek-2027-godine-domenica-za-najmlade-indira-u-gradin/",
-   "a": {
-    "art": [
-     "advent",
-     "musik"
-    ],
-    "kids": [
-     "ja",
-     "nein"
-    ]
-   },
-   "x": [
-    "Konzert an der Gradina in Solin, gleich neben Split: Am 1. Januar treten Matko und Brane auf.",
-    "Concert at Gradina in Solin, right next to Split: Matko and Brane perform on 1 January.",
-    "Koncert na Gradini u Solinu, nadomak Splita: 1. siječnja nastupaju Matko i Brane.",
-    "Concerto alla Gradina di Solin, vicino a Spalato: il 1° gennaio si esibiscono Matko e Brane.",
-    "Koncert na Gradinie w Solinie, tuż obok Splitu: 1 stycznia wystąpią Matko i Brane.",
-    "Koncert na Gradině v Solinu, hned vedle Splitu: 1. ledna vystoupí Matko a Brane."
+    "Kinder von 5 bis 10 Jahren basteln am 4. und 5. Januar von 11 bis 13 Uhr. Ein Tag kostet 8 Euro. Pro Termin gibt es 15 Plätze, du musst dein Kind vorher anmelden.",
+    "Children aged 5 to 10 make crafts on 4 and 5 January from 11 am to 1 pm. One day costs 8 euros. There are 15 places per session and you need to register in advance.",
+    "Radionice za djecu od 5 do 10 godina održavaju se 4. i 5. siječnja od 11 do 13 sati. Cijena je 8 eura po danu. Po radionici ima 15 mjesta, a prijava je obavezna.",
+    "Laboratori per bambini dai 5 ai 10 anni il 4 e 5 gennaio dalle 11 alle 13. Un giorno costa 8 euro. I posti sono 15 per incontro e bisogna iscriversi prima.",
+    "Warsztaty dla dzieci od 5 do 10 lat odbywają się 4 i 5 stycznia od 11:00 do 13:00. Jeden dzień kosztuje 8 euro. Na każdych zajęciach jest 15 miejsc, trzeba się wcześniej zapisać.",
+    "Dílny pro děti od 5 do 10 let se konají 4. a 5. ledna od 11 do 13 hodin. Jeden den stojí 8 eur. Na každé dílně je 15 míst a je nutné se předem přihlásit."
    ]
   },
   {
    "id": "advent-sinj-2026",
    "cat": "events",
    "n": [
-    "Advent in Sinj: Dalmatino und Crvena jabuka",
-    "Advent in Sinj: Dalmatino and Crvena jabuka",
-    "Advent u Sinju: Dalmatino i Crvena jabuka",
-    "Avvento a Sinj: Dalmatino e Crvena jabuka",
-    "Adwent w Sinju: Dalmatino i Crvena jabuka",
-    "Advent v Sinji: Dalmatino a Crvena jabuka"
+    "Advent in Sinj: Crvena jabuka",
+    "Advent in Sinj: Crvena jabuka",
+    "Advent u Sinju: Crvena jabuka",
+    "Avvento a Sinj: Crvena jabuka",
+    "Adwent w Sinju: Crvena jabuka",
+    "Advent v Sinji: Crvena jabuka"
    ],
    "p": "Sinj, Trg dr. Franje Tuđmana",
    "q": "Trg dr. Franje Tuđmana Sinj",
    "lat": 43.7036,
    "lon": 16.6394,
    "dd": [
-    [
-     "2027-01-01",
-     "2027-01-01"
-    ],
     [
      "2027-01-05",
      "2027-01-05"
@@ -364,12 +320,12 @@
     ]
    },
    "x": [
-    "Sinj liegt im Hinterland von Split. Das Silvesterkonzert der Gruppe Dalmatino wurde wegen des Wetters auf den 1. Januar um 21 Uhr verschoben, Ort ist der Hauptplatz. Am 5. Januar kommt die Band Crvena jabuka in die Stadt.",
-    "Sinj lies in the hinterland of Split. Dalmatino’s New Year’s Eve concert was moved to 1 January at 9 pm because of the weather, on the main square. The band Crvena jabuka comes to town on 5 January.",
-    "Sinj se nalazi u splitskom zaleđu. Koncert grupe Dalmatino sa Stare godine zbog vremena je odgođen za 1. siječnja u 21 sat na glavnom trgu. Crvena jabuka stiže u grad 5. siječnja.",
-    "Sinj si trova nell’entroterra di Spalato. Il concerto di San Silvestro dei Dalmatino è stato rinviato per il maltempo al 1° gennaio alle 21, nella piazza principale. Il 5 gennaio arriva in città la band Crvena jabuka.",
-    "Sinj leży w głębi lądu za Splitem. Sylwestrowy koncert grupy Dalmatino przełożono z powodu pogody na 1 stycznia o 21:00, na głównym placu. 5 stycznia do miasta przyjeżdża zespół Crvena jabuka.",
-    "Sinj leží ve vnitrozemí za Splitem. Silvestrovský koncert skupiny Dalmatino byl kvůli počasí přesunut na 1. ledna ve 21 hodin na hlavním náměstí. 5. ledna do města přijede kapela Crvena jabuka."
+    "Sinj liegt im Hinterland von Split. Am 5. Januar kommt die Band Crvena jabuka in die Stadt.",
+    "Sinj lies in the hinterland of Split. The band Crvena jabuka comes to town on 5 January.",
+    "Sinj se nalazi u splitskom zaleđu. Crvena jabuka stiže u grad 5. siječnja.",
+    "Sinj si trova nell’entroterra di Spalato. Il 5 gennaio arriva in città la band Crvena jabuka.",
+    "Sinj leży w głębi lądu za Splitem. 5 stycznia do miasta przyjeżdża zespół Crvena jabuka.",
+    "Sinj leží ve vnitrozemí za Splitem. 5. ledna do města přijede kapela Crvena jabuka."
    ]
   },
   {
@@ -993,6 +949,44 @@
    ]
   },
   {
+   "id": "porat-iva-i-gloria-2027",
+   "cat": "theater",
+   "n": [
+    "Komödie: Iva i Gloria",
+    "Comedy: Iva i Gloria",
+    "Komedija: Iva i Gloria",
+    "Commedia: Iva i Gloria",
+    "Komedia: Iva i Gloria",
+    "Komedie: Iva i Gloria"
+   ],
+   "p": "Split, Porat Club",
+   "q": "Porat Club Split Put Stinica 5",
+   "lat": 43.5186,
+   "lon": 16.4262,
+   "dd": [
+    [
+     "2027-01-31",
+     "2027-01-31"
+    ]
+   ],
+   "at": "20:00",
+   "web": "https://visitsplit.com/hr/8398/porat-club-split-predstave",
+   "tix": "https://www.entrio.hr/en/event/iva-i-gloria-kerekesh-teatar-split-35747",
+   "a": {
+    "sparte": [
+     "schauspiel"
+    ]
+   },
+   "x": [
+    "Das Kerekesh Teatar zeigt ein Stück über zwei Freundinnen, die als Putzfrauen im Theater arbeiten und von der Bühne träumen. Tickets über Entrio.",
+    "Kerekesh Teatar presents a play about two friends who work as cleaners in a theatre and dream of acting. Tickets via Entrio.",
+    "Kerekesh teatar donosi priču o dvjema prijateljicama koje rade kao čistačice u kazalištu i sanjaju o glumi. Ulaznice na Entriju.",
+    "Il Kerekesh Teatar porta in scena la storia di due amiche che fanno le pulizie in un teatro e sognano di recitare. Biglietti su Entrio.",
+    "Kerekesh Teatar pokazuje sztukę o dwóch przyjaciółkach, które sprzątają w teatrze i marzą o aktorstwie. Bilety przez Entrio.",
+    "Kerekesh Teatar uvádí hru o dvou kamarádkách, které uklízejí v divadle a sní o herectví. Vstupenky přes Entrio."
+   ]
+  },
+  {
    "id": "hd-koncerti-veljaca-2027",
    "cat": "events",
    "n": [
@@ -1252,6 +1246,36 @@
  ],
  "news": [
   {
+   "id": "taxi-hoechstpreise-2027",
+   "d": "2027-01-01",
+   "bis": "2027-01-15",
+   "src": "Dalmatinski portal",
+   "url": "https://dalmatinskiportal.hr/odzvonilo-deranju-od-danas-nova-pravila-za-taksi-prijevoz-propisane-najvise-cijene-obvezni-cjenici-i-jasnija-pravila-naplate",
+   "x": [
+    "Seit 1. Januar gelten in Kroatien Höchstpreise für Taxis: 10 Euro Grundpreis, 2,50 Euro pro Kilometer und 0,50 Euro pro Minute. Bei großen Wagen sind bis zu 40 Prozent mehr erlaubt. Der Höchsttarif muss an der Vordertür stehen. Bei Fahrten per App siehst du den Höchstpreis vor der Bestellung, er darf danach nicht steigen.",
+    "Maximum taxi prices apply in Croatia since 1 January: 10 euros base fare, 2.50 euros per kilometre and 0.50 euros per minute. Large vehicles may charge up to 40 percent more. The maximum rate must be shown on the front door. With app bookings you see the highest price before ordering, and it must not rise afterwards.",
+    "Od 1. siječnja u Hrvatskoj vrijede najviše cijene taksija: start 10 eura, kilometar 2,50 eura, a minuta 0,50 eura. Za veća vozila dopušteno je do 40 posto više. Najviša tarifa mora biti istaknuta na prednjim vratima. Kod narudžbe aplikacijom najvišu cijenu vidiš prije potvrde i poslije ne smije rasti.",
+    "Dal 1° gennaio in Croazia ci sono prezzi massimi per i taxi: 10 euro alla partenza, 2,50 euro al chilometro e 0,50 euro al minuto. Per i veicoli grandi è ammesso fino al 40 per cento in più. La tariffa massima va esposta sulla portiera anteriore. Con l’app vedi il prezzo massimo prima di ordinare e dopo non può aumentare.",
+    "Od 1 stycznia w Chorwacji obowiązują maksymalne ceny taksówek: 10 euro na start, 2,50 euro za kilometr i 0,50 euro za minutę. Duże auta mogą liczyć do 40 procent więcej. Najwyższa taryfa musi być podana na przednich drzwiach. W aplikacji widzisz cenę maksymalną przed zamówieniem i potem nie może ona wzrosnąć.",
+    "Od 1. ledna platí v Chorvatsku maximální ceny taxi: nástupní sazba 10 eur, 2,50 eura za kilometr a 0,50 eura za minutu. U velkých vozů je povoleno až o 40 procent více. Nejvyšší tarif musí být uveden na předních dveřích. Při objednání přes aplikaci vidíš nejvyšší cenu předem a potom už nesmí vzrůst."
+   ]
+  },
+  {
+   "id": "kaelte-split-2027-01",
+   "d": "2027-01-01",
+   "bis": "2027-01-07",
+   "src": "Slobodna Dalmacija",
+   "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/stize-hladni-val-dhmz-u-splitu-najavljuje-4-ponegdje-u-dalmaciji-i-nize-imamo-visednevnu-prognozu-evo-kad-sve-krece-1598509",
+   "x": [
+    "Am Samstag, 2. Januar, regnet es an der Küste zeitweise kräftig, dazu weht starker, örtlich stürmischer Südwind. Danach wird es kalt: In Split sinken die Tiefstwerte am Montag auf etwa 0 °C, am Mittwoch auf knapp −4 °C. Tagsüber sind es 3 bis 8 °C. Prüf vor Fahrten mit Auto oder Fähre die Warnungen auf meteo.hr.",
+    "On Saturday 2 January there will be heavy rain at times on the coast, with a strong, locally stormy southerly wind. Then it turns cold: lows in Split drop to about 0 °C on Monday and close to −4 °C on Wednesday. Daytime highs are 3 to 8 °C. Check the warnings on meteo.hr before travelling by car or ferry.",
+    "U subotu 2. siječnja na obali povremeno pada obilnija kiša uz jak, mjestimice olujan južni vjetar. Zatim stiže hladnoća: najniža temperatura u Splitu u ponedjeljak je oko 0 °C, a u srijedu blizu −4 °C. Danju će biti od 3 do 8 °C. Prije puta automobilom ili trajektom provjeri upozorenja na meteo.hr.",
+    "Sabato 2 gennaio sulla costa pioggia a tratti intensa e vento forte da sud, localmente burrascoso. Poi arriva il freddo: a Spalato le minime scendono a circa 0 °C lunedì e a quasi −4 °C mercoledì. Di giorno da 3 a 8 °C. Prima di partire in auto o traghetto controlla le allerte su meteo.hr.",
+    "W sobotę 2 stycznia na wybrzeżu okresami mocno popada, do tego silny, miejscami sztormowy wiatr z południa. Potem przyjdzie chłód: w Splicie temperatura minimalna spadnie w poniedziałek do około 0 °C, a w środę prawie do −4 °C. W dzień od 3 do 8 °C. Przed podróżą autem lub promem sprawdź ostrzeżenia na meteo.hr.",
+    "V sobotu 2. ledna na pobřeží chvílemi vydatně zaprší a bude foukat silný, místy bouřlivý jižní vítr. Pak přijde chlad: ve Splitu klesnou minima v pondělí k 0 °C a ve středu téměř k −4 °C. Přes den bude 3 až 8 °C. Před cestou autem nebo trajektem si ověř výstrahy na meteo.hr."
+   ]
+  },
+  {
    "id": "katamaran-stari-grad-split-2027",
    "d": "2026-12-31",
    "bis": "2027-01-14",
@@ -1264,21 +1288,6 @@
     "Catamarano in più tra Spalato e Stari Grad, sull’isola di Hvar: dal 2 gennaio parte il sabato alle 11:30 da Spalato e alle 14 da Stari Grad. Il collegamento di Jadrolinija resta attivo fino al 29 marzo.",
     "Dodatkowy katamaran między Splitem a miastem Stari Grad na Hvarze: od 2 stycznia w soboty odpływa o 11:30 ze Splitu i o 14:00 ze Stari Gradu. Połączenie Jadroliniji działa do 29 marca.",
     "Katamarán navíc mezi Splitem a městem Stari Grad na Hvaru: od 2. ledna vyplouvá v sobotu v 11:30 ze Splitu a ve 14 hodin ze Stari Gradu. Spoj společnosti Jadrolinija jezdí do 29. března."
-   ]
-  },
-  {
-   "id": "nachtbusse-silvester-2026",
-   "d": "2026-12-29",
-   "bis": "2027-01-01",
-   "src": "Dalmacija Danas",
-   "url": "https://www.dalmacijadanas.hr/dvije-noci-zaredom-promjene-u-splitu-promet-uvodi-dodatne-polaske-pogledajte-raspored/",
-   "x": [
-    "Stadtbusse in Split: Am 1. Januar gilt der Sonntagsfahrplan.",
-    "City buses in Split: the Sunday timetable applies on 1 January.",
-    "Gradski autobusi u Splitu: 1. siječnja vrijedi nedjeljni vozni red.",
-    "Autobus urbani a Spalato: il 1° gennaio vale l’orario domenicale.",
-    "Autobusy miejskie w Splicie: 1 stycznia obowiązuje rozkład niedzielny.",
-    "Městské autobusy ve Splitu: 1. ledna platí nedělní jízdní řád."
    ]
   },
   {
@@ -1309,21 +1318,6 @@
     "L’automobile club HAK prevede molto più traffico il 2 gennaio, soprattutto in uscita verso Slovenia e Bosnia ed Erzegovina. Nel weekend dopo il 6 gennaio possibili attese più lunghe in entrata dalla Bosnia ed Erzegovina. La bora forte può creare disagi a strade, traghetti e catamarani.",
     "Autoklub HAK spodziewa się 2 stycznia znacznie większego ruchu, głównie na wyjeździe do Słowenii oraz Bośni i Hercegowiny. W weekend po 6 stycznia możliwe są dłuższe kolejki przy wjeździe z Bośni i Hercegowiny. Silna bora może utrudniać ruch na drogach oraz kursy promów i katamaranów.",
     "Autoklub HAK čeká 2. ledna výrazně silnější provoz, hlavně při výjezdu do Slovinska a Bosny a Hercegoviny. O víkendu po 6. lednu jsou možné delší fronty při vjezdu z Bosny a Hercegoviny. Silná bóra může omezit silnice, trajekty i katamarány."
-   ]
-  },
-  {
-   "id": "wetter-silvester-2026",
-   "d": "2026-12-31",
-   "bis": "2027-01-05",
-   "src": "Slobodna Dalmacija",
-   "url": "https://slobodnadalmacija.hr/vijesti/hrvatska/dhmz-izdao-posebno-priopcenje-stize-zestok-vremenski-preokret-mecave-i-orkanska-bura-snijeg-moguc-cak-i-u-dalmaciji-1598363",
-   "x": [
-    "Wetterumschwung: Ab Freitagabend wird der Südwind (Jugo) an der Adria stark bis stürmisch, am Samstag regnet es örtlich kräftig. Ab Sonntag wird es kälter, an der Küste kommt stürmische Bora auf, im Hinterland kann es schneien. Örtlich sind Überflutungen möglich. Prüf vor Fahrten mit Auto oder Fähre die Warnungen auf meteo.hr.",
-    "Change in the weather: from Friday evening the southerly wind (jugo) on the Adriatic becomes strong to stormy, with heavy rain in places on Saturday. From Sunday it gets colder, with a stormy bora on the coast and possible snow inland. Local flooding is possible. Check the warnings on meteo.hr before travelling by car or ferry.",
-    "Promjena vremena: od petka navečer jugo na Jadranu jača na jako i olujno, a u subotu mjestimice pada obilna kiša. Od nedjelje zahladnjuje, na obali puše olujna bura, a u zaleđu može pasti snijeg. Moguće su lokalne poplave. Prije puta automobilom ili trajektom provjeri upozorenja na meteo.hr.",
-    "Cambia il tempo: da venerdì sera lo scirocco (jugo) sull’Adriatico diventa da forte a burrascoso, sabato pioggia localmente intensa. Da domenica fa più freddo, sulla costa arriva una bora burrascosa e nell’entroterra può nevicare. Possibili allagamenti locali. Prima di partire in auto o traghetto controlla le allerte su meteo.hr.",
-    "Zmiana pogody: od piątku wieczorem południowy wiatr (jugo) nad Adriatykiem będzie silny, miejscami sztormowy, a w sobotę lokalnie mocno popada. Od niedzieli ochłodzenie, na wybrzeżu sztormowa bora, w głębi lądu możliwy śnieg. Możliwe lokalne podtopienia. Przed podróżą autem lub promem sprawdź ostrzeżenia na meteo.hr.",
-    "Změna počasí: od pátečního večera zesílí jižní vítr (jugo) na Jadranu na silný až bouřlivý, v sobotu místy vydatně zaprší. Od neděle se ochladí, na pobřeží začne foukat bouřlivá bóra a ve vnitrozemí může sněžit. Místy hrozí záplavy. Před cestou autem nebo trajektem si ověř výstrahy na meteo.hr."
    ]
   },
   {
